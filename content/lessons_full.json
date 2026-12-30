@@ -2351,14 +2351,14 @@
    {
     "speaker": "Nora",
     "gender": "f",
-    "de": "Warum lernst du Deutsch?",
-    "ar": "بتتعلم ألماني ليه؟"
+    "de": "Warum kommst du so früh?",
+    "ar": "بتبدأ بدري ليه؟"
    },
    {
     "speaker": "Waleed",
     "gender": "m",
-    "de": "Weil ich in Deutschland arbeiten möchte.",
-    "ar": "لأني عايز أشتغل في ألمانيا."
+    "de": "Weil der Kurs um acht anfängt.",
+    "ar": "لأن الكورس بيبدأ الساعة تمانية."
    },
    {
     "speaker": "Nora",
