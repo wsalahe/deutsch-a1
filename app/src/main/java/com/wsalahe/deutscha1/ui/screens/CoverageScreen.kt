@@ -55,18 +55,31 @@ fun CoverageScreen(repo: ContentRepo, store: ProgressStore, audio: AudioPlayer) 
             }
         }
         item {
+            val lessonsDone = repo.course.size >= 28
+            val wordsDone = repo.words.size >= 690
+            val audioDone = voiced >= totalClips
+            val missing = ArrayList<String>()
+            if (!lessonsDone) missing.add("دروس ناقصة")
+            if (!wordsDone) missing.add("كلمات ناقصة")
+            if (!audioDone) missing.add("تسجيلات صوت ناقصة")
+            missing.add("الامتحان التجريبي لسه عيّنة مش امتحان كامل")
+            val complete = lessonsDone && wordsDone && audioDone
             Column(
                 modifier = Modifier
                     .fillMaxWidth()
                     .clip(RoundedCornerShape(18.dp))
-                    .background(colors.die.copy(alpha = 0.10f))
+                    .background((if (complete) colors.good else colors.die).copy(alpha = 0.10f))
                     .padding(14.dp)
             ) {
-                Text(text = "A1 لسه مش مكتمل", fontSize = 15.sp, fontWeight = FontWeight.Bold, color = colors.die)
+                Text(
+                    text = if (complete) "المنهج مكتمل، والامتحان لسه عيّنة" else "A1 لسه مش مكتمل",
+                    fontSize = 15.sp,
+                    fontWeight = FontWeight.Bold,
+                    color = if (complete) colors.good else colors.die
+                )
                 Spacer(Modifier.height(4.dp))
                 Text(
-                    text = "الكلمات كاملة من قايمة جوته، لكن الدروس المشروحة " + repo.course.size +
-                        " من 28، وامتحان المستوى لسه مش جاهز. التطبيق بيقولك ده بدل ما يعلّم عليه خلص.",
+                    text = "الناقص دلوقتي: " + missing.joinToString("، ") + ". التطبيق بيقولك ده بدل ما يعلّم على حاجة خلصت.",
                     fontSize = 13.sp
                 )
             }
