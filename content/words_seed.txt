@@ -1,0 +1,40 @@
+w001|der|Mann|Männer|راجل|man|دِير مان|الناس والعيلة|Der Mann arbeitet hier.|الراجل بيشتغل هنا.|The man works here.|01
+w002|die|Frau|Frauen|ست|woman|دِي فراو|الناس والعيلة|Die Frau heißt Sara.|الست اسمها سارة.|The woman is called Sara.|01
+w003|das|Kind|Kinder|طفل|child|داس كينت|الناس والعيلة|Das Kind spielt im Zimmer.|الطفل بيلعب في الأوضة.|The child plays in the room.|03
+w004|der|Junge|Jungen|ولد|boy|دِير يونغِه|الناس والعيلة|Der Junge ist sechs Jahre alt.|الولد عنده ست سنين.|The boy is six years old.|03
+w005|das|Mädchen|Mädchen|بنت|girl|داس ميدشِن|الناس والعيلة|Das Mädchen lernt Deutsch.|البنت بتتعلم ألماني.|The girl learns German.|03
+w006|die|Familie|Familien|عيلة|family|دِي فامِيلْيِه|الناس والعيلة|Meine Familie wohnt in Kairo.|عيلتي ساكنة في القاهرة.|My family lives in Cairo.|03
+w007|der|Vater|Väter|بابا|father|دِير فاتِر|الناس والعيلة|Mein Vater arbeitet viel.|بابا بيشتغل كتير.|My father works a lot.|03
+w008|die|Mutter|Mütter|ماما|mother|دِي موتِر|الناس والعيلة|Meine Mutter kocht gut.|ماما بتطبخ حلو.|My mother cooks well.|03
+w009|der|Bruder|Brüder|أخ|brother|دِير برودِر|الناس والعيلة|Mein Bruder ist Lehrer.|أخويا مدرس.|My brother is a teacher.|03
+w010|die|Schwester|Schwestern|أخت|sister|دِي شفِستِر|الناس والعيلة|Meine Schwester wohnt in Berlin.|أختي ساكنة في برلين.|My sister lives in Berlin.|03
+w011|das|Haus|Häuser|بيت|house|داس هاوس|البيت|Das Haus ist groß.|البيت كبير.|The house is big.|03
+w012|die|Wohnung|Wohnungen|شقة|flat|دِي ڤونونغ|البيت|Die Wohnung hat drei Zimmer.|الشقة فيها تلات أوض.|The flat has three rooms.|03
+w013|das|Zimmer|Zimmer|أوضة|room|داس تسيمِر|البيت|Das Zimmer ist hell.|الأوضة منوّرة.|The room is bright.|03
+w014|die|Küche|Küchen|مطبخ|kitchen|دِي كُوخِه|البيت|Die Küche ist klein.|المطبخ صغير.|The kitchen is small.|03
+w015|der|Tisch|Tische|ترابيزة|table|دِير تيش|البيت|Der Tisch steht am Fenster.|الترابيزة جنب الشباك.|The table is by the window.|03
+w016|der|Stuhl|Stühle|كرسي|chair|دِير شتول|البيت|Der Stuhl ist neu.|الكرسي جديد.|The chair is new.|03
+w017|das|Bett|Betten|سرير|bed|داس بيت|البيت|Das Bett ist sehr bequem.|السرير مريح جداً.|The bed is very comfortable.|03
+w018|die|Tür|Türen|باب|door|دِي تُور|البيت|Die Tür ist offen.|الباب مفتوح.|The door is open.|03
+w019|das|Fenster|Fenster|شباك|window|داس فِنسْتِر|البيت|Das Fenster ist zu.|الشباك مقفول.|The window is closed.|03
+w020|das|Wasser|Wasser|مية|water|داس ڤاسِر|الأكل والشرب|Ich trinke viel Wasser.|بشرب مية كتير.|I drink a lot of water.|04
+w021|das|Brot|Brote|عيش|bread|داس بروت|الأكل والشرب|Das Brot ist frisch.|العيش طازة.|The bread is fresh.|04
+w022|der|Kaffee|Kaffee|قهوة|coffee|دِير كافِيه|الأكل والشرب|Ich möchte einen Kaffee, bitte.|عايز قهوة لو سمحت.|I would like a coffee, please.|04
+w023|der|Tee|Tees|شاي|tea|دِير تِيه|الأكل والشرب|Trinkst du Tee mit Zucker?|بتشرب شاي بسكر؟|Do you drink tea with sugar?|04
+w024|die|Milch|Milch|لبن|milk|دِي مِيلش|الأكل والشرب|Die Milch ist im Kühlschrank.|اللبن في التلاجة.|The milk is in the fridge.|04
+w025|der|Apfel|Äpfel|تفاحة|apple|دِير أبفِل|الأكل والشرب|Der Apfel kostet fünfzig Cent.|التفاحة بخمسين سنت.|The apple costs fifty cents.|04
+w026|das|Ei|Eier|بيضة|egg|داس آي|الأكل والشرب|Ich esse ein Ei zum Frühstück.|بأكل بيضة في الفطار.|I eat an egg for breakfast.|04
+w027|der|Käse|Käse|جبنة|cheese|دِير كِيزِه|الأكل والشرب|Der Käse ist lecker.|الجبنة لذيذة.|The cheese is tasty.|04
+w028|das|Fleisch|Fleisch|لحمة|meat|داس فلايش|الأكل والشرب|Ich esse kein Fleisch.|أنا مش بأكل لحمة.|I don't eat meat.|04
+w029|der|Reis|Reis|رز|rice|دِير رايس|الأكل والشرب|Der Reis ist fertig.|الرز خلص.|The rice is ready.|04
+w030|die|Arbeit|Arbeiten|شغل|work|دِي أربايت|الشغل والدراسة|Die Arbeit beginnt um acht.|الشغل بيبدأ الساعة تمانية.|Work starts at eight.|05
+w031|der|Beruf|Berufe|مهنة|job|دِير بِروف|الشغل والدراسة|Was ist dein Beruf?|إيه مهنتك؟|What is your job?|05
+w032|die|Schule|Schulen|مدرسة|school|دِي شولِه|الشغل والدراسة|Die Schule ist nicht weit.|المدرسة مش بعيدة.|The school is not far.|05
+w033|der|Lehrer|Lehrer|مدرس|teacher|دِير لِيرِر|الشغل والدراسة|Der Lehrer erklärt die Grammatik.|المدرس بيشرح القواعد.|The teacher explains the grammar.|05
+w034|die|Sprache|Sprachen|لغة|language|دِي شبراخِه|الشغل والدراسة|Deutsch ist eine schwere Sprache.|الألماني لغة صعبة.|German is a difficult language.|05
+w035|das|Wort|Wörter|كلمة|word|داس ڤورت|الشغل والدراسة|Ich lerne jeden Tag zehn Wörter.|بتعلم كل يوم عشر كلمات.|I learn ten words every day.|05
+w036|der|Freund|Freunde|صاحب|friend|دِير فروينت|الناس والعيلة|Mein Freund wohnt in Alexandria.|صاحبي ساكن في إسكندرية.|My friend lives in Alexandria.|01
+w037|der|Tag|Tage|يوم|day|دِير تاغ|الوقت والأرقام|Der Tag war lang.|اليوم كان طويل.|The day was long.|02
+w038|die|Woche|Wochen|أسبوع|week|دِي ڤوخِه|الوقت والأرقام|Die Woche hat sieben Tage.|الأسبوع فيه سبع أيام.|The week has seven days.|02
+w039|die|Zeit|Zeiten|وقت|time|دِي تسايت|الوقت والأرقام|Ich habe keine Zeit.|مفيش وقت عندي.|I have no time.|02
+w040|das|Geld|Geld|فلوس|money|داس غِيلت|التسوق والفلوس|Ich habe kein Geld dabei.|معايا فلوس؟ لأ.|I don't have money with me.|06

@@ -1,0 +1,178 @@
+#!/usr/bin/env python3
+"""Build app JSON assets and voice job files from the pipe-delimited sources.
+
+Sources (content/):
+  words.txt      id|article|word|plural|ar|en|pron|category|ex_de|ex_ar|ex_en|lesson
+  verbs.txt      id|inf|ar|en|p1,p2,p3,p4,p5,p6|praet|perfekt|prep|ex_de|ex_ar|ex_en|lesson
+  phrases.txt    id|de|ar|en|category|reply|reply_ar|structure|lesson
+  sentences.txt  id|de|ar|en|lesson
+  lessons.txt    id|title|subtitle|grammar|icon
+
+Outputs:
+  app/src/main/assets/{words,verbs,phrases,sentences,lessons}.json
+  /downloads/voicejob-<NN>.tsv   (id<TAB>text, one clip per line)
+  /downloads/voicejob-<NN>.json  (same, structured)
+"""
+import json
+import os
+import sys
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import translit
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+CONTENT = os.path.join(ROOT, 'content')
+ASSETS = os.path.join(ROOT, 'app', 'src', 'main', 'assets')
+WORDS_PER_DAY = 25
+PLAN_DAYS = 28
+
+
+def rows(name):
+    path = os.path.join(CONTENT, name)
+    if not os.path.exists(path):
+        return []
+    out = []
+    with open(path, encoding='utf-8') as fh:
+        for line in fh:
+            line = line.rstrip('\n')
+            if not line.strip() or line.startswith('#'):
+                continue
+            out.append([c.strip() for c in line.split('|')])
+    return out
+
+
+def pron_map():
+    out = {}
+    for r in rows('words.txt'):
+        if len(r) >= 12 and r[6]:
+            out[(r[1] + ' ' + r[2]).strip()] = r[6]
+    return out
+
+
+def build():
+    os.makedirs(ASSETS, exist_ok=True)
+    ov = pron_map()
+
+    def pron(t):
+        if not t:
+            return ''
+        return ov.get(t) or translit.text(t)
+
+    lessons = []
+    for r in rows('lessons.txt'):
+        lessons.append({'id': r[0], 'title': r[1], 'subtitle': r[2], 'grammar': r[3], 'icon': r[4]})
+
+    words = []
+    for i, r in enumerate(rows('words.txt')):
+        words.append({
+            'id': r[0], 'article': r[1], 'word': r[2], 'plural': r[3],
+            'ar': r[4], 'en': r[5], 'pron': r[6], 'category': r[7],
+            'ex_de': r[8], 'ex_ar': r[9], 'ex_en': r[10], 'lesson': r[11],
+            'level': 'A1', 'plan_day': i // WORDS_PER_DAY + 1,
+            'pron_ex': pron(r[8]),
+        })
+
+    verbs = []
+    for r in rows('verbs.txt'):
+        verbs.append({
+            'id': r[0], 'inf': r[1], 'ar': r[2], 'en': r[3],
+            'present': r[4].split(','), 'praet': r[5], 'perfekt': r[6], 'prep': r[7],
+            'ex_de': r[8], 'ex_ar': r[9], 'ex_en': r[10], 'lesson': r[11], 'level': 'A1',
+            'pron_inf': pron(r[1]), 'pron_present': [pron(f) for f in r[4].split(',')],
+            'pron_praet': pron(r[5]), 'pron_pf': pron(r[6]), 'pron_ex': pron(r[8]),
+        })
+
+    phrases = []
+    for r in rows('phrases.txt'):
+        phrases.append({
+            'id': r[0], 'de': r[1], 'ar': r[2], 'en': r[3], 'category': r[4],
+            'reply': r[5], 'reply_ar': r[6], 'structure': r[7], 'lesson': r[8], 'level': 'A1',
+            'pron': pron(r[1]), 'pron_reply': pron(r[5]),
+        })
+
+    sentences = []
+    for i, r in enumerate(rows('sentences.txt')):
+        sentences.append({'id': r[0], 'de': r[1], 'ar': r[2], 'en': r[3], 'lesson': r[4],
+                          'level': 'A1', 'plan_day': i // 5 + 1, 'pron': pron(r[1])})
+
+    for name, data in (('words', words), ('verbs', verbs), ('phrases', phrases),
+                       ('sentences', sentences), ('lessons', lessons)):
+        with open(os.path.join(ASSETS, name + '.json'), 'w', encoding='utf-8') as fh:
+            json.dump(data, fh, ensure_ascii=False, separators=(',', ':'))
+
+    return words, verbs, phrases, sentences
+
+
+def clips(words, verbs, phrases, sentences):
+    out = []
+    for w in words:
+        full = (w['article'] + ' ' + w['word']).strip() if w['article'] else w['word']
+        out.append((w['id'], full))
+        if w['ex_de']:
+            out.append((w['id'] + '_x', w['ex_de']))
+    for v in verbs:
+        out.append((v['id'] + '_inf', v['inf']))
+        for n, form in enumerate(v['present'], start=1):
+            out.append(('%s_p%d' % (v['id'], n), form))
+        out.append((v['id'] + '_prt', v['praet']))
+        out.append((v['id'] + '_pf', v['perfekt']))
+        if v['ex_de']:
+            out.append((v['id'] + '_ex', v['ex_de']))
+    for p in phrases:
+        out.append((p['id'], p['de']))
+    for s in sentences:
+        out.append((s['id'], s['de']))
+    return out
+
+
+def write_review(words, verbs, phrases, sentences, number):
+    rows_out = []
+    for w in words:
+        rows_out.append((w['id'], w['article'] + ' ' + w['word'] if w['article'] else w['word'], w['pron']))
+        if w['ex_de']:
+            rows_out.append((w['id'] + '_x', w['ex_de'], w['pron_ex']))
+    for v in verbs:
+        rows_out.append((v['id'] + '_inf', v['inf'], v['pron_inf']))
+        for n, form in enumerate(v['present'], start=1):
+            rows_out.append(('%s_p%d' % (v['id'], n), form, v['pron_present'][n - 1]))
+        rows_out.append((v['id'] + '_prt', v['praet'], v['pron_praet']))
+        rows_out.append((v['id'] + '_pf', v['perfekt'], v['pron_pf']))
+        if v['ex_de']:
+            rows_out.append((v['id'] + '_ex', v['ex_de'], v['pron_ex']))
+    for p in phrases:
+        rows_out.append((p['id'], p['de'], p['pron']))
+    for s in sentences:
+        rows_out.append((s['id'], s['de'], s['pron']))
+    path = '/downloads/pron-review-%02d.tsv' % number
+    with open(path, 'w', encoding='utf-8') as fh:
+        fh.write('# id\tGerman\tArabic proposal - correct any line, delete none\n')
+        for i, g, pr in rows_out:
+            fh.write('%s\t%s\t%s\n' % (i, g, pr))
+    print('pron review: %d lines -> %s' % (len(rows_out), path))
+
+
+def write_job(number, items, label):
+    tsv = '/downloads/voicejob-%02d.tsv' % number
+    js = '/downloads/voicejob-%02d.json' % number
+    os.makedirs('/downloads', exist_ok=True)
+    with open(tsv, 'w', encoding='utf-8') as fh:
+        fh.write('# %s\n' % label)
+        for cid, text in items:
+            fh.write('%s\t%s\n' % (cid, text))
+    with open(js, 'w', encoding='utf-8') as fh:
+        json.dump([{'id': c, 'text': t} for c, t in items], fh, ensure_ascii=False, indent=1)
+    digits = [c for c, t in items if any(ch.isdigit() for ch in t)]
+    print('job %02d: %d clips -> %s' % (number, len(items), tsv))
+    if digits:
+        print('  WARNING clips containing digits: %s' % ', '.join(digits[:10]))
+
+
+if __name__ == '__main__':
+    number = int(sys.argv[1]) if len(sys.argv) > 1 else 1
+    label = sys.argv[2] if len(sys.argv) > 2 else 'German A1 app - voice job'
+    words, verbs, phrases, sentences = build()
+    print('words %d | verbs %d | phrases %d | sentences %d | lessons %d'
+          % (len(words), len(verbs), len(phrases), len(sentences),
+             len(rows('lessons.txt'))))
+    write_job(number, clips(words, verbs, phrases, sentences), label)
+    write_review(words, verbs, phrases, sentences, number)

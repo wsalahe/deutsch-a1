@@ -1,0 +1,12 @@
+s001|Guten Morgen, wie geht es dir?|صباح الخير، إزيك؟|Good morning, how are you?|01
+s002|Ich heiße Waleed und ich komme aus Ägypten.|اسمي وليد وأنا من مصر.|My name is Waleed and I am from Egypt.|01
+s003|Ich wohne in Kairo mit meiner Familie.|أنا ساكن في القاهرة مع عيلتي.|I live in Cairo with my family.|03
+s004|Meine Mutter kocht heute Reis mit Fleisch.|ماما بتطبخ النهاردة رز بلحمة.|My mother is cooking rice with meat today.|04
+s005|Ich trinke morgens einen Kaffee, nicht Tee.|بشرب الصبح قهوة، مش شاي.|I drink coffee in the morning, not tea.|04
+s006|Der Zug fährt um acht Uhr nach Berlin.|القطر بيروح برلين الساعة تمانية.|The train goes to Berlin at eight.|07
+s007|Ich arbeite als Lehrer und lerne am Abend Deutsch.|بشتغل مدرس وبتعلم ألماني بالليل.|I work as a teacher and learn German in the evening.|05
+s008|Wie viel kostet das Brot, bitte?|العيش بكام لو سمحت؟|How much does the bread cost, please?|06
+s009|Die Wohnung ist klein, aber sehr schön.|الشقة صغيرة بس حلوة جداً.|The flat is small but very nice.|03
+s010|Ich verstehe nicht, kannst du das wiederholen?|أنا مش فاهم، تقدر تعيد؟|I don't understand, can you repeat that?|01
+s011|Am Wochenende gehe ich mit Freunden ins Kino.|في الويك إند بروح مع أصحابي السينما.|At the weekend I go to the cinema with friends.|11
+s012|Mein Vater arbeitet viel, aber er ist am Freitag zu Hause.|بابا بيشتغل كتير بس يوم الجمعة بيكون في البيت.|My father works a lot, but he is at home on Friday.|03

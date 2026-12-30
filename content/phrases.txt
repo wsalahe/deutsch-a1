@@ -1,0 +1,10 @@
+p001|Guten Morgen!|صباح الخير!|Good morning!|التحيات|Guten Morgen! (أو: Morgen!)|صباح الخير!|تحية رسمية للصباح، بنقولها لحد الساعة 11 تقريباً.|01
+p002|Guten Tag!|نهارك سعيد!|Good day!|التحيات|Guten Tag!|نهارك سعيد!|التحية العامة من الصبح للمسا، رسمية ومحترمة.|01
+p003|Hallo!|أهلاً!|Hello!|التحيات|Hallo!|أهلاً!|تحية غير رسمية مع الأصحاب والشباب في أي وقت.|01
+p004|Wie geht es dir?|إزيك؟|How are you?|التحيات|Mir geht es gut, danke. Und dir?|أنا كويس، شكراً. وأنت؟|السؤال بـ wie، والرد بيبدأ بـ Mir geht es ...|01
+p005|Wie heißt du?|اسمك إيه؟|What is your name?|التعريف|Ich heiße Waleed.|اسمي وليد.|heißt من الفعل heißen، والرد بـ Ich heiße ...|01
+p006|Woher kommst du?|إنت منين؟|Where are you from?|التعريف|Ich komme aus Ägypten.|أنا من مصر.|woher = منين، والرد بـ aus + البلد.|01
+p007|Wo wohnst du?|إنت ساكن فين؟|Where do you live?|التعريف|Ich wohne in Kairo.|أنا ساكن في القاهرة.|wo = فين، والرد بـ in + المدينة.|03
+p008|Entschuldigung!|لو سمحت / آسف|Excuse me!|آداب الكلام|Kein Problem.|مفيش مشكلة.|كلمة واحدة طويلة بتتقال للفت النظر أو للاعتذار.|01
+p009|Danke schön!|شكراً جزيلاً!|Thank you very much!|آداب الكلام|Bitte schön!|العفو!|danke = شكراً، و bitte ليها أكتر من معنى حسب الموقف.|01
+p010|Ich verstehe nicht.|أنا مش فاهم.|I don't understand.|آداب الكلام|Kein Problem, ich wiederhole es.|مفيش مشكلة، هعيدها.|verstehen = يفهم، والنفي بـ nicht في آخر الجملة.|01

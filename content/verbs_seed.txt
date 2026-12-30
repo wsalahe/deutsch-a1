@@ -1,0 +1,12 @@
+v001|sein|يكون|to be|bin,bist,ist,sind,seid,sind|war|ist gewesen||Ich bin aus Ägypten.|أنا من مصر.|I am from Egypt.|01
+v002|haben|يملك/عنده|to have|habe,hast,hat,haben,habt,haben|hatte|hat gehabt||Ich habe einen Bruder.|عندي أخ.|I have a brother.|01
+v003|kommen|يجي|to come|komme,kommst,kommt,kommen,kommt,kommen|kam|ist gekommen|aus +Dat|Ich komme aus Kairo.|أنا جاي من القاهرة.|I come from Cairo.|01
+v004|gehen|يروح|to go|gehe,gehst,geht,gehen,geht,gehen|ging|ist gegangen||Ich gehe zur Arbeit.|بروح الشغل.|I go to work.|14
+v005|wohnen|يسكن|to live|wohne,wohnst,wohnt,wohnen,wohnt,wohnen|wohnte|hat gewohnt|in +Dat|Ich wohne in Kairo.|أنا ساكن في القاهرة.|I live in Cairo.|03
+v006|arbeiten|يشتغل|to work|arbeite,arbeitest,arbeitet,arbeiten,arbeitet,arbeiten|arbeitete|hat gearbeitet|als +Nom|Ich arbeite als Lehrer.|بشتغل مدرس.|I work as a teacher.|05
+v007|lernen|يتعلم|to learn|lerne,lernst,lernt,lernen,lernt,lernen|lernte|hat gelernt||Ich lerne Deutsch.|بتعلم ألماني.|I learn German.|05
+v008|sprechen|يتكلم|to speak|spreche,sprichst,spricht,sprechen,sprecht,sprechen|sprach|hat gesprochen|über +Akk|Ich spreche ein bisschen Deutsch.|بتكلم ألماني شوية.|I speak a little German.|01
+v009|essen|ياكل|to eat|esse,isst,isst,essen,esst,essen|aß|hat gegessen||Ich esse Brot mit Käse.|بأكل عيش بجبنة.|I eat bread with cheese.|04
+v010|trinken|يشرب|to drink|trinke,trinkst,trinkt,trinken,trinkt,trinken|trank|hat getrunken||Ich trinke Kaffee am Morgen.|بشرب قهوة الصبح.|I drink coffee in the morning.|04
+v011|kaufen|يشتري|to buy|kaufe,kaufst,kauft,kaufen,kauft,kaufen|kaufte|hat gekauft||Ich kaufe Brot im Laden.|بشتري عيش من المحل.|I buy bread at the shop.|06
+v012|fahren|يسوق/يروح بـ|to go (by vehicle)|fahre,fährst,fährt,fahren,fahrt,fahren|fuhr|ist gefahren|nach +Dat|Ich fahre mit dem Bus.|بروح بالأتوبيس.|I go by bus.|07
