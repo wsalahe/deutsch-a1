@@ -30,7 +30,7 @@ import com.wsalahe.deutscha1.ui.theme.LocalAppColors
 @Composable
 fun ProgressScreen(repo: ContentRepo, store: ProgressStore, onBack: () -> Unit) {
     val colors = LocalAppColors.current
-    val days = store.lastDays(365)
+    val days = store.lastDays(84)
     LazyColumn(
         modifier = Modifier.fillMaxSize(),
         contentPadding = PaddingValues(16.dp),
@@ -56,16 +56,16 @@ fun ProgressScreen(repo: ContentRepo, store: ProgressStore, onBack: () -> Unit) 
                     .background(colors.card)
                     .padding(14.dp)
             ) {
-                Text(text = "آخر 365 يوم", fontSize = 15.sp, fontWeight = FontWeight.Bold)
+                Text(text = "آخر ١٢ أسبوع", fontSize = 15.sp, fontWeight = FontWeight.Bold)
                 Spacer(Modifier.height(4.dp))
-                Muted(text = "كل مربع يوم. الملوّن يعني إنك اشتغلت فيه.")
+                Muted(text = "كل مربع يوم، وآخر مربع هو النهاردة. الملوّن يعني إنك اشتغلت فيه.")
                 Spacer(Modifier.height(10.dp))
                 for (row in days.chunked(7)) {
-                    Row(horizontalArrangement = Arrangement.spacedBy(3.dp)) {
+                    Row(horizontalArrangement = Arrangement.spacedBy(4.dp)) {
                         for (active in row) {
                             Box(
                                 modifier = Modifier
-                                    .size(11.dp)
+                                    .size(13.dp)
                                     .clip(RoundedCornerShape(3.dp))
                                     .background(if (active) colors.good else colors.cardAlt)
                             )

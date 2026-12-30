@@ -32,6 +32,7 @@ import com.wsalahe.deutscha1.data.ContentRepo
 import com.wsalahe.deutscha1.data.ProgressStore
 import com.wsalahe.deutscha1.data.Verb
 import com.wsalahe.deutscha1.ui.components.AudioButton
+import com.wsalahe.deutscha1.ui.components.ExpandChevron
 import com.wsalahe.deutscha1.ui.components.Divider
 import com.wsalahe.deutscha1.ui.components.LtrText
 import com.wsalahe.deutscha1.ui.components.Muted
@@ -80,10 +81,13 @@ private fun VerbCard(verb: Verb, play: (String, String, Boolean) -> Unit) {
             Spacer(Modifier.size(6.dp))
             AudioButton(onClick = { play(verb.audioId, verb.inf, false) })
             if (verb.prep.isNotEmpty()) {
+                Spacer(Modifier.size(4.dp))
                 Tag(text = verb.prep, color = colors.prep)
             }
             Spacer(Modifier.weight(1f))
             Muted(text = verb.ar, size = 13)
+            Spacer(Modifier.size(2.dp))
+            ExpandChevron(open)
         }
         Spacer(Modifier.height(4.dp))
         Row(verticalAlignment = Alignment.CenterVertically) {
@@ -121,7 +125,7 @@ private fun VerbCard(verb: Verb, play: (String, String, Boolean) -> Unit) {
                     }
                     AudioButton(
                         onClick = { play(verb.id + "_p" + (i + 1), form, false) },
-                        size = 30
+                        size = 36
                     )
                 }
             }
@@ -159,6 +163,6 @@ private fun FormRow(label: String, value: String, pron: String, audioId: String,
             Muted(text = pron, size = 12)
             Spacer(Modifier.size(4.dp))
         }
-        AudioButton(onClick = { play(audioId, value, false) }, size = 30)
+        AudioButton(onClick = { play(audioId, value, false) }, size = 36)
     }
 }

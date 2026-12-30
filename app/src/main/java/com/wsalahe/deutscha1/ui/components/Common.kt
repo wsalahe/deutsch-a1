@@ -138,6 +138,16 @@ fun PinButton(on: Boolean, onClick: () -> Unit) {
 }
 
 @Composable
+fun ExpandChevron(open: Boolean) {
+    val colors = LocalAppColors.current
+    Text(
+        text = if (open) "▴" else "▾",
+        fontSize = 16.sp,
+        color = colors.muted
+    )
+}
+
+@Composable
 fun SectionTitle(text: String, trailing: @Composable (() -> Unit)? = null) {
     Row(
         modifier = Modifier.fillMaxWidth(),

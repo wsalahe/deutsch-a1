@@ -36,6 +36,7 @@ import com.wsalahe.deutscha1.data.ProgressStore
 import com.wsalahe.deutscha1.data.Word
 import com.wsalahe.deutscha1.ui.components.ArticleChip
 import com.wsalahe.deutscha1.ui.components.AudioButton
+import com.wsalahe.deutscha1.ui.components.ExpandChevron
 import com.wsalahe.deutscha1.ui.components.LtrText
 import com.wsalahe.deutscha1.ui.components.Muted
 import com.wsalahe.deutscha1.ui.components.PinButton
@@ -132,10 +133,11 @@ private fun WordCard(word: Word, store: ProgressStore, play: (String, String, Bo
             Spacer(Modifier.weight(1f))
             PinButton(on = store.pinned.contains(word.id)) { store.togglePinned(word.id) }
             StarButton(on = store.favourites.contains(word.id)) { store.toggleFavourite(word.id) }
+            ExpandChevron(open)
         }
         Spacer(Modifier.height(2.dp))
         Row(verticalAlignment = Alignment.CenterVertically) {
-            Text(text = word.ar, fontSize = 14.sp)
+            Text(text = word.ar, fontSize = 14.sp, modifier = Modifier.weight(1f, fill = false))
             Spacer(Modifier.size(8.dp))
             Tag(text = word.en, color = colors.muted)
         }
