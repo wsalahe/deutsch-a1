@@ -82,6 +82,7 @@ private fun CourseRow(lesson: com.wsalahe.deutscha1.data.CourseLesson, onOpen: (
                 Text(text = lesson.title, fontSize = 15.sp, fontWeight = FontWeight.SemiBold)
                 Muted(text = lesson.subtitle, size = 11)
             }
+            Spacer(Modifier.size(8.dp))
             Tag(text = lesson.words.size.toString() + " كلمة", color = colors.das)
         }
     }
@@ -116,6 +117,7 @@ private fun LessonRow(lesson: Lesson, repo: ContentRepo, store: ProgressStore, o
                 Text(text = lesson.title, fontSize = 15.sp, fontWeight = FontWeight.SemiBold)
                 Muted(text = lesson.subtitle, size = 11)
             }
+            Spacer(Modifier.size(8.dp))
             Tag(text = words.size.toString() + " كلمة", color = colors.das)
         }
         if (lesson.grammar.isNotEmpty()) {
