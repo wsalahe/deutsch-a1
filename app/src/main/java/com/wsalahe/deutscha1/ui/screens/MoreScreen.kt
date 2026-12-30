@@ -31,6 +31,7 @@ import androidx.compose.ui.unit.sp
 import com.wsalahe.deutscha1.BuildConfig
 import com.wsalahe.deutscha1.data.ContentRepo
 import com.wsalahe.deutscha1.data.ProgressStore
+import com.wsalahe.deutscha1.ui.components.LtrText
 import com.wsalahe.deutscha1.ui.components.Muted
 import com.wsalahe.deutscha1.ui.theme.LocalAppColors
 
@@ -127,12 +128,7 @@ private fun Tile(title: String, subtitle: String, color: androidx.compose.ui.gra
                 color = MaterialTheme.colorScheme.onSurface,
                 modifier = Modifier.weight(1f)
             )
-            Icon(
-                imageVector = androidx.compose.material.icons.Icons.Filled.KeyboardArrowLeft,
-                contentDescription = null,
-                tint = colors.muted,
-                modifier = Modifier.size(20.dp)
-            )
+            LtrText(text = "‹", size = 20, color = colors.muted, maxLines = 1)
         }
         Spacer(Modifier.height(4.dp))
         Muted(text = subtitle, size = 12)
