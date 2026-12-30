@@ -12,6 +12,7 @@ class ContentRepo(context: Context) {
     val sentences: List<Sentence>
     val lessons: List<Lesson>
     val reading: List<ReadingItem>
+    val course: List<CourseLesson>
 
     init {
         words = parse(context, "words.json") { o ->
@@ -87,6 +88,43 @@ class ContentRepo(context: Context) {
                 pron = o.optString("pron")
             )
         }
+        course = parse(context, "course.json") { o ->
+            val gArr = o.optJSONArray("grammar") ?: JSONArray()
+            val grammar = ArrayList<GrammarRow>()
+            for (i in 0 until gArr.length()) {
+                val g = gArr.getJSONObject(i)
+                grammar.add(GrammarRow(g.optString("item"), g.optString("meaning"), g.optString("note")))
+            }
+            val eArr = o.optJSONArray("examples") ?: JSONArray()
+            val examples = ArrayList<LessonExample>()
+            for (i in 0 until eArr.length()) {
+                val e = eArr.getJSONObject(i)
+                examples.add(LessonExample(e.optString("de"), e.optString("ar"), e.optString("pron"), e.optString("audio")))
+            }
+            val dArr = o.optJSONArray("dialogue") ?: JSONArray()
+            val dialogue = ArrayList<DialogueLine>()
+            for (i in 0 until dArr.length()) {
+                val d = dArr.getJSONObject(i)
+                dialogue.add(
+                    DialogueLine(
+                        d.optString("speaker"), d.optString("gender"), d.optString("de"),
+                        d.optString("ar"), d.optString("pron"), d.optString("audio")
+                    )
+                )
+            }
+            CourseLesson(
+                id = o.getString("id"),
+                day = o.optInt("day", 0),
+                title = o.optString("title"),
+                subtitle = o.optString("subtitle"),
+                explain = o.optString("explain"),
+                note = o.optString("note"),
+                explainAudio = o.optString("explain_audio"),
+                grammar = grammar,
+                examples = examples,
+                dialogue = dialogue
+            )
+        }
         reading = parse(context, "reading.json") { o ->
             val arr = o.optJSONArray("examples") ?: JSONArray()
             val ex = ArrayList<ReadingExample>()
@@ -130,6 +168,8 @@ class ContentRepo(context: Context) {
     fun sentencesForDay(day: Int): List<Sentence> = sentences.filter { it.planDay == day }
 
     fun word(id: String): Word? = words.firstOrNull { it.id == id }
+
+    fun courseLesson(id: String): CourseLesson? = course.firstOrNull { it.id == id }
 
     fun search(query: String): List<Word> {
         val q = query.trim()

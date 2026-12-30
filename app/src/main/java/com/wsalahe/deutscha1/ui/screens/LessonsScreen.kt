@@ -46,8 +46,45 @@ fun LessonsScreen(repo: ContentRepo, store: ProgressStore, onOpen: (String) -> U
                 Muted(text = "١٤ درس A1 — كلمات وجرامر ومثال لكل كلمة")
             }
         }
-        items(repo.lessons) { lesson ->
-            LessonRow(lesson, repo, store, onOpen)
+        if (repo.course.isNotEmpty()) {
+            items(repo.course, key = { it.id }) { lesson ->
+                CourseRow(lesson, onOpen)
+            }
+        } else {
+            items(repo.lessons) { lesson ->
+                LessonRow(lesson, repo, store, onOpen)
+            }
+        }
+    }
+}
+
+@Composable
+private fun CourseRow(lesson: com.wsalahe.deutscha1.data.CourseLesson, onOpen: (String) -> Unit) {
+    val colors = LocalAppColors.current
+    Column(
+        modifier = Modifier
+            .fillMaxWidth()
+            .clip(RoundedCornerShape(18.dp))
+            .background(colors.card)
+            .clickable { onOpen(lesson.id) }
+            .padding(14.dp)
+    ) {
+        Row(verticalAlignment = Alignment.CenterVertically) {
+            Box(
+                modifier = Modifier
+                    .size(40.dp)
+                    .clip(RoundedCornerShape(12.dp))
+                    .background(colors.der.copy(alpha = 0.14f)),
+                contentAlignment = Alignment.Center
+            ) {
+                Text(text = lesson.day.toString(), fontSize = 15.sp, fontWeight = FontWeight.Bold, color = colors.der)
+            }
+            Spacer(Modifier.size(10.dp))
+            Column(modifier = Modifier.weight(1f)) {
+                Text(text = lesson.title, fontSize = 15.sp, fontWeight = FontWeight.SemiBold)
+                Muted(text = lesson.subtitle, size = 11)
+            }
+            Tag(text = "يوم " + lesson.day, color = colors.das)
         }
     }
 }

@@ -92,6 +92,32 @@ data class Lesson(
 
 data class SrsState(val due: Long, val box: Int)
 
+data class GrammarRow(val item: String, val meaning: String, val note: String)
+
+data class LessonExample(val de: String, val ar: String, val pron: String, val audio: String)
+
+data class DialogueLine(
+    val speaker: String,
+    val gender: String,
+    val de: String,
+    val ar: String,
+    val pron: String,
+    val audio: String
+)
+
+data class CourseLesson(
+    val id: String,
+    val day: Int,
+    val title: String,
+    val subtitle: String,
+    val explain: String,
+    val note: String,
+    val explainAudio: String,
+    val grammar: List<GrammarRow>,
+    val examples: List<LessonExample>,
+    val dialogue: List<DialogueLine>
+)
+
 data class ReadingExample(
     val de: String,
     val pron: String,

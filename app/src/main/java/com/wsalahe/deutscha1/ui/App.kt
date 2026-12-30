@@ -48,6 +48,7 @@ import com.wsalahe.deutscha1.data.ProgressStore
 import com.wsalahe.deutscha1.ui.components.Tag
 import com.wsalahe.deutscha1.ui.screens.DictionaryScreen
 import com.wsalahe.deutscha1.ui.screens.FlashcardScreen
+import com.wsalahe.deutscha1.ui.screens.LessonScreen
 import com.wsalahe.deutscha1.ui.screens.LessonsScreen
 import com.wsalahe.deutscha1.ui.screens.MoreScreen
 import com.wsalahe.deutscha1.ui.screens.ProgressScreen
@@ -64,6 +65,7 @@ sealed class Screen {
     object Dictionary : Screen()
     object Verbs : Screen()
     object Cards : Screen()
+    data class Practice(val lessonId: String) : Screen()
     object Progress : Screen()
     object Reading : Screen()
     object More : Screen()
@@ -99,7 +101,8 @@ fun AppRoot(repo: ContentRepo, store: ProgressStore, audio: AudioPlayer) {
     val title = when (screen) {
         Screen.Today -> "ألماني من الصفر"
         Screen.Lessons -> "الدروس"
-        is Screen.LessonDetail -> "بطاقات الدرس"
+        is Screen.LessonDetail -> "الدرس"
+        is Screen.Practice -> "تمارين الدرس"
         Screen.Dictionary -> "القاموس"
         Screen.Verbs -> "الأفعال"
         Screen.Cards -> "مراجعة"
@@ -108,7 +111,8 @@ fun AppRoot(repo: ContentRepo, store: ProgressStore, audio: AudioPlayer) {
         Screen.More -> "المزيد"
     }
 
-    val detail = screen is Screen.LessonDetail || screen == Screen.Cards || screen == Screen.Progress
+    val detail = screen is Screen.LessonDetail || screen is Screen.Practice ||
+        screen == Screen.Cards || screen == Screen.Progress
 
     CompositionLocalProvider(LocalLayoutDirection provides LayoutDirection.Rtl) {
         Scaffold(
@@ -186,12 +190,19 @@ fun AppRoot(repo: ContentRepo, store: ProgressStore, audio: AudioPlayer) {
                         store = store,
                         onOpen = { screen = Screen.LessonDetail(it) }
                     )
-                    is Screen.LessonDetail -> FlashcardScreen(
+                    is Screen.LessonDetail -> LessonScreen(
                         repo = repo,
                         store = store,
                         play = play,
                         lessonId = s.id,
-                        onDone = { screen = Screen.Lessons }
+                        onStartPractice = { screen = Screen.Practice(it) }
+                    )
+                    is Screen.Practice -> FlashcardScreen(
+                        repo = repo,
+                        store = store,
+                        play = play,
+                        lessonId = s.lessonId,
+                        onDone = { screen = Screen.LessonDetail(s.lessonId) }
                     )
                     Screen.Dictionary -> DictionaryScreen(
                         repo = repo,
