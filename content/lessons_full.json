@@ -1103,5 +1103,379 @@
     "ar": "أيوه، هتصل بيك الساعة تمانية."
    }
   ]
+ },
+ {
+  "id": "13",
+  "day": 13,
+  "title": "الملابس والألوان",
+  "subtitle": "الصفة قبل الاسم وخد بالك من النهاية",
+  "explain": "لما تحط صفة قبل الاسم، الصفة بتاخد نهاية صغيرة حسب أداة الاسم. مع die بتبقى النهاية e: die rote Jacke. مع ein والاسم مذكر بتبقى er: ein roter Pullover. مع ein والاسم محايد بتبقى es: ein blaues Hemd. القاعدة الكاملة كبيرة، وفي A1 محتاج التلاتة دول بس، وهتلاقيهم في الجدول تحت. وفي المحل بيسألوك Kann ich Ihnen helfen؟ وبتقول Ich schaue nur لو بتتفرج بس.",
+  "note": "الألوان: rot أحمر، blau أزرق، grün أخضر، schwarz أسود، weiß أبيض، gelb أصفر.",
+  "grammar": [
+   {
+    "item": "die rote Jacke",
+    "meaning": "الجاكيت الأحمر",
+    "note": "مع die النهاية e"
+   },
+   {
+    "item": "ein roter Pullover",
+    "meaning": "بلوفر أحمر",
+    "note": "مع ein مذكر النهاية er"
+   },
+   {
+    "item": "ein blaues Hemd",
+    "meaning": "قميص أزرق",
+    "note": "مع ein محايد النهاية es"
+   },
+   {
+    "item": "anprobieren",
+    "meaning": "يقيس",
+    "note": "Kann ich das anprobieren؟"
+   },
+   {
+    "item": "passen",
+    "meaning": "ييجي على المقاس",
+    "note": "Das passt mir gut"
+   }
+  ],
+  "examples": [
+   {
+    "de": "Ich möchte die rote Jacke anprobieren.",
+    "ar": "عايز أقيس الجاكيت الأحمر."
+   },
+   {
+    "de": "Haben Sie einen blauen Pullover?",
+    "ar": "عندكم بلوفر أزرق؟"
+   },
+   {
+    "de": "Das Hemd ist zu klein.",
+    "ar": "القميص صغير أوي."
+   },
+   {
+    "de": "Die Schuhe passen mir gut.",
+    "ar": "الجزم مظبوطة عليّا."
+   },
+   {
+    "de": "Ich brauche eine schwarze Hose.",
+    "ar": "محتاج بنطلون أسود."
+   }
+  ],
+  "dialogue": [
+   {
+    "speaker": "Verkäuferin",
+    "gender": "f",
+    "de": "Kann ich Ihnen helfen?",
+    "ar": "أقدر أساعد حضرتك؟"
+   },
+   {
+    "speaker": "Waleed",
+    "gender": "m",
+    "de": "Ja, ich suche eine Jacke.",
+    "ar": "أيوه، بدور على جاكيت."
+   },
+   {
+    "speaker": "Verkäuferin",
+    "gender": "f",
+    "de": "Welche Größe haben Sie?",
+    "ar": "مقاس حضرتك كام؟"
+   },
+   {
+    "speaker": "Waleed",
+    "gender": "m",
+    "de": "Größe zweiundfünfzig. Haben Sie eine blaue Jacke?",
+    "ar": "مقاس اتنين وخمسين. عندكم جاكيت أزرق؟"
+   },
+   {
+    "speaker": "Verkäuferin",
+    "gender": "f",
+    "de": "Ja, hier. Möchten Sie sie anprobieren?",
+    "ar": "أيوه، اتفضل. تحب تقيسها؟"
+   },
+   {
+    "speaker": "Waleed",
+    "gender": "m",
+    "de": "Ja, gern. Sie passt gut. Ich nehme sie.",
+    "ar": "أيوه، لو سمحتي. مظبوطة. هاخدها."
+   }
+  ]
+ },
+ {
+  "id": "14",
+  "day": 14,
+  "title": "التسوق والأسعار",
+  "subtitle": "Wie viel kostet das؟ وأدوات الإشارة",
+  "explain": "لما تسأل عن السعر: Wie viel kostet das؟ أو Was kostet das؟ ولما تشاور على حاجة معينة: diese Jacke (دي)، dieser Pullover (ده)، dieses Hemd (ده للمحايد). في السوبر ماركت بتسمع Kassieren bitte أو Bitte zur Kasse. ولو عايز تعرف فيه خصم: Ist das im Angebot؟",
+  "note": "الكلمة دي بتتغير مع الاسم: dieser مذكر، diese مؤنث، dieses محايد. نفس فكرة ein/eine.",
+  "grammar": [
+   {
+    "item": "Wie viel kostet das?",
+    "meaning": "ده بكام؟",
+    "note": "السؤال الأساسي"
+   },
+   {
+    "item": "dieser / diese / dieses",
+    "meaning": "ده / دي / ده",
+    "note": "حسب أداة الاسم"
+   },
+   {
+    "item": "teuer / billig",
+    "meaning": "غالي / رخيص",
+    "note": "Das ist zu teuer"
+   },
+   {
+    "item": "das Angebot",
+    "meaning": "عرض/خصم",
+    "note": "Heute im Angebot"
+   },
+   {
+    "item": "bar / mit Karte",
+    "meaning": "كاش / بالكارت",
+    "note": "Zahlen Sie bar oder mit Karte؟"
+   }
+  ],
+  "examples": [
+   {
+    "de": "Wie viel kostet diese Jacke?",
+    "ar": "الجاكيت ده بكام؟"
+   },
+   {
+    "de": "Das ist zu teuer.",
+    "ar": "ده غالي أوي."
+   },
+   {
+    "de": "Ich nehme dieses Hemd.",
+    "ar": "هاخد القميص ده."
+   },
+   {
+    "de": "Kann ich mit Karte zahlen?",
+    "ar": "أقدر أدفع بالكارت؟"
+   },
+   {
+    "de": "Ist das im Angebot?",
+    "ar": "ده عليه خصم؟"
+   }
+  ],
+  "dialogue": [
+   {
+    "speaker": "Waleed",
+    "gender": "m",
+    "de": "Wie viel kostet dieser Pullover?",
+    "ar": "البلوفر ده بكام؟"
+   },
+   {
+    "speaker": "Verkäufer",
+    "gender": "m",
+    "de": "Er kostet neunundzwanzig Euro.",
+    "ar": "بتسعة وعشرين يورو."
+   },
+   {
+    "speaker": "Waleed",
+    "gender": "m",
+    "de": "Das ist günstig. Ich nehme ihn.",
+    "ar": "ده رخيص. هاخده."
+   },
+   {
+    "speaker": "Verkäufer",
+    "gender": "m",
+    "de": "Zahlen Sie bar oder mit Karte?",
+    "ar": "تدفع كاش ولا بالكارت؟"
+   },
+   {
+    "speaker": "Waleed",
+    "gender": "m",
+    "de": "Mit Karte, bitte.",
+    "ar": "بالكارت لو سمحت."
+   }
+  ]
+ },
+ {
+  "id": "15",
+  "day": 15,
+  "title": "المدينة والمواصلات",
+  "subtitle": "mit + Dativ، وإزاي تسأل عن الطريق",
+  "explain": "لما تقول بتروح إزاي، بتستخدم mit وبعدها الاسم بيتغير: mit dem Bus، mit der Bahn، mit dem Fahrrad. لاحظ: der بيتحول لـ dem، و die بتتحول لـ der، و das بيفضل dem. الحالة دي اسمها Dativ. ولما تسأل عن الطريق: Wie komme ich zum Bahnhof؟ والرد: Gehen Sie geradeaus، dann links.",
+  "note": "mit dem Bus = بالأتوبيس. متقولش mit der Bus — الأداة لازم تتغير بعد mit.",
+  "grammar": [
+   {
+    "item": "mit dem Bus",
+    "meaning": "بالأتوبيس",
+    "note": "der → dem بعد mit"
+   },
+   {
+    "item": "mit der U-Bahn",
+    "meaning": "بالمترو",
+    "note": "die → der بعد mit"
+   },
+   {
+    "item": "zu Fuß",
+    "meaning": "على رجليّا",
+    "note": "مش mit"
+   },
+   {
+    "item": "umsteigen",
+    "meaning": "يغيّر مواصلة",
+    "note": "Sie müssen umsteigen"
+   },
+   {
+    "item": "die Haltestelle",
+    "meaning": "الموقف",
+    "note": "Wo ist die Haltestelle؟"
+   }
+  ],
+  "examples": [
+   {
+    "de": "Ich fahre mit dem Bus zur Arbeit.",
+    "ar": "بروح الشغل بالأتوبيس."
+   },
+   {
+    "de": "Sie können mit der U-Bahn fahren.",
+    "ar": "تقدروا تروحوا بالمترو."
+   },
+   {
+    "de": "Ich gehe zu Fuß, das ist näher.",
+    "ar": "هروح على رجليّا، ده أقرب."
+   },
+   {
+    "de": "Wo ist die nächste Haltestelle?",
+    "ar": "فين أقرب موقف؟"
+   },
+   {
+    "de": "Sie müssen am Hauptbahnhof umsteigen.",
+    "ar": "لازم تغيّر في المحطة الرئيسية."
+   }
+  ],
+  "dialogue": [
+   {
+    "speaker": "Waleed",
+    "gender": "m",
+    "de": "Entschuldigung, wie komme ich zum Bahnhof?",
+    "ar": "لو سمحت، أروح المحطة إزاي؟"
+   },
+   {
+    "speaker": "Passantin",
+    "gender": "f",
+    "de": "Fahren Sie mit der U-Bahn, Linie drei.",
+    "ar": "روح بالمترو، خط تلاتة."
+   },
+   {
+    "speaker": "Waleed",
+    "gender": "m",
+    "de": "Wo ist die Haltestelle?",
+    "ar": "فين الموقف؟"
+   },
+   {
+    "speaker": "Passantin",
+    "gender": "f",
+    "de": "Gehen Sie geradeaus, dann links.",
+    "ar": "امشي على طول، وبعدين شمال."
+   },
+   {
+    "speaker": "Waleed",
+    "gender": "m",
+    "de": "Muss ich umsteigen?",
+    "ar": "لازم أغيّر مواصلة؟"
+   },
+   {
+    "speaker": "Passantin",
+    "gender": "f",
+    "de": "Nein, nur fünf Minuten mit der U-Bahn.",
+    "ar": "لأ، خمس دقايق بس بالمترو."
+   }
+  ]
+ },
+ {
+  "id": "16",
+  "day": 16,
+  "title": "السفر والقطر",
+  "subtitle": "nach و zu و in، والتذكرة",
+  "explain": "لما تسافر لمدينة بتقول nach: nach Berlin، nach München. ولما تروح لمكان فيه شخص أو مؤسسة بتقول zu: zum Bahnhof، zur Post. ولما تدخل لمكان مقفول بتقول in: in die Stadt. وفي المحطة بتقول: Einmal nach Berlin, bitte — يعني تذكرة لبرلين. وبنسأل: Wann fährt der Zug? و Von welchem Gleis?",
+  "note": "nach للمدن والبلاد من غير أداة، و zu للمكان اللي بتروح له (zum = zu dem، zur = zu der).",
+  "grammar": [
+   {
+    "item": "nach Berlin",
+    "meaning": "لبرلين",
+    "note": "للمدن والبلاد"
+   },
+   {
+    "item": "zum Bahnhof",
+    "meaning": "للمحطة",
+    "note": "zum = zu dem"
+   },
+   {
+    "item": "zur Post",
+    "meaning": "للبوسطة",
+    "note": "zur = zu der"
+   },
+   {
+    "item": "die Fahrkarte",
+    "meaning": "التذكرة",
+    "note": "Einmal nach Berlin, bitte"
+   },
+   {
+    "item": "das Gleis",
+    "meaning": "السكة",
+    "note": "Von welchem Gleis؟"
+   }
+  ],
+  "examples": [
+   {
+    "de": "Ich fahre morgen nach Berlin.",
+    "ar": "مسافر بكرة برلين."
+   },
+   {
+    "de": "Wann fährt der nächste Zug?",
+    "ar": "القطر الجاي امتى؟"
+   },
+   {
+    "de": "Von welchem Gleis fährt der Zug?",
+    "ar": "القطر بيقوم من أنهي سكة؟"
+   },
+   {
+    "de": "Einmal nach Berlin, bitte.",
+    "ar": "تذكرة لبرلين لو سمحت."
+   },
+   {
+    "de": "Ich gehe zum Bahnhof.",
+    "ar": "بروح المحطة."
+   }
+  ],
+  "dialogue": [
+   {
+    "speaker": "Waleed",
+    "gender": "m",
+    "de": "Guten Tag, einmal nach Berlin, bitte.",
+    "ar": "نهارك سعيد، تذكرة لبرلين لو سمحت."
+   },
+   {
+    "speaker": "Beamter",
+    "gender": "m",
+    "de": "Einfach oder hin und zurück?",
+    "ar": "روح بس ولا رايح جاي؟"
+   },
+   {
+    "speaker": "Waleed",
+    "gender": "m",
+    "de": "Einfach, bitte. Wann fährt der Zug?",
+    "ar": "روح بس. القطر بيقوم امتى؟"
+   },
+   {
+    "speaker": "Beamter",
+    "gender": "m",
+    "de": "Um vierzehn Uhr dreißig, von Gleis fünf.",
+    "ar": "الساعة اتنين ونص، من سكة خمسة."
+   },
+   {
+    "speaker": "Waleed",
+    "gender": "m",
+    "de": "Danke. Muss ich umsteigen?",
+    "ar": "شكراً. لازم أغيّر؟"
+   },
+   {
+    "speaker": "Beamter",
+    "gender": "m",
+    "de": "Nein, der Zug fährt direkt.",
+    "ar": "لأ، القطر مباشر."
+   }
+  ]
  }
 ]
