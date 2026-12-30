@@ -38,3 +38,103 @@ w037|der|Tag|Tage|يوم|day|دِير تاغ|الوقت والأرقام|Der Tag
 w038|die|Woche|Wochen|أسبوع|week|دِي ڤوخِه|الوقت والأرقام|Die Woche hat sieben Tage.|الأسبوع فيه سبع أيام.|The week has seven days.|02
 w039|die|Zeit|Zeiten|وقت|time|دِي تسايت|الوقت والأرقام|Ich habe keine Zeit.|مفيش وقت عندي.|I have no time.|02
 w040|das|Geld|Geld|فلوس|money|داس غِيلت|التسوق والفلوس|Ich habe kein Geld dabei.|معايا فلوس؟ لأ.|I don't have money with me.|06
+w041||eins||واحد|one||الوقت والأرقام|Eins, zwei, drei.|واحد، اتنين، تلاتة.|One, two, three.|02
+w042||zwei||اتنين|two||الوقت والأرقام|Zwei Kaffee, bitte.|اتنين قهوة لو سمحت.|Two coffees, please.|02
+w043||drei||تلاتة|three||الوقت والأرقام|Ich habe drei Brüder.|عندي تلاتة إخوات.|I have three brothers.|02
+w044||vier||أربعة|four||الوقت والأرقام|Das Zimmer hat vier Fenster.|الأوضة فيها أربع شبابيك.|The room has four windows.|02
+w045||fünf||خمسة|five||الوقت والأرقام|Ich arbeite fünf Tage pro Woche.|بشتغل خمس أيام في الأسبوع.|I work five days a week.|02
+w046||sechs||ستة|six||الوقت والأرقام|Der Junge ist sechs Jahre alt.|الولد عنده ست سنين.|The boy is six years old.|02
+w047||sieben||سبعة|seven||الوقت والأرقام|Die Woche hat sieben Tage.|الأسبوع فيه سبع أيام.|The week has seven days.|02
+w048||acht||تمانية|eight||الوقت والأرقام|Der Kurs beginnt um acht Uhr.|الكورس بيبدأ الساعة تمانية.|The course starts at eight.|02
+w049||neun||تسعة|nine||الوقت والأرقام|Ich arbeite neun Stunden am Tag.|بشتغل تسع ساعات في اليوم.|I work nine hours a day.|02
+w050||zehn||عشرة|ten||الوقت والأرقام|Ich lerne zehn Wörter pro Tag.|بتعلم عشر كلمات في اليوم.|I learn ten words a day.|02
+w051||zwanzig||عشرين|twenty||الوقت والأرقام|Das kostet zwanzig Euro.|ده بعشرين يورو.|That costs twenty euros.|02
+w052||hundert||مية|hundred||الوقت والأرقام|Das Buch hat hundert Seiten.|الكتاب فيه مية صفحة.|The book has a hundred pages.|02
+w053|die|Stunde|Stunden|ساعة (مدة)|hour||الوقت والأرقام|Der Kurs dauert zwei Stunden.|الكورس مدته ساعتين.|The course lasts two hours.|02
+w054|die|Minute|Minuten|دقيقة|minute||الوقت والأرقام|Warte eine Minute, bitte.|استنى دقيقة لو سمحت.|Wait a minute, please.|02
+w055|der|Montag|Montage|الاتنين|Monday||الوقت والأرقام|Am Montag arbeite ich.|يوم الاتنين بشتغل.|On Monday I work.|02
+w056|der|Freitag|Freitage|الجمعة|Friday||الوقت والأرقام|Am Freitag bin ich zu Hause.|يوم الجمعة بكون في البيت.|On Friday I am at home.|02
+w057|der|Samstag|Samstage|السبت|Saturday||الوقت والأرقام|Am Samstag gehe ich einkaufen.|يوم السبت بروح أشتري.|On Saturday I go shopping.|02
+w058|der|Sonntag|Sonntage|الحد|Sunday||الوقت والأرقام|Am Sonntag ruhe ich mich aus.|يوم الحد برتاح.|On Sunday I rest.|02
+w059|der|Morgen|Morgen|صباح|morning||الوقت والأرقام|Am Morgen trinke ich Kaffee.|الصبح بشرب قهوة.|In the morning I drink coffee.|02
+w060|der|Abend|Abende|مسا|evening||الوقت والأرقام|Am Abend sehe ich fern.|بالليل بتفرج على التلفزيون.|In the evening I watch TV.|02
+w061|die|Nacht|Nächte|ليل|night||الوقت والأرقام|Die Nacht war lang.|الليل كان طويل.|The night was long.|02
+w062|das|Wochenende|Wochenenden|ويك إند|weekend||الوقت والأرقام|Am Wochenende habe ich frei.|الويك إند عندي أجازة.|At the weekend I am off.|02
+w063|der|Kühlschrank|Kühlschränke|تلاجة|fridge||الأكل والشرب|Die Milch ist im Kühlschrank.|اللبن في التلاجة.|The milk is in the fridge.|04
+w064|das|Frühstück|Frühstücke|فطار|breakfast||الأكل والشرب|Das Frühstück ist um sieben.|الفطار الساعة سبعة.|Breakfast is at seven.|04
+w065|das|Mittagessen|Mittagessen|غدا|lunch||الأكل والشرب|Das Mittagessen ist fertig.|الغدا جاهز.|Lunch is ready.|04
+w066|das|Abendessen|Abendessen|عشا|dinner||الأكل والشرب|Wir essen Abendessen um acht.|بنتعشى الساعة تمانية.|We eat dinner at eight.|04
+w067|das|Restaurant|Restaurants|مطعم|restaurant||الأكل والشرب|Das Restaurant ist gut.|المطعم كويس.|The restaurant is good.|04
+w068|der|Zucker|Zucker|سكر|sugar||الأكل والشرب|Ich trinke Tee ohne Zucker.|بشرب شاي بدون سكر.|I drink tea without sugar.|04
+w069|das|Obst|Obst|فاكهة|fruit||الأكل والشرب|Ich esse jeden Tag Obst.|بأكل فاكهة كل يوم.|I eat fruit every day.|04
+w070|das|Gemüse|Gemüse|خضار|vegetables||الأكل والشرب|Gemüse ist gesund.|الخضار صحي.|Vegetables are healthy.|04
+w071|das|Hähnchen|Hähnchen|فراخ|chicken||الأكل والشرب|Ich möchte ein Hähnchen, bitte.|عايز فرخة لو سمحت.|I would like a chicken, please.|04
+w072|die|Suppe|Suppen|شوربة|soup||الأكل والشرب|Die Suppe ist heiß.|الشوربة سخنة.|The soup is hot.|04
+w073|der|Saft|Säfte|عصير|juice||الأكل والشرب|Ein Saft, bitte.|عصير لو سمحت.|A juice, please.|04
+w074|das|Bier|Biere|بيرة|beer||الأكل والشرب|Ich trinke kein Bier.|أنا مش بشرب بيرة.|I don't drink beer.|04
+w075|die|Firma|Firmen|شركة|company||الشغل والدراسة|Ich arbeite in einer Firma.|بشتغل في شركة.|I work in a company.|05
+w076|der|Kollege|Kollegen|زميل|colleague||الشغل والدراسة|Mein Kollege heißt Ali.|زميلي اسمه علي.|My colleague is called Ali.|05
+w077|der|Chef|Chefs|مدير|boss||الشغل والدراسة|Der Chef ist heute nicht da.|المدير مش موجود النهاردة.|The boss is not here today.|05
+w078|die|Universität|Universitäten|جامعة|university||الشغل والدراسة|Ich studiere an der Universität.|بدرس في الجامعة.|I study at the university.|05
+w079|der|Student|Studenten|طالب جامعي|student||الشغل والدراسة|Der Student lernt Deutsch.|الطالب بيتعلم ألماني.|The student learns German.|05
+w080|die|Prüfung|Prüfungen|امتحان|exam||الشغل والدراسة|Die Prüfung ist am Montag.|الامتحان يوم الاتنين.|The exam is on Monday.|05
+w081|das|Buch|Bücher|كتاب|book||الشغل والدراسة|Das Buch ist interessant.|الكتاب مشوّق.|The book is interesting.|05
+w082|der|Kurs|Kurse|كورس|course||الشغل والدراسة|Der Kurs beginnt im Januar.|الكورس بيبدأ في يناير.|The course starts in January.|05
+w083|die|Hausaufgabe|Hausaufgaben|واجب|homework||الشغل والدراسة|Ich mache meine Hausaufgaben.|بعمل واجباتي.|I do my homework.|05
+w084|der|Supermarkt|Supermärkte|سوبر ماركت|supermarket||التسوق والفلوس|Ich gehe in den Supermarkt.|بروح السوبر ماركت.|I go to the supermarket.|06
+w085|der|Preis|Preise|سعر|price||التسوق والفلوس|Der Preis ist gut.|السعر كويس.|The price is good.|06
+w086|der|Euro|Euro|يورو|euro||التسوق والفلوس|Das kostet zehn Euro.|ده بعشرة يورو.|That costs ten euros.|06
+w087|die|Kasse|Kassen|كاشير|checkout||التسوق والفلوس|Bitte zahlen Sie an der Kasse.|لو سمحت ادفع عند الكاشير.|Please pay at the checkout.|06
+w088|die|Rechnung|Rechnungen|فاتورة|bill||التسوق والفلوس|Die Rechnung, bitte.|الفاتورة لو سمحت.|The bill, please.|06
+w089|die|Karte|Karten|كارت|card||التسوق والفلوس|Kann ich mit Karte zahlen?|أقدر أدفع بالكارت؟|Can I pay by card?|06
+w090|das|Geschenk|Geschenke|هدية|gift||التسوق والفلوس|Das Geschenk ist für meine Mutter.|الهدية لماما.|The gift is for my mother.|06
+w091|die|Straße|Straßen|شارع|street||المدينة والمواصلات|Ich wohne in dieser Straße.|أنا ساكن في الشارع ده.|I live on this street.|07
+w092|die|Stadt|Städte|مدينة|city||المدينة والمواصلات|Kairo ist eine große Stadt.|القاهرة مدينة كبيرة.|Cairo is a big city.|07
+w093|der|Bus|Busse|أتوبيس|bus||المدينة والمواصلات|Der Bus kommt in fünf Minuten.|الأتوبيس بييجي في خمس دقايق.|The bus comes in five minutes.|07
+w094|der|Zug|Züge|قطر|train||المدينة والمواصلات|Der Zug fährt um acht.|القطر بيروح الساعة تمانية.|The train leaves at eight.|07
+w095|das|Auto|Autos|عربية|car||المدينة والمواصلات|Mein Auto ist alt.|عربيتي قديمة.|My car is old.|07
+w096|der|Bahnhof|Bahnhöfe|محطة|station||المدينة والمواصلات|Der Bahnhof ist dort.|المحطة هناك.|The station is over there.|07
+w097|die|Haltestelle|Haltestellen|موقف|stop||المدينة والمواصلات|Die Haltestelle ist vorne.|الموقف قدام.|The stop is ahead.|07
+w098|der|Weg|Wege|طريق|way||المدينة والمواصلات|Der Weg ist kurz.|الطريق قصير.|The way is short.|07
+w099|die|Landkarte|Landkarten|خريطة|map||المدينة والمواصلات|Hast du eine Landkarte?|عندك خريطة؟|Do you have a map?|07
+w100|die|Reise|Reisen|رحلة|trip||السفر والفندق|Die Reise war schön.|الرحلة كانت حلوة.|The trip was nice.|08
+w101|das|Hotel|Hotels|فندق|hotel||السفر والفندق|Das Hotel ist im Zentrum.|الفندق في وسط البلد.|The hotel is in the centre.|08
+w102|der|Schlüssel|Schlüssel|مفتاح|key||السفر والفندق|Wo ist der Schlüssel?|فين المفتاح؟|Where is the key?|08
+w103|der|Pass|Pässe|جواز سفر|passport||السفر والفندق|Hier ist mein Pass.|اتفضل جواز سفري.|Here is my passport.|08
+w104|der|Flughafen|Flughäfen|مطار|airport||السفر والفندق|Der Flughafen ist weit.|المطار بعيد.|The airport is far.|08
+w105|der|Koffer|Koffer|شنطة|suitcase||السفر والفندق|Mein Koffer ist schwer.|شنطتي تقيلة.|My suitcase is heavy.|08
+w106|der|Arzt|Ärzte|دكتور|doctor||الصحة والجسم|Ich gehe zum Arzt.|بروح للدكتور.|I go to the doctor.|09
+w107|die|Apotheke|Apotheken|صيدلية|pharmacy||الصحة والجسم|Die Apotheke ist neben dem Haus.|الصيدلية جنب البيت.|The pharmacy is next to the house.|09
+w108|der|Kopf|Köpfe|راس|head||الصحة والجسم|Mein Kopf tut weh.|راسي بيوجعني.|My head hurts.|09
+w109|der|Bauch|Bäuche|بطن|stomach||الصحة والجسم|Mein Bauch tut weh.|بطني بيوجعني.|My stomach hurts.|09
+w110|die|Krankheit|Krankheiten|مرض|illness||الصحة والجسم|Die Krankheit ist nicht schlimm.|المرض مش خطير.|The illness is not serious.|09
+w111|das|Medikament|Medikamente|دوا|medicine||الصحة والجسم|Nimm das Medikament nach dem Essen.|خد الدوا بعد الأكل.|Take the medicine after eating.|09
+w112|das|Hemd|Hemden|قميص|shirt||الملابس والألوان|Das Hemd ist blau.|القميص أزرق.|The shirt is blue.|10
+w113|die|Hose|Hosen|بنطلون|trousers||الملابس والألوان|Die Hose ist zu lang.|البنطلون طويل أوي.|The trousers are too long.|10
+w114|der|Schuh|Schuhe|جزمة|shoe||الملابس والألوان|Die Schuhe sind neu.|الجزم جديدة.|The shoes are new.|10
+w115|die|Jacke|Jacken|جاكيت|jacket||الملابس والألوان|Die Jacke ist warm.|الجاكيت دافي.|The jacket is warm.|10
+w116||rot||أحمر|red||الملابس والألوان|Die Jacke ist rot.|الجاكيت أحمر.|The jacket is red.|10
+w117||blau||أزرق|blue||الملابس والألوان|Das Hemd ist blau.|القميص أزرق.|The shirt is blue.|10
+w118||grün||أخضر|green||الملابس والألوان|Die Tür ist grün.|الباب أخضر.|The door is green.|10
+w119||schwarz||أسود|black||الملابس والألوان|Ich habe ein schwarzes Auto.|عندي عربية سودا.|I have a black car.|10
+w120|die|Musik|Musik|موسيقى|music||الوقت الفاضي والهوايات|Ich höre gern Musik.|بحب أسمع موسيقى.|I like listening to music.|11
+w121|der|Sport|Sport|رياضة|sport||الوقت الفاضي والهوايات|Ich mache jeden Tag Sport.|بعمل رياضة كل يوم.|I do sport every day.|11
+w122|der|Film|Filme|فيلم|film||الوقت الفاضي والهوايات|Der Film war gut.|الفيلم كان حلو.|The film was good.|11
+w123|das|Kino|Kinos|سينما|cinema||الوقت الفاضي والهوايات|Wir gehen ins Kino.|بنروح السينما.|We go to the cinema.|11
+w124|das|Spiel|Spiele|لعبة|game||الوقت الفاضي والهوايات|Das Spiel ist lustig.|اللعبة مسلية.|The game is fun.|11
+w125|die|Zeitung|Zeitungen|جورنال|newspaper||الوقت الفاضي والهوايات|Ich lese die Zeitung.|بقرا الجورنال.|I read the newspaper.|11
+w126||groß||كبير|big||الصفات والأضداد|Das Haus ist groß.|البيت كبير.|The house is big.|12
+w127||klein||صغير|small||الصفات والأضداد|Die Wohnung ist klein.|الشقة صغيرة.|The flat is small.|12
+w128||gut||كويس|good||الصفات والأضداد|Das Essen ist gut.|الأكل كويس.|The food is good.|12
+w129||schlecht||وحش|bad||الصفات والأضداد|Das Wetter ist schlecht.|الجو وحش.|The weather is bad.|12
+w130||teuer||غالي|expensive||الصفات والأضداد|Das ist zu teuer.|ده غالي أوي.|That is too expensive.|12
+w131||billig||رخيص|cheap||الصفات والأضداد|Das Brot ist billig.|العيش رخيص.|The bread is cheap.|12
+w132||schnell||سريع|fast||الصفات والأضداد|Der Zug ist schnell.|القطر سريع.|The train is fast.|12
+w133||langsam||بطيء|slow||الصفات والأضداد|Bitte sprich langsam.|اتكلم بالراحة لو سمحت.|Please speak slowly.|12
+w134||schön||حلو|beautiful||الصفات والأضداد|Die Stadt ist schön.|المدينة حلوة.|The city is beautiful.|12
+w135||müde||تعبان|tired||الصفات والأضداد|Ich bin sehr müde.|أنا تعبان جداً.|I am very tired.|12
+w136||glücklich||مبسوط|happy||الصفات والأضداد|Ich bin glücklich.|أنا مبسوط.|I am happy.|12
+w137||mit||مع|with||حروف الجر والروابط|Ich fahre mit dem Bus.|بروح بالأتوبيس.|I go by bus.|13
+w138||für||علشان|for||حروف الجر والروابط|Das ist für dich.|ده ليك.|That is for you.|13
+w139||ohne||بدون|without||حروف الجر والروابط|Ich trinke Kaffee ohne Zucker.|بشرب قهوة بدون سكر.|I drink coffee without sugar.|13
+w140||weil||لأن|because||حروف الجر والروابط|Ich lerne Deutsch, weil ich in Berlin arbeiten will.|بتعلم ألماني لأني عايز أشتغل في برلين.|I learn German because I want to work in Berlin.|13
