@@ -367,5 +367,367 @@
     "ar": "طيب، نشوف بعض في يناير."
    }
   ]
+ },
+ {
+  "id": "05",
+  "day": 5,
+  "title": "العيلة والملكية",
+  "subtitle": "mein و dein، والحالة العائلية",
+  "explain": "لما تقول حاجة بتاعتك، الألماني بيحط كلمة صغيرة قبل الاسم: mein للولد و meine للبنت. يعني mein Vater و meine Mutter. الكلمة دي بتاخد نفس نهاية الأداة، فلو الاسم مؤنث (die) بتبقى meine، ولو مذكر أو محايد (der/das) بتبقى mein. وفي الفورمات الرسمية بيسألوك عن Familienstand يعني الحالة الاجتماعية: ledig أعزب، verheiratet متجوز، geschieden مطلق.",
+  "note": "في الألماني مفيش «عندي أخ» زي العربي. بيقولوا Ich habe einen Bruder، يعني حرفياً «أنا أملك أخ».",
+  "grammar": [
+   {
+    "item": "mein / meine",
+    "meaning": "بتاعي / بتاعتي",
+    "note": "mein مع der و das، و meine مع die"
+   },
+   {
+    "item": "dein / deine",
+    "meaning": "بتاعك",
+    "note": "نفس القاعدة"
+   },
+   {
+    "item": "ich habe",
+    "meaning": "عندي",
+    "note": "من الفعل haben"
+   },
+   {
+    "item": "ledig / verheiratet",
+    "meaning": "أعزب / متجوز",
+    "note": "بيتقالوا في الفورمات"
+   },
+   {
+    "item": "die Eltern",
+    "meaning": "الوالدين",
+    "note": "دايماً جمع"
+   }
+  ],
+  "examples": [
+   {
+    "de": "Mein Vater heißt Ahmed.",
+    "ar": "بابا اسمه أحمد."
+   },
+   {
+    "de": "Meine Mutter ist Lehrerin.",
+    "ar": "ماما مدرسة."
+   },
+   {
+    "de": "Ich habe zwei Brüder.",
+    "ar": "عندي أخوين."
+   },
+   {
+    "de": "Meine Schwester wohnt in Kairo.",
+    "ar": "أختي ساكنة في القاهرة."
+   },
+   {
+    "de": "Sind Sie verheiratet?",
+    "ar": "حضرتك متجوز؟"
+   }
+  ],
+  "dialogue": [
+   {
+    "speaker": "Beamter",
+    "gender": "m",
+    "de": "Wie heißen Sie?",
+    "ar": "اسم حضرتك إيه؟"
+   },
+   {
+    "speaker": "Waleed",
+    "gender": "m",
+    "de": "Ich heiße Waleed Salah.",
+    "ar": "اسمي وليد صلاح."
+   },
+   {
+    "speaker": "Beamter",
+    "gender": "m",
+    "de": "Und wie ist Ihr Familienstand?",
+    "ar": "وحالتك الاجتماعية؟"
+   },
+   {
+    "speaker": "Waleed",
+    "gender": "m",
+    "de": "Ich bin ledig. Ich wohne bei meinen Eltern.",
+    "ar": "أنا أعزب. ساكن مع والديّا."
+   },
+   {
+    "speaker": "Beamter",
+    "gender": "m",
+    "de": "Haben Sie Geschwister?",
+    "ar": "عندك إخوات؟"
+   },
+   {
+    "speaker": "Waleed",
+    "gender": "m",
+    "de": "Ja, einen Bruder und zwei Schwestern.",
+    "ar": "أيوه، أخ وتلات أخوات."
+   }
+  ]
+ },
+ {
+  "id": "06",
+  "day": 6,
+  "title": "البيت والأوض",
+  "subtitle": "ein/eine/einen، والمفعول به",
+  "explain": "لما تتكلم عن حاجة مش محددة بتستخدم ein للولد والمحايد و eine للبنت: ein Tisch، eine Küche. بس لما الحاجة تبقى مفعول به (اللي بيحصل عليه الفعل) الولد بيتغير لـ einen: Ich habe einen Tisch. البنت والمحايد بيفضلوا زي ما هما: eine Küche، ein Bad. دي أول خطوة في حالة الـ Akkusativ.",
+  "note": "القاعدة: der بيتحول لـ den/einen في المفعول به. die و das مش بيتغيروش.",
+  "grammar": [
+   {
+    "item": "ein / eine",
+    "meaning": "واحد / واحدة (نكرة)",
+    "note": "der و das → ein، و die → eine"
+   },
+   {
+    "item": "einen",
+    "meaning": "مفعول به مذكر",
+    "note": "der Tisch → Ich habe einen Tisch"
+   },
+   {
+    "item": "es gibt",
+    "meaning": "فيه",
+    "note": "Es gibt einen Balkon"
+   },
+   {
+    "item": "die Wohnung",
+    "meaning": "الشقة",
+    "note": "die Wohnung, -en"
+   },
+   {
+    "item": "die Miete",
+    "meaning": "الإيجار",
+    "note": "Wie hoch ist die Miete؟"
+   }
+  ],
+  "examples": [
+   {
+    "de": "Die Wohnung hat drei Zimmer.",
+    "ar": "الشقة فيها تلات أوض."
+   },
+   {
+    "de": "Es gibt einen Balkon.",
+    "ar": "فيه بلكونة."
+   },
+   {
+    "de": "Ich brauche einen Tisch.",
+    "ar": "محتاج ترابيزة."
+   },
+   {
+    "de": "Die Küche ist klein, aber schön.",
+    "ar": "المطبخ صغير بس حلو."
+   },
+   {
+    "de": "Wie hoch ist die Miete?",
+    "ar": "الإيجار كام؟"
+   }
+  ],
+  "dialogue": [
+   {
+    "speaker": "Maklerin",
+    "gender": "f",
+    "de": "Die Wohnung hat zwei Zimmer und eine Küche.",
+    "ar": "الشقة فيها أوضتين ومطبخ."
+   },
+   {
+    "speaker": "Waleed",
+    "gender": "m",
+    "de": "Gibt es auch einen Balkon?",
+    "ar": "فيه كمان بلكونة؟"
+   },
+   {
+    "speaker": "Maklerin",
+    "gender": "f",
+    "de": "Ja, einen kleinen Balkon.",
+    "ar": "أيوه، بلكونة صغيرة."
+   },
+   {
+    "speaker": "Waleed",
+    "gender": "m",
+    "de": "Und wie hoch ist die Miete?",
+    "ar": "والإيجار كام؟"
+   },
+   {
+    "speaker": "Maklerin",
+    "gender": "f",
+    "de": "Sechshundert Euro im Monat.",
+    "ar": "ستمية يورو في الشهر."
+   }
+  ]
+ },
+ {
+  "id": "07",
+  "day": 7,
+  "title": "الأكل والنفي",
+  "subtitle": "kein و nicht — إزاي تقول «مش»",
+  "explain": "في الألماني فيه نوعين نفي. لو بتنفي اسم بتحط kein أو keine قبله: Ich habe kein Geld، Ich trinke keine Milch. ولو بتنفي فعل أو صفة أو جملة كلها بتحط nicht، وبييجي في آخر الجملة غالباً: Ich arbeite heute nicht. القاعدة البسيطة: اسم بلا أداة تعريف → kein، وأي حاجة تانية → nicht.",
+  "note": "nicht بتيجي في آخر الجملة، إلا لو فيه حاجة تانية في الآخر زي المفعول به.",
+  "grammar": [
+   {
+    "item": "kein / keine",
+    "meaning": "ولا / مش فيه",
+    "note": "مع الأسماء النكرة"
+   },
+   {
+    "item": "nicht",
+    "meaning": "مش",
+    "note": "مع الأفعال والصفات"
+   },
+   {
+    "item": "nicht gern",
+    "meaning": "مش بحب",
+    "note": "Ich esse nicht gern Fisch"
+   },
+   {
+    "item": "noch",
+    "meaning": "لسه / كمان",
+    "note": "Noch ein Bier, bitte"
+   },
+   {
+    "item": "das Frühstück",
+    "meaning": "الفطار",
+    "note": "zum Frühstück = في الفطار"
+   }
+  ],
+  "examples": [
+   {
+    "de": "Ich habe kein Geld.",
+    "ar": "معايا فلوس؟ لأ."
+   },
+   {
+    "de": "Ich trinke keine Milch.",
+    "ar": "أنا مش بشرب لبن."
+   },
+   {
+    "de": "Ich arbeite heute nicht.",
+    "ar": "أنا مش بشتغل النهاردة."
+   },
+   {
+    "de": "Das Essen ist nicht teuer.",
+    "ar": "الأكل مش غالي."
+   },
+   {
+    "de": "Ich esse kein Fleisch.",
+    "ar": "أنا مش بأكل لحمة."
+   }
+  ],
+  "dialogue": [
+   {
+    "speaker": "Kellner",
+    "gender": "m",
+    "de": "Was möchten Sie trinken?",
+    "ar": "تحب تشرب إيه؟"
+   },
+   {
+    "speaker": "Waleed",
+    "gender": "m",
+    "de": "Einen Tee, bitte. Ich trinke keinen Kaffee.",
+    "ar": "شاي لو سمحت. أنا مش بشرب قهوة."
+   },
+   {
+    "speaker": "Kellner",
+    "gender": "m",
+    "de": "Und zu essen?",
+    "ar": "وللأكل؟"
+   },
+   {
+    "speaker": "Waleed",
+    "gender": "m",
+    "de": "Ich esse kein Fleisch. Haben Sie etwas ohne Fleisch?",
+    "ar": "أنا مش بأكل لحمة. عندكم حاجة بدون لحمة؟"
+   },
+   {
+    "speaker": "Kellner",
+    "gender": "m",
+    "de": "Ja, einen Salat mit Käse.",
+    "ar": "أيوه، سلطة بجبنة."
+   }
+  ]
+ },
+ {
+  "id": "08",
+  "day": 8,
+  "title": "المطعم والطلب",
+  "subtitle": "möchten — الطلب المؤدب",
+  "explain": "لما تطلب حاجة في مطعم أو محل، الألماني بيستخدم möchten يعني «أود/عايز» بأدب: Ich möchte einen Kaffee. ده أأدب من ich will. وبنسأل عن الحساب بـ Die Rechnung, bitte، وبنقول Zahlen, bitte لما نيجي ندفع. ولو عايز تطلب حاجة زيادة: Noch etwas؟",
+  "note": "möchten فعل شاذ زي wollen، لكنه مؤدب. في المطعم استخدمه دايماً.",
+  "grammar": [
+   {
+    "item": "ich möchte",
+    "meaning": "أود / عايز",
+    "note": "من möchten"
+   },
+   {
+    "item": "die Speisekarte",
+    "meaning": "قائمة الأكل",
+    "note": "Die Speisekarte, bitte"
+   },
+   {
+    "item": "die Rechnung",
+    "meaning": "الحساب",
+    "note": "Die Rechnung, bitte"
+   },
+   {
+    "item": "zahlen",
+    "meaning": "يدفع",
+    "note": "Wir möchten zahlen"
+   },
+   {
+    "item": "zusammen / getrennt",
+    "meaning": "مع بعض / كل واحد لوحده",
+    "note": "Zusammen oder getrennt؟"
+   }
+  ],
+  "examples": [
+   {
+    "de": "Ich möchte einen Kaffee, bitte.",
+    "ar": "عايز قهوة لو سمحت."
+   },
+   {
+    "de": "Die Speisekarte, bitte.",
+    "ar": "قائمة الأكل لو سمحت."
+   },
+   {
+    "de": "Wir möchten zahlen.",
+    "ar": "عايزين نحاسب."
+   },
+   {
+    "de": "Zusammen oder getrennt?",
+    "ar": "مع بعض ولا كل واحد لوحده؟"
+   },
+   {
+    "de": "Das Essen war sehr gut.",
+    "ar": "الأكل كان حلو جداً."
+   }
+  ],
+  "dialogue": [
+   {
+    "speaker": "Kellner",
+    "gender": "m",
+    "de": "Guten Tag. Möchten Sie bestellen?",
+    "ar": "نهارك سعيد. تحب تطلب؟"
+   },
+   {
+    "speaker": "Waleed",
+    "gender": "m",
+    "de": "Ja, ich möchte eine Suppe und ein Wasser.",
+    "ar": "أيوه، عايز شوربة ومية."
+   },
+   {
+    "speaker": "Kellner",
+    "gender": "m",
+    "de": "Sehr gern. Und danach?",
+    "ar": "بكل سرور. وبعدها؟"
+   },
+   {
+    "speaker": "Waleed",
+    "gender": "m",
+    "de": "Einen Kaffee, bitte. Und die Rechnung.",
+    "ar": "قهوة لو سمحت. والحساب."
+   },
+   {
+    "speaker": "Kellner",
+    "gender": "m",
+    "de": "Zusammen oder getrennt?",
+    "ar": "مع بعض ولا لوحدك؟"
+   }
+  ]
  }
 ]
