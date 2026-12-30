@@ -729,5 +729,379 @@
     "ar": "مع بعض ولا لوحدك؟"
    }
   ]
+ },
+ {
+  "id": "09",
+  "day": 9,
+  "title": "الشغل والمهن",
+  "subtitle": "Was machst du? وأسئلة W",
+  "explain": "لما تسأل عن الشغل بتقول Was machst du? يعني بتعمل إيه، والرد بيكون Ich arbeite als Lehrer أو Ich bin Lehrer. أسئلة W هي اللي بتبدأ بحرف W: wer مين، was إيه، wo فين، woher منين، wann امتى، wie إزاي، warum ليه. وأهم حاجة: بعد أداة الاستفهام الفعل بييجي على طول، يعني Wer ist das? مش Wer das ist?",
+  "note": "في الألماني مش بنقول «أنا مدرس شغل» — بنقول Ich bin Lehrer، والمهنة من غير أداة.",
+  "grammar": [
+   {
+    "item": "wer",
+    "meaning": "مين",
+    "note": "Wer ist das?"
+   },
+   {
+    "item": "was",
+    "meaning": "إيه",
+    "note": "Was machst du?"
+   },
+   {
+    "item": "wo / woher / wohin",
+    "meaning": "فين / منين / لفين",
+    "note": "تلاتة مختلفين، خد بالك"
+   },
+   {
+    "item": "arbeiten als",
+    "meaning": "يشتغل كـ",
+    "note": "Ich arbeite als Lehrer"
+   },
+   {
+    "item": "der Beruf",
+    "meaning": "المهنة",
+    "note": "Was sind Sie von Beruf?"
+   }
+  ],
+  "examples": [
+   {
+    "de": "Was machst du?",
+    "ar": "بتعمل إيه في الشغل؟"
+   },
+   {
+    "de": "Ich arbeite als Lehrer.",
+    "ar": "بشتغل مدرس."
+   },
+   {
+    "de": "Wo arbeitest du?",
+    "ar": "بتشتغل فين؟"
+   },
+   {
+    "de": "Wer ist dein Chef?",
+    "ar": "مين مديرك؟"
+   },
+   {
+    "de": "Warum lernst du Deutsch?",
+    "ar": "بتتعلم ألماني ليه؟"
+   }
+  ],
+  "dialogue": [
+   {
+    "speaker": "Nora",
+    "gender": "f",
+    "de": "Was machst du?",
+    "ar": "بتشتغل إيه؟"
+   },
+   {
+    "speaker": "Waleed",
+    "gender": "m",
+    "de": "Ich arbeite als Lehrer. Und du?",
+    "ar": "بشتغل مدرس. وأنتِ؟"
+   },
+   {
+    "speaker": "Nora",
+    "gender": "f",
+    "de": "Ich arbeite in einem Büro. Wo arbeitest du?",
+    "ar": "بشتغل في مكتب. إنت بتشتغل فين؟"
+   },
+   {
+    "speaker": "Waleed",
+    "gender": "m",
+    "de": "In einer Schule in Kairo.",
+    "ar": "في مدرسة في القاهرة."
+   },
+   {
+    "speaker": "Nora",
+    "gender": "f",
+    "de": "Und warum lernst du Deutsch?",
+    "ar": "وبتتعلم ألماني ليه؟"
+   },
+   {
+    "speaker": "Waleed",
+    "gender": "m",
+    "de": "Weil ich in Deutschland arbeiten möchte.",
+    "ar": "لأني عايز أشتغل في ألمانيا."
+   }
+  ]
+ },
+ {
+  "id": "10",
+  "day": 10,
+  "title": "المدرسة وترتيب الجملة",
+  "subtitle": "الفعل في المكان التاني — القاعدة الذهبية",
+  "explain": "القاعدة الذهبية في الألماني: الفعل بيتصرف بييجي تاني عنصر في الجملة، مهما كان أول حاجة. لو بدأت بالفاعل: Ich lerne heute Deutsch. ولو بدأت بالوقت: Heute lerne ich Deutsch — الفعل فضل في المكان التاني والفاعل راح بعده. دي حاجة غريبة على العربي، بس هي اللي بتخلي جملتك ألماني صح.",
+  "note": "لو الجملة فيها فعلين، الفعل التاني بيروح آخر الجملة: Ich möchte Deutsch lernen.",
+  "grammar": [
+   {
+    "item": "Ich lerne heute.",
+    "meaning": "بتعلم النهاردة",
+    "note": "الفاعل الأول والفعل تاني"
+   },
+   {
+    "item": "Heute lerne ich.",
+    "meaning": "النهاردة بتعلم",
+    "note": "الوقت الأول والفعل تاني والفاعل بعده"
+   },
+   {
+    "item": "Ich möchte lernen.",
+    "meaning": "عايز أتعلم",
+    "note": "الفعل التاني في الآخر"
+   },
+   {
+    "item": "die Hausaufgabe",
+    "meaning": "الواجب",
+    "note": "Hausaufgaben machen"
+   },
+   {
+    "item": "die Prüfung",
+    "meaning": "الامتحان",
+    "note": "die Prüfung, -en"
+   }
+  ],
+  "examples": [
+   {
+    "de": "Ich lerne jeden Tag Deutsch.",
+    "ar": "بتعلم ألماني كل يوم."
+   },
+   {
+    "de": "Heute lerne ich Grammatik.",
+    "ar": "النهاردة بتعلم قواعد."
+   },
+   {
+    "de": "Am Abend mache ich Hausaufgaben.",
+    "ar": "بالليل بعمل الواجب."
+   },
+   {
+    "de": "Ich möchte die Prüfung machen.",
+    "ar": "عايز أعمل الامتحان."
+   },
+   {
+    "de": "Der Kurs beginnt im Januar.",
+    "ar": "الكورس بيبدأ في يناير."
+   }
+  ],
+  "dialogue": [
+   {
+    "speaker": "Lehrerin",
+    "gender": "f",
+    "de": "Was machst du am Abend?",
+    "ar": "بتعمل إيه بالليل؟"
+   },
+   {
+    "speaker": "Waleed",
+    "gender": "m",
+    "de": "Am Abend lerne ich Deutsch.",
+    "ar": "بالليل بتعلم ألماني."
+   },
+   {
+    "speaker": "Lehrerin",
+    "gender": "f",
+    "de": "Und am Wochenende?",
+    "ar": "وفي الويك إند؟"
+   },
+   {
+    "speaker": "Waleed",
+    "gender": "m",
+    "de": "Am Wochenende mache ich Hausaufgaben.",
+    "ar": "في الويك إند بعمل الواجب."
+   },
+   {
+    "speaker": "Lehrerin",
+    "gender": "f",
+    "de": "Sehr gut. Die Prüfung ist im Februar.",
+    "ar": "جميل جداً. الامتحان في فبراير."
+   }
+  ]
+ },
+ {
+  "id": "11",
+  "day": 11,
+  "title": "الأسئلة والجواب",
+  "subtitle": "أسئلة ja/nein وأسئلة الاستفهام",
+  "explain": "فيه نوعين سؤال في الألماني. سؤال جوابه أيوه أو لأ: بتبدأ بالفعل، زي Kommst du? يعني بتيجي؟ والجواب Ja أو Nein. وسؤال استفهام بتبدأه بأداة W وبتسأل عن معلومة: Wo wohnst du? في الحالتين الفعل بييجي في المكان التاني، يعني بعد أول كلمة على طول. والرد المؤدب بـ doch لما حد يقول حاجة غلط وانت بتصححها.",
+  "note": "doch معناها «لأ، بالعكس» — بتستخدمها لما حد يقول جملة منفية وانت عايز تقول إنها غلط.",
+  "grammar": [
+   {
+    "item": "Kommst du?",
+    "meaning": "بتیجي؟",
+    "note": "سؤال بجوابه أيوه أو لأ"
+   },
+   {
+    "item": "Ja / Nein / Doch",
+    "meaning": "أيوه / لأ / بالعكس",
+    "note": "doch للتصحيح"
+   },
+   {
+    "item": "Wie heißen Sie?",
+    "meaning": "اسم حضرتك إيه؟",
+    "note": "Sie رسمي"
+   },
+   {
+    "item": "Wie viel?",
+    "meaning": "كام؟",
+    "note": "للفلوس والكمية"
+   },
+   {
+    "item": "Welcher / Welche",
+    "meaning": "أنهي",
+    "note": "بيتغير حسب الاسم"
+   }
+  ],
+  "examples": [
+   {
+    "de": "Kommst du aus Ägypten?",
+    "ar": "إنت من مصر؟"
+   },
+   {
+    "de": "Ja, ich komme aus Ägypten.",
+    "ar": "أيوه، أنا من مصر."
+   },
+   {
+    "de": "Hast du keine Zeit? – Doch, ich habe Zeit.",
+    "ar": "معندكش وقت؟ — لأ، عندي وقت."
+   },
+   {
+    "de": "Wie viel kostet das?",
+    "ar": "ده بكام؟"
+   },
+   {
+    "de": "Welchen Kurs möchtest du?",
+    "ar": "عايز أنهي كورس؟"
+   }
+  ],
+  "dialogue": [
+   {
+    "speaker": "Nora",
+    "gender": "f",
+    "de": "Kommst du aus Kairo?",
+    "ar": "إنت من القاهرة؟"
+   },
+   {
+    "speaker": "Waleed",
+    "gender": "m",
+    "de": "Nein, ich komme aus Mansura.",
+    "ar": "لأ، أنا من المنصورة."
+   },
+   {
+    "speaker": "Nora",
+    "gender": "f",
+    "de": "Wohnst du auch in Kairo?",
+    "ar": "ساكن في القاهرة كمان؟"
+   },
+   {
+    "speaker": "Waleed",
+    "gender": "m",
+    "de": "Ja, seit zwei Jahren.",
+    "ar": "أيوه، من سنتين."
+   },
+   {
+    "speaker": "Nora",
+    "gender": "f",
+    "de": "Hast du keine Angst vor der Prüfung?",
+    "ar": "معندكش خوف من الامتحان؟"
+   },
+   {
+    "speaker": "Waleed",
+    "gender": "m",
+    "de": "Doch, ein bisschen.",
+    "ar": "لأ عندي، شوية."
+   }
+  ]
+ },
+ {
+  "id": "12",
+  "day": 12,
+  "title": "الأفعال المنفصلة والمواعيد",
+  "subtitle": "anfangen, einkaufen — الفعل بيتقسم",
+  "explain": "فيه أفعال في الألماني بتبدأ بمقطع صغير زي an أو auf أو ein، والمقطع ده بينفصل ويروح آخر الجملة: anfangen يبقى Ich fange um acht an، و einkaufen يبقى Ich kaufe im Supermarkt ein. المقطع بيرجع مكانه في الجملة اللي فيها فعل مساعد: Ich möchte um acht anfangen. والمواعيد بنحددها بـ um للساعة و am لليوم.",
+  "note": "لو نسيت المقطع في آخر الجملة، الجملة تبقى ناقصة. ده أشهر غلط في A1.",
+  "grammar": [
+   {
+    "item": "anfangen",
+    "meaning": "يبدأ",
+    "note": "Ich fange an"
+   },
+   {
+    "item": "einkaufen",
+    "meaning": "يشتري",
+    "note": "Ich kaufe ein"
+   },
+   {
+    "item": "aufstehen",
+    "meaning": "يصحى",
+    "note": "Ich stehe um sechs auf"
+   },
+   {
+    "item": "anrufen",
+    "meaning": "يتصل",
+    "note": "Ich rufe dich an"
+   },
+   {
+    "item": "der Termin",
+    "meaning": "ميعاد",
+    "note": "Ich habe einen Termin"
+   }
+  ],
+  "examples": [
+   {
+    "de": "Der Kurs fängt um neun Uhr an.",
+    "ar": "الكورس بيبدأ الساعة تسعة."
+   },
+   {
+    "de": "Ich stehe um sechs Uhr auf.",
+    "ar": "بصحى الساعة ستة."
+   },
+   {
+    "de": "Am Samstag kaufe ich ein.",
+    "ar": "يوم السبت بشتري."
+   },
+   {
+    "de": "Ich rufe dich später an.",
+    "ar": "هتصل بيك بعدين."
+   },
+   {
+    "de": "Ich habe morgen einen Termin.",
+    "ar": "عندي ميعاد بكرة."
+   }
+  ],
+  "dialogue": [
+   {
+    "speaker": "Nora",
+    "gender": "f",
+    "de": "Wann fängt der Kurs an?",
+    "ar": "الكورس بيبدأ امتى؟"
+   },
+   {
+    "speaker": "Waleed",
+    "gender": "m",
+    "de": "Er fängt um neun Uhr an.",
+    "ar": "بيبدأ الساعة تسعة."
+   },
+   {
+    "speaker": "Nora",
+    "gender": "f",
+    "de": "Und wann stehst du auf?",
+    "ar": "وانت بتصحى امتى؟"
+   },
+   {
+    "speaker": "Waleed",
+    "gender": "m",
+    "de": "Ich stehe um sechs Uhr auf und kaufe dann ein.",
+    "ar": "بصحى ستة وبعدها بشتري."
+   },
+   {
+    "speaker": "Nora",
+    "gender": "f",
+    "de": "Rufst du mich am Abend an?",
+    "ar": "هتصل بيا بالليل؟"
+   },
+   {
+    "speaker": "Waleed",
+    "gender": "m",
+    "de": "Ja, ich rufe dich um acht an.",
+    "ar": "أيوه، هتصل بيك الساعة تمانية."
+   }
+  ]
  }
 ]
