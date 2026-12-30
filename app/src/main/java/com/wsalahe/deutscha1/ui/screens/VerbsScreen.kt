@@ -12,6 +12,7 @@ import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.shape.RoundedCornerShape
@@ -39,6 +40,7 @@ import com.wsalahe.deutscha1.ui.components.Tag
 import com.wsalahe.deutscha1.ui.theme.LocalAppColors
 
 private val pronouns = listOf("ich", "du", "er/sie/es", "wir", "ihr", "sie/Sie")
+private val pronounPron = listOf("إش", "دو", "إير / زي / إس", "فير", "إير", "زي")
 
 @Composable
 fun VerbsScreen(repo: ContentRepo, store: ProgressStore, play: (String, String, Boolean) -> Unit) {
@@ -102,8 +104,15 @@ private fun VerbCard(verb: Verb, play: (String, String, Boolean) -> Unit) {
                     modifier = Modifier.fillMaxWidth(),
                     verticalAlignment = Alignment.CenterVertically
                 ) {
-                    LtrText(text = pronouns.getOrElse(i) { "" }, size = 12, color = colors.muted, maxLines = 1)
-                    Spacer(Modifier.size(8.dp))
+                    Column(modifier = Modifier.width(96.dp)) {
+                        LtrText(text = pronouns.getOrElse(i) { "" }, size = 12, color = colors.muted, maxLines = 1)
+                        Text(
+                            text = pronounPron.getOrElse(i) { "" },
+                            fontSize = 11.sp,
+                            color = colors.muted
+                        )
+                    }
+                    Spacer(Modifier.size(6.dp))
                     LtrText(text = form, size = 15, weight = FontWeight.Medium)
                     Spacer(Modifier.weight(1f))
                     if (pron.isNotEmpty()) {

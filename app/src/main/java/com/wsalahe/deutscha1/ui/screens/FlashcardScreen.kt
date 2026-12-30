@@ -106,7 +106,7 @@ fun FlashcardScreen(
             .padding(16.dp)
     ) {
         Row(verticalAlignment = Alignment.CenterVertically) {
-            Muted(text = (index + 1).toString() + " / " + deck.size)
+            LtrText(text = (index + 1).toString() + " / " + deck.size, size = 12, color = colors.muted, maxLines = 1)
             Spacer(Modifier.size(10.dp))
             Box(modifier = Modifier.weight(1f)) {
                 ProgressBar(value = (index + 1).toFloat() / deck.size)
@@ -126,6 +126,17 @@ fun FlashcardScreen(
                 Spacer(Modifier.size(6.dp))
                 Tag(text = word.level, color = colors.der)
                 Spacer(Modifier.weight(1f))
+                androidx.compose.material3.IconButton(
+                    onClick = { store.markLearned(word.id) },
+                    modifier = Modifier.size(34.dp)
+                ) {
+                    androidx.compose.material3.Icon(
+                        imageVector = androidx.compose.material.icons.Icons.Filled.Check,
+                        contentDescription = "اتعلمتها",
+                        tint = if (store.learned.contains(word.id)) colors.good else colors.muted,
+                        modifier = Modifier.size(20.dp)
+                    )
+                }
                 StarButton(on = store.favourites.contains(word.id)) { store.toggleFavourite(word.id) }
             }
             Spacer(Modifier.height(14.dp))
