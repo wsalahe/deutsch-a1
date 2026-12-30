@@ -121,7 +121,7 @@ private fun StatCard(label: String, value: String, color: androidx.compose.ui.gr
             .clip(RoundedCornerShape(18.dp))
             .background(colors.card)
             .padding(14.dp),
-        verticalAlignment = Alignment.CenterVertically
+        horizontalAlignment = Alignment.CenterHorizontally
     ) {
         Text(text = value, fontSize = 22.sp, fontWeight = FontWeight.Bold, color = color)
         Spacer(Modifier.height(2.dp))

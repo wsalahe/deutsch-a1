@@ -27,7 +27,7 @@ jobs:
           gradle-version: '8.7'
 
       - name: Build release APK
-        run: gradle assembleRelease --no-daemon --stacktrace
+        run: gradle assembleRelease --no-daemon
 
       - name: Collect APK
         run: |
@@ -52,3 +52,68 @@ jobs:
             --title "ألماني من الصفر ${GITHUB_REF_NAME}" \
             --notes "نسخة تجريبية" \
             || gh release upload "${GITHUB_REF_NAME}" out/deutsch-a1.apk --clobber --repo "${GITHUB_REPOSITORY}"
+
+  shots:
+    needs: apk
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/download-artifact@v4
+        with:
+          name: deutsch-a1-apk
+          path: out
+
+      - name: Enable KVM
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules
+          sudo udevadm trigger --name-match=kvm
+
+      - name: Screenshots from the running app
+        uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: 30
+          target: google_apis
+          arch: x86_64
+          disable-animations: true
+          emulator-options: -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -camera-back none
+          script: |
+            adb install -r out/deutsch-a1.apk
+            adb shell am start -n com.wsalahe.deutscha1/.MainActivity
+            sleep 12
+            bash ci/shot.sh 01-today
+            python3 ci/tap.py tap "الدروس" || true
+            sleep 2
+            bash ci/shot.sh 02-lessons
+            python3 ci/tap.py tap "التحيات" || true
+            sleep 2
+            bash ci/shot.sh 03-card-front
+            python3 ci/tap.py tap "die" || true
+            sleep 2
+            bash ci/shot.sh 04-card-revealed
+            python3 ci/tap.py tap "رجوع" || true
+            sleep 1
+            python3 ci/tap.py tap "القاموس" || true
+            sleep 2
+            bash ci/shot.sh 05-dictionary
+            python3 ci/tap.py tap "الأفعال" || true
+            sleep 2
+            bash ci/shot.sh 06-verbs
+            python3 ci/tap.py tap "sein" || true
+            sleep 2
+            bash ci/shot.sh 07-verb-table
+            python3 ci/tap.py tap "المزيد" || true
+            sleep 2
+            bash ci/shot.sh 08-more
+            python3 ci/tap.py tap "تقدمي" || true
+            sleep 2
+            bash ci/shot.sh 09-progress
+            ls -l shots
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: screenshots
+          path: shots
+          retention-days: 30
