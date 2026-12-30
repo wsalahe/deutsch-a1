@@ -10,6 +10,7 @@ import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.rememberScrollState
@@ -21,6 +22,7 @@ import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
@@ -107,11 +109,19 @@ fun FlashcardScreen(
     }
 
     val word = deck[index]
+    val scroll = rememberScrollState()
+    LaunchedEffect(revealed, index) {
+        if (revealed) {
+            scroll.animateScrollTo(scroll.maxValue)
+        } else {
+            scroll.scrollTo(0)
+        }
+    }
 
     Column(
         modifier = Modifier
             .fillMaxSize()
-            .verticalScroll(rememberScrollState())
+            .verticalScroll(scroll)
             .padding(16.dp)
     ) {
         Row(verticalAlignment = Alignment.CenterVertically) {
@@ -126,6 +136,7 @@ fun FlashcardScreen(
         Column(
             modifier = Modifier
                 .fillMaxWidth()
+                .heightIn(min = 380.dp)
                 .clip(RoundedCornerShape(22.dp))
                 .background(colors.card)
                 .padding(16.dp)
