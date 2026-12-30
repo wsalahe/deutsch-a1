@@ -52,10 +52,7 @@ fun VerbsScreen(repo: ContentRepo, store: ProgressStore, play: (String, String, 
         verticalArrangement = Arrangement.spacedBy(8.dp)
     ) {
         item {
-            Column {
-                Text(text = "الأفعال", fontSize = 22.sp, fontWeight = FontWeight.Bold)
-                Muted(text = repo.verbs.size.toString() + " فعل A1 — مضارع وماضي تام وماضي بسيط، وصوت لكل صيغة")
-            }
+            Muted(text = repo.verbs.size.toString() + " فعل A1، بكل صيغه وصوت لكل صيغة")
         }
         items(repo.verbs, key = { it.id }) { verb ->
             VerbCard(verb, play)

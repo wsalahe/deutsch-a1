@@ -41,10 +41,8 @@ fun LessonsScreen(repo: ContentRepo, store: ProgressStore, onOpen: (String) -> U
         verticalArrangement = Arrangement.spacedBy(10.dp)
     ) {
         item {
-            Column {
-                Text(text = "الدروس", fontSize = 22.sp, fontWeight = FontWeight.Bold)
-                Muted(text = "١٤ درس A1 — كلمات وجرامر ومثال لكل كلمة")
-            }
+            val count = if (repo.course.isNotEmpty()) repo.course.size else repo.lessons.size
+            Muted(text = count.toString() + " درس A1، بكلمات وجرامر ومثال وصوت لكل كلمة")
         }
         if (repo.course.isNotEmpty()) {
             items(repo.course, key = { it.id }) { lesson ->
