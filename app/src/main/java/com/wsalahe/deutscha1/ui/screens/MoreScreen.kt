@@ -37,7 +37,8 @@ fun MoreScreen(
     repo: ContentRepo,
     store: ProgressStore,
     onProgress: () -> Unit,
-    onReview: () -> Unit
+    onReview: () -> Unit,
+    onReading: () -> Unit
 ) {
     val colors = LocalAppColors.current
     val context = LocalContext.current
@@ -59,6 +60,9 @@ fun MoreScreen(
         }
         item {
             Tile("مراجعة سريعة", "بطاقات الكلمات المستحقة النهاردة", colors.das, { onReview() })
+        }
+        item {
+            Tile("إزاي تقرا أي كلمة", "الحروف وقواعد النطق، وجرّب أي كلمة بنفسك", colors.prep, { onReading() })
         }
         item {
             Text(text = "مصادر استماع إضافية", fontSize = 15.sp, fontWeight = FontWeight.Bold)

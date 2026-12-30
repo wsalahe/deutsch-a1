@@ -51,6 +51,7 @@ import com.wsalahe.deutscha1.ui.screens.FlashcardScreen
 import com.wsalahe.deutscha1.ui.screens.LessonsScreen
 import com.wsalahe.deutscha1.ui.screens.MoreScreen
 import com.wsalahe.deutscha1.ui.screens.ProgressScreen
+import com.wsalahe.deutscha1.ui.screens.ReadingScreen
 import com.wsalahe.deutscha1.ui.screens.TodayScreen
 import com.wsalahe.deutscha1.ui.screens.VerbsScreen
 import com.wsalahe.deutscha1.ui.theme.LocalAppColors
@@ -64,6 +65,7 @@ sealed class Screen {
     object Verbs : Screen()
     object Cards : Screen()
     object Progress : Screen()
+    object Reading : Screen()
     object More : Screen()
 }
 
@@ -102,6 +104,7 @@ fun AppRoot(repo: ContentRepo, store: ProgressStore, audio: AudioPlayer) {
         Screen.Verbs -> "الأفعال"
         Screen.Cards -> "مراجعة"
         Screen.Progress -> "تقدمي"
+        Screen.Reading -> "إزاي تقرا"
         Screen.More -> "المزيد"
     }
 
@@ -212,11 +215,13 @@ fun AppRoot(repo: ContentRepo, store: ProgressStore, audio: AudioPlayer) {
                         store = store,
                         onBack = { screen = Screen.Today }
                     )
+                    Screen.Reading -> ReadingScreen(repo = repo, play = play)
                     Screen.More -> MoreScreen(
                         repo = repo,
                         store = store,
                         onProgress = { screen = Screen.Progress },
-                        onReview = { screen = Screen.Cards }
+                        onReview = { screen = Screen.Cards },
+                        onReading = { screen = Screen.Reading }
                     )
                 }
             }

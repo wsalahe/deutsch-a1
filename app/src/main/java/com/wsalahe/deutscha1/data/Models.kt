@@ -91,3 +91,21 @@ data class Lesson(
 )
 
 data class SrsState(val due: Long, val box: Int)
+
+data class ReadingExample(
+    val de: String,
+    val pron: String,
+    val ar: String,
+    val audio: String
+)
+
+data class ReadingItem(
+    val id: String,
+    val kind: String,
+    val title: String,
+    val sound: String,
+    val note: String,
+    val examples: List<ReadingExample>
+) {
+    val audioId: String get() = if (kind == "letter") id else ""
+}

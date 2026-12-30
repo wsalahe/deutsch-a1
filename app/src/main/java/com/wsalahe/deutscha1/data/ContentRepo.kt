@@ -11,6 +11,7 @@ class ContentRepo(context: Context) {
     val phrases: List<Phrase>
     val sentences: List<Sentence>
     val lessons: List<Lesson>
+    val reading: List<ReadingItem>
 
     init {
         words = parse(context, "words.json") { o ->
@@ -84,6 +85,29 @@ class ContentRepo(context: Context) {
                 level = o.optString("level", "A1"),
                 planDay = o.optInt("plan_day", 1),
                 pron = o.optString("pron")
+            )
+        }
+        reading = parse(context, "reading.json") { o ->
+            val arr = o.optJSONArray("examples") ?: JSONArray()
+            val ex = ArrayList<ReadingExample>()
+            for (i in 0 until arr.length()) {
+                val e = arr.getJSONObject(i)
+                ex.add(
+                    ReadingExample(
+                        de = e.optString("de"),
+                        pron = e.optString("pron"),
+                        ar = e.optString("ar"),
+                        audio = e.optString("audio")
+                    )
+                )
+            }
+            ReadingItem(
+                id = o.getString("id"),
+                kind = o.optString("kind"),
+                title = o.optString("title"),
+                sound = o.optString("sound"),
+                note = o.optString("note"),
+                examples = ex
             )
         }
         lessons = parse(context, "lessons.json") { o ->

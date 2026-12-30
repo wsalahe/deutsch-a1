@@ -41,6 +41,48 @@ def rows(name):
     return out
 
 
+def build_reading():
+    items = []
+    letters = 0
+    rules = 0
+    for r in rows('reading.txt'):
+        if r[0] == 'L':
+            letters += 1
+            rid = 'rl%02d' % letters
+            items.append({
+                'id': rid, 'kind': 'letter', 'title': r[1], 'sound': r[2],
+                'note': r[5], 'plan_day': 0,
+                'examples': [{'de': r[3], 'pron': translit.text(r[3]), 'ar': r[4], 'audio': rid + '_x'}],
+            })
+        elif r[0] == 'R':
+            rules += 1
+            rid = 'rr%02d' % rules
+            examples = []
+            for n, chunk in enumerate(r[4].split(';'), start=1):
+                parts = chunk.split('~')
+                if len(parts) < 3:
+                    continue
+                examples.append({'de': parts[0], 'pron': parts[1], 'ar': parts[2],
+                                 'audio': '%s_e%d' % (rid, n)})
+            items.append({
+                'id': rid, 'kind': 'rule', 'title': r[1], 'sound': r[2],
+                'note': r[3], 'plan_day': 0, 'examples': examples,
+            })
+    with open(os.path.join(ASSETS, 'reading.json'), 'w', encoding='utf-8') as fh:
+        json.dump(items, fh, ensure_ascii=False, separators=(',', ':'))
+    return items
+
+
+def reading_clips(items):
+    out = []
+    for it in items:
+        if it['kind'] == 'letter':
+            out.append((it['id'], it['title']))
+        for ex in it['examples']:
+            out.append((ex['audio'], ex['de']))
+    return out
+
+
 def pron_map():
     out = {}
     for r in rows('words.txt'):
@@ -95,8 +137,9 @@ def build():
         sentences.append({'id': r[0], 'de': r[1], 'ar': r[2], 'en': r[3], 'lesson': r[4],
                           'level': 'A1', 'plan_day': i // 5 + 1, 'pron': pron(r[1])})
 
+    reading = build_reading()
     for name, data in (('words', words), ('verbs', verbs), ('phrases', phrases),
-                       ('sentences', sentences), ('lessons', lessons)):
+                       ('sentences', sentences), ('lessons', lessons), ('reading', reading)):
         with open(os.path.join(ASSETS, name + '.json'), 'w', encoding='utf-8') as fh:
             json.dump(data, fh, ensure_ascii=False, separators=(',', ':'))
 
@@ -171,8 +214,9 @@ if __name__ == '__main__':
     number = int(sys.argv[1]) if len(sys.argv) > 1 else 1
     label = sys.argv[2] if len(sys.argv) > 2 else 'German A1 app - voice job'
     words, verbs, phrases, sentences = build()
-    print('words %d | verbs %d | phrases %d | sentences %d | lessons %d'
+    print('words %d | verbs %d | phrases %d | sentences %d | lessons %d | reading %d'
           % (len(words), len(verbs), len(phrases), len(sentences),
-             len(rows('lessons.txt'))))
-    write_job(number, clips(words, verbs, phrases, sentences), label)
+             len(rows('lessons.txt')), len(rows('reading.txt'))))
+    items = clips(words, verbs, phrases, sentences)
+    write_job(number, items + reading_clips(build_reading()), label)
     write_review(words, verbs, phrases, sentences, number)
