@@ -77,12 +77,7 @@ fun LessonScreen(
                 .background(colors.card)
                 .padding(16.dp)
         ) {
-            Row(verticalAlignment = Alignment.CenterVertically) {
-                Text(text = "الشرح", fontSize = 16.sp, fontWeight = FontWeight.Bold)
-                Spacer(Modifier.weight(1f))
-                AudioButton(onClick = { play(lesson.explainAudio, lesson.explain, false) })
-                SlowButton(onClick = { play(lesson.explainAudio, lesson.explain, true) })
-            }
+            Text(text = "الشرح", fontSize = 16.sp, fontWeight = FontWeight.Bold)
             Spacer(Modifier.height(8.dp))
             Text(text = lesson.explain, fontSize = 15.sp, lineHeight = 26.sp)
             if (lesson.note.isNotEmpty()) {
@@ -96,6 +91,19 @@ fun LessonScreen(
                 ) {
                     Text(text = lesson.note, fontSize = 13.sp, color = colors.prep)
                 }
+            }
+            Spacer(Modifier.height(12.dp))
+            Row(verticalAlignment = Alignment.CenterVertically) {
+                AudioButton(onClick = { play(lesson.explainAudio, lesson.explain, false) })
+                Spacer(Modifier.size(2.dp))
+                Text(
+                    text = "اسمع الشرح",
+                    fontSize = 13.sp,
+                    fontWeight = FontWeight.SemiBold,
+                    color = colors.der
+                )
+                Spacer(Modifier.weight(1f))
+                SlowButton(onClick = { play(lesson.explainAudio, lesson.explain, true) })
             }
         }
 
