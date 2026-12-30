@@ -1,0 +1,577 @@
+g000|إعلان/تنبيه في المحطة|announcement
+g001|توصيلة/اتصال|connection
+g002|يكون شغال/مفتوح|to be on
+g003|يرد|to answer
+g004|إجابة|answer
+g005|إعلان|advert
+g006|يلبس|to put on
+g007|شقة مفروشة|apartment
+g009|نفس/شهية|appetite
+g010|يشتغل|to work
+g012|بدون شغل|unemployed
+g013|مكان الشغل|workplace
+g014|دراع|arm
+g016|كمان|also
+g017|على/مفتوح|on
+g018|مهمة/واجب|task
+g019|يبطّل|to stop
+g020|يكون مفتوح|to be open
+g021|يصحى/يقوم|to get up
+g022|أسانسير|lift
+g023|عين|eye
+g024|من (بلد)|from
+g025|رحلة قصيرة|trip
+g026|يملا فورم|to fill in
+g027|مخرج|exit
+g028|استعلامات|information
+g029|الخارج|abroad
+g030|أجنبي|foreigner
+g031|أجنبي (صفة)|foreign
+g032|يطفي|to switch off
+g033|تصريح/كلام|statement
+g034|يبان/شكله|to look
+g035|يكون مقفول/خلص|to be off
+g036|ينزل من المواصلة|to get off
+g037|كارنيه/هوية|ID card
+g038|يقلع|to take off
+g040|طريق سريع|motorway
+g041|ماكينة|machine
+g042|أوتوماتيك|automatic
+g044|بيبي|baby
+g045|فرن|bakery
+g046|حمام|bathroom
+g047|يستحم/يعوم|to bathe
+g048|قطر/سكة حديد|railway
+g050|رصيف المحطة|platform
+g051|قريب|soon
+g052|بلكونة|balcony
+g053|موزة|banana
+g054|بنك/دكة|bank
+g055|كاش|cash
+g057|شجرة|tree
+g058|موظف حكومي|official
+g059|يعني|to mean
+g060|يبدأ|to begin
+g061|عند/جنب|at
+g062|الاتنين|both
+g063|رجل|leg
+g064|مثال|example
+g065|مثلاً|for example
+g066|معروف|known
+g067|معرفة (شخص تعرفه)|acquaintance
+g068|يستلم/ياخد|to get
+g069|يستخدم|to use
+g071|محجوز/مشغول|occupied
+g072|يزور مكان|to visit
+g073|أحسن|better
+g074|الأفضل|best
+g075|يطلب|to order
+g076|يزور|to visit
+g078|يدفع|to pay
+g080|صورة|picture
+g082|كمثرى|pear
+g083|لحد|until
+g084|شوية|a little
+g085|لو سمحت|please
+g086|طلب/رجاء|request
+g087|يرجو|to ask
+g088|مُر|bitter
+g089|يفضل|to stay
+g090|قلم رصاص|pencil
+g091|نظرة|look
+g092|وردة|flower
+g093|ورقة/قوس|sheet
+g094|زعلان/شرير|angry
+g095|يحتاج|to need
+g096|عريض|wide
+g097|جواب|letter
+g098|طابع بريد|stamp
+g099|يجيب|to bring
+g101|عيش صغير|bread roll
+g104|حرف|letter (character)
+g105|يتهجى|to spell
+g107|زبدة|butter
+g109|كافيه|café
+g110|سي دي|CD
+g112|حوالي|about
+g113|كمبيوتر|computer
+g115|هناك/هنا|there
+g116|سيدة|lady
+g117|جنبه|next to it
+g118|يشكر|to thank
+g119|شكر|thanks
+g120|شكراً|thanks
+g121|بعدين|then
+g122|تاريخ|date
+g123|يستغرق|to last
+g124|بتاعك|your
+g125|لأن|because
+g126|أداة تعريف مذكر|the
+g127|إياك|you
+g128|ده|this
+g129|ليك|to you
+g130|ديسكو|disco
+g131|دكتور|doctor
+g132|أوضة مزدوجة|double room
+g133|قرية|village
+g134|هناك|there
+g135|بره|outside
+g136|يطبع|to print
+g137|طابعة|printer
+g138|يدوس/يضغط|to press
+g139|من خلال|through
+g140|إعلان بالميكروفون|announcement
+g141|مسموح له|may
+g142|عطش|thirst
+g143|يستحم|to shower
+g144|دش|shower
+g146|ركن/ناصية|corner
+g147|مراتي|wife
+g148|جوزي|husband
+g149|بيضة|egg
+g150|مستعجل|in a hurry
+g151|أداة نكرة|a/an
+g152|بسيط/بسهولة|simple
+g153|مدخل|entrance
+g154|يشتري|to shop
+g155|يعزم|to invite
+g156|عزومة|invitation
+g157|مرة واحدة|once
+g158|يركب مواصلة|to get on
+g159|دخول/تذكرة دخول|entry
+g160|أوضة فردية|single room
+g161|الوالدين|parents
+g162|إيميل|email
+g163|المستلم|recipient
+g164|ينصح/يوصي|to recommend
+g165|ينتهي|to end
+g166|النهاية|end
+g167|يعتذر|to apologise
+g168|آسف/معذرة|excuse me
+g169|هو|he
+g170|النتيجة|result
+g171|يشرح|to explain
+g172|يسمح|to allow
+g173|الكبير (شخص راشد)|adult
+g174|يحكي|to tell
+g175|هو/هي (لشيء)|it
+g176|ياكل|to eat
+g177|الأكل|food
+g178|بتاعكم|your (plural)
+g180|يسوق/يروح بـ|to drive
+g181|السواق|driver
+g182|تذكرة|ticket
+g183|عجلة|bicycle
+g184|غلط|wrong
+g185|عيلة|family
+g186|اسم العيلة|surname
+g187|الحالة الاجتماعية|marital status
+g188|لون|colour
+g189|فاكس|fax
+g190|حفلة (بادئة)|party
+g191|يحتفل|to celebrate
+g192|ناقص/مش موجود|to be missing
+g193|غلط/خطأ|mistake
+g194|يتفرج تلفزيون|to watch TV
+g195|جاهز/خلص|ready
+g196|نار|fire
+g197|سخونية|fever
+g198|فيلم|film
+g199|يلاقي|to find
+g200|شركة|company
+g201|سمكة|fish
+g202|إزازة|bottle
+g203|لحمة|meat
+g204|يطير|to fly
+g205|يقلع بالطيارة|to depart
+g206|الإقلاع|departure
+g207|مطار|airport
+g208|طيارة|plane
+g209|استمارة|form
+g210|صورة فوتوغرافية|photo
+g211|يسأل|to ask
+g212|سؤال|question
+g213|ست/مراتي|woman
+g214|فاضي/أجازة|free
+g215|وقت الفراغ|free time
+g216|غريب|strange
+g217|يفرح|to be glad
+g218|صاحب|friend
+g219|زمان|earlier
+g220|يفطر|to have breakfast
+g221|فطار|breakfast
+g222|جولة مرشدة|guided tour
+g223|علشان|for
+g224|رِجل (القدم)|foot
+g225|كورة قدم|football
+g227|جنينة|garden
+g228|ضيف|guest
+g229|يدي|to give
+g230|مولود|born
+g231|سنة الميلاد|year of birth
+g232|مكان الميلاد|place of birth
+g233|عيد الميلاد|birthday
+g234|يعجب|to please
+g235|ضد/ناحية|against
+g236|يروح|to go
+g237|يخص/بتاع|to belong
+g238|فلوس|money
+g239|خضار|vegetables
+g240|شنط السفر|luggage
+g241|لسه حالاً/مستقيم|just now
+g242|على طول|straight ahead
+g243|بحب/بسهولة|gladly
+g244|محل/بيزنس|shop
+g245|هدية|gift
+g246|الإخوات|siblings
+g247|كلام/حديث|conversation
+g248|امبارح|yesterday
+g249|متوفى|died
+g250|مشروب|drink
+g251|الوزن|weight
+g252|يفوز|to win
+g253|كوباية/إزازة|glass
+g254|يعتقد/يصدق|to believe
+g255|حالاً/نفس الشيء|right away
+g256|سكة القطر|track
+g257|الحظ/السعادة|luck
+g259|تهنئة|congratulations
+g260|درجة (حرارة)|degree
+g261|يهنّي|to congratulate
+g262|يشوي|to grill
+g264|المقاس/الحجم|size
+g265|الجد والجدة|grandparents
+g266|الجدة|grandmother
+g267|الجد|grandfather
+g268|مجموعة|group
+g269|تحية|greeting
+g270|ساري/صالح|valid
+g271|رخيص/كويس|cheap
+g274|شعر|hair
+g275|يملك/عنده|to have
+g277|نص إقامة (فطار أو عشا)|half board
+g278|صالة|hall
+g279|أهلاً|hello
+g280|يمسك/يقف|to hold
+g282|إيد|hand
+g283|موبايل|mobile phone
+g286|ست بيت|housewife
+g287|راجل بيت|house husband
+g288|الوطن|home country
+g289|يتجوز|to marry
+g290|اسمه/يتسمى|to be called
+g291|يساعد|to help
+g292|فاتح/منوّر|bright
+g293|بوتاجاز|stove
+g294|السيد/سعادة|gentleman
+g295|من القلب/حار|heartfelt
+g296|النهاردة|today
+g297|هنا|here
+g298|مساعدة|help
+g299|ورا|behind
+g300|هواية|hobby
+g301|عالي|high
+g302|الفرح|wedding
+g303|يجيب|to fetch
+g304|يسمع|to hear
+g306|كلب|dog
+g307|جوع|hunger
+g309|أنا|I
+g310|ليه/لها/إياه|him/her
+g311|دايماً|always
+g312|في|in
+g313|معلومة|information
+g314|دولي|international
+g315|إنترنت|internet
+g317|أيوه|yes
+g319|كل واحد|each
+g320|دلوقتي|now
+g321|شغل|job
+g322|الشاب (مراهق)|young person
+g323|صغير السن|young
+g327|بايظ|broken
+g329|كارت (بنكي)|card
+g330|بطاطس|potato
+g332|يشتري|to buy
+g333|ولا (نفي)|no/none
+g334|يعرف|to know
+g335|يتعرف على|to get to know
+g337|حضانة|kindergarten
+g339|كشك|kiosk
+g340|واضح/أكيد|clear
+g341|فصل/كلاس|class
+g342|هدوم|clothing
+g344|يطبخ|to cook
+g347|يجي|to come
+g348|يقدر|can
+g349|حساب بنكي|account
+g351|يكلف/سعره|to cost
+g352|عيان|ill
+g353|ياخد/يحصل على|to get
+g355|كيك|cake
+g356|قلم جاف|pen
+g358|ثقافي|cultural
+g359|يهتم بـ|to take care of
+g360|العميل|customer
+g362|قصير|short
+g364|يضحك|to laugh
+g365|محل|shop
+g366|بلد|country
+g367|طويل|long
+g368|مدة طويلة|a long time
+g370|يجري/يمشي|to run
+g371|عالي الصوت|loud
+g372|يعيش|to live
+g373|الحياة|life
+g374|غذائي|food (prefix)
+g375|مواد غذائية|groceries
+g376|أعزب|single
+g377|يحط/يضع|to lay
+g379|خفيف/سهل|easy
+g380|للأسف|unfortunately
+g381|هادي|quiet
+g382|يتعلم|to learn
+g383|يقرا|to read
+g384|الأخير|last
+g385|الناس|people
+g386|نور|light
+g387|حبيب|dear
+g388|يحب|to love
+g389|أفضل/بالأحرى|rather
+g390|المفضل|favourite
+g391|أغنية|song
+g392|يتسدح/موجود|to lie
+g393|شمال|left
+g394|عربية نقل|lorry
+g395|مطعم/مكان|restaurant
+g396|الحل|solution
+g397|مضحك|funny
+g399|يعمل|to do
+g401|المرء/الواحد|one
+g403|ذكر|male
+g404|ماكينة|machine
+g405|البحر|sea
+g406|أكتر|more
+g407|بتاعي|my
+g408|أغلب/معظم|most
+g409|الإنسان|human
+g410|يأجر|to rent
+g411|الإيجار|rent
+g414|يجيب معاه|to bring along
+g415|يجي معاه|to come along
+g416|يشارك|to join in
+g417|ياخد معاه|to take along
+g418|الوسط|middle
+g419|الأثاث|furniture
+g420|عايز (بأدب)|would like
+g421|يحب/يعجبه|to like
+g422|ممكن|possible
+g423|لحظة|moment
+g426|بُق|mouth
+g427|لازم|must
+g430|بعد/لـ|after
+g431|الجاي|next
+g432|الاسم|name
+g433|ياخد|to take
+g434|لأ|no
+g435|جديد|new
+g436|مش|not
+g437|ولا حاجة|nothing
+g438|عمره ما|never
+g439|لسه/كمان|still
+g440|عادي|normal
+g441|رقم|number
+g442|بس|only
+g444|فوق|above
+g446|أو|or
+g447|يفتح|to open
+g448|مفتوح|open
+g449|كتير|often
+g451|زيت|oil
+g452|تيتة|grandma
+g453|جدو|grandpa
+g454|النظام|order
+g455|مكان|place
+g457|ورق|paper
+g458|أوراق رسمية|documents
+g459|الشريك|partner
+g460|الشريكة|partner (f)
+g461|حفلة|party
+g463|بريك/استراحة|break
+g464|خطة|plan
+g465|مكان/ميدان|place
+g466|الشرطة|police
+g467|بطاطس محمرة|chips
+g468|البريد|post
+g469|الرمز البريدي|postcode
+g470|تدريب عملي|internship
+g471|عيادة|practice
+g473|مشكلة|problem
+g474|بروشور|brochure
+g476|في الميعاد|punctual
+g478|يركب عجلة|to cycle
+g479|يدخن|to smoke
+g480|أوضة/مساحة|room
+g482|يمين|right
+g483|تمطر|to rain
+g484|المطر|rain
+g486|يسافر|to travel
+g488|مكتب سفر|travel agency
+g489|مرشد سياحي/دليل|guide
+g490|يصلح|to repair
+g491|التصليح|repair
+g493|الاستقبال|reception
+g494|صح|correct
+g495|ريحته|to smell
+g496|هادي|calm
+g499|يقول|to say
+g500|سلطة|salad
+g501|ملح|salt
+g502|جملة|sentence
+g503|قطر المدينة|city train
+g504|شباك/كاونتر|counter
+g505|يبان/يبدو|to seem
+g506|يبعت|to send
+g507|لافتة|sign
+g508|جامبون|ham
+g509|ينام|to sleep
+g511|يقفل|to close
+g512|مقفول|closed
+g513|النهاية|end
+g515|طعمه/يدوق|to taste
+g517|خلاص/فعلاً|already
+g519|دولاب|wardrobe
+g520|يكتب|to write
+g523|تلميذ|pupil
+g524|تقيل/صعب|heavy
+g526|يعوم|to swim
+g527|حمام سباحة|swimming pool
+g528|بحيرة|lake
+g529|يشوف|to see
+g530|مكان سياحي|sight
+g531|جداً|very
+g532|يكون|to be
+g533|يكون شغال|to be on
+g534|يكون مفتوح|to be open
+g535|يكون مش موجود|to be away
+g536|يكون مقفول|to be closed
+g537|من (وقت)|since
+g538|مستقل|self-employed
+g539|نفسه|oneself
+g540|هي/هم|she/they
+g541|حضرتك|you (formal)
+g542|يقعد|to sit
+g543|كده|so
+g544|كنبة|sofa
+g545|حالاً|immediately
+g546|ابني|son
+g547|لازم (واجب)|should
+g548|الشمس|sun
+g549|متأخر|late
+g550|بعدين|later
+g551|قائمة الأكل|menu
+g552|يلعب|to play
+g555|يتكلم|to speak
+g557|يقف|to stand
+g558|مكان/وظيفة|place
+g559|يحط/يقدم|to put
+g560|الدور/الطابق|floor
+g562|ترام|tram
+g563|يدرس في جامعة|to study
+g564|الدراسة الجامعية|studies
+g567|يدور|to search
+g569|يرقص|to dance
+g570|شنطة|bag
+g571|تاكسي|taxi
+g573|جزء|part
+g574|يتكلم في التليفون|to phone
+g575|تليفون|telephone
+g576|ميعاد|appointment
+g577|اختبار|test
+g579|نص|text
+g580|الموضوع|topic
+g581|تذكرة|ticket
+g583|بنتي|daughter
+g584|حمام/تواليت|toilet
+g585|طماطم|tomato
+g586|ميت|dead
+g587|يتقابل|to meet
+g588|سلم|stairs
+g589|يشرب|to drink
+g590|سلام (وداع)|bye
+g591|يعمل|to do
+g593|فوق/عن|over
+g594|يبيت|to stay overnight
+g595|يحوّل فلوس|to transfer
+g596|ساعة|clock
+g597|الساعة (وقت)|at
+g598|ينقل/يغير سكن|to move
+g599|و|and
+g600|بتاعنا|our
+g601|تحت|below
+g602|تحت/بين|under
+g603|الحصة/الدرس|lesson
+g604|يمضي|to sign
+g605|التوقيع|signature
+g606|أجازة|holiday
+g609|ممنوع|forbidden
+g610|يكسب|to earn
+g611|النادي/الجمعية|club
+g612|متجوز|married
+g613|يبيع|to sell
+g614|البياع|seller
+g615|يأجر (لحد)|to rent out
+g616|المالك المؤجر|landlord
+g617|يفهم|to understand
+g618|القريب (من العيلة)|relative
+g619|كتير|much
+g620|يمكن|maybe
+g621|من|from
+g622|قبل|before
+g623|الاسم الأول|first name
+g624|الحذر/خد بالك|careful
+g625|يعرّف بنفسه|to introduce
+g626|كود البلد|area code
+g628|يمشي في الجبل|to hike
+g629|امتى|when
+g630|يستنى|to wait
+g631|ليه|why
+g632|إيه|what
+g633|إيه نوع|what kind of
+g634|يغسل نفسه|to wash
+g636|يوجع|to hurt
+g637|أنثى|female
+g638|نبيت|wine
+g639|بعيد|far
+g640|أكتر/كمان|further
+g641|أي|which
+g642|العالم|world
+g643|قليل|little
+g644|مين|who
+g645|يبقى|to become
+g646|الجو|weather
+g647|مهم|important
+g648|إزاي|how
+g649|يعيد|to repeat
+g650|سلام (في التليفون)|goodbye (phone)
+g651|إلى اللقاء|see you
+g652|كام|how much
+g653|أهلاً وسهلاً|welcome
+g654|الهوا|wind
+g655|احنا|we
+g656|يعرف (معلومة)|to know
+g657|فين|where
+g658|منين|where from
+g659|لفين|where to
+g660|يسكن|to live
+g662|عايز/يريد|to want
+g664|رائع|wonderful
+g666|يدفع|to pay
+g668|حالياً|currently
+g670|سيجارة|cigarette
+g672|الجمارك|customs
+g673|لـ/مقفول|to
+g674|راضي|content
+g676|رجوع/ورا|back
+g677|مع بعض|together
+g678|بين|between

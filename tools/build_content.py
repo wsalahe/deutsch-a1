@@ -41,6 +41,43 @@ def rows(name):
     return out
 
 
+def merge_goethe(words):
+    path = os.path.join(CONTENT, 'goethe.tsv')
+    gloss_path = os.path.join(CONTENT, 'gloss.tsv')
+    if not os.path.exists(path) or not os.path.exists(gloss_path):
+        return words
+    gloss = {}
+    for line in open(gloss_path, encoding='utf-8'):
+        parts = line.rstrip('\n').split('|')
+        if len(parts) == 3:
+            gloss[parts[0]] = (parts[1], parts[2])
+    known = set(w['word'].strip().lower() for w in words)
+    extra = []
+    for line in open(path, encoding='utf-8'):
+        parts = line.rstrip('\n').split('|')
+        if len(parts) < 5:
+            continue
+        gid, article, word, plural, ex = parts[0], parts[1], parts[2].strip(), parts[3], parts[4]
+        if len(word) < 2 or word.lower() in known:
+            continue
+        ar, en = gloss.get(gid, ('', ''))
+        if not ar:
+            continue
+        known.add(word.lower())
+        extra.append({
+            'id': gid, 'article': article, 'word': word, 'plural': plural,
+            'ar': ar, 'en': en, 'pron': translit.text((article + ' ' + word).strip()),
+            'category': 'كلمات جوته A1', 'ex_de': ex.split(' | ')[0], 'ex_ar': '',
+            'ex_en': '', 'lesson': '', 'level': 'A1', 'plan_day': 0,
+            'pron_ex': translit.text(ex.split(' | ')[0]),
+        })
+    merged = words + extra
+    for i, w in enumerate(merged):
+        w['plan_day'] = i // WORDS_PER_DAY + 1
+    print('words merged: %d (own %d + goethe %d)' % (len(merged), len(words), len(extra)))
+    return merged
+
+
 def build_course():
     path = os.path.join(CONTENT, 'lessons_full.json')
     if not os.path.exists(path):
@@ -161,6 +198,8 @@ def build():
             'level': 'A1', 'plan_day': i // WORDS_PER_DAY + 1,
             'pron_ex': pron(r[8]),
         })
+
+    words = merge_goethe(words)
 
     verbs = []
     for r in rows('verbs.txt'):
