@@ -188,7 +188,11 @@ fun AppRoot(repo: ContentRepo, store: ProgressStore, audio: AudioPlayer) {
                         store = store,
                         play = play,
                         onReview = { screen = Screen.Cards },
-                        onLesson = { screen = Screen.Lessons },
+                        onLesson = {
+                            val today = store.planDayNumber()
+                            val lesson = repo.course.firstOrNull { it.day == today } ?: repo.course.firstOrNull()
+                            screen = if (lesson != null) Screen.LessonDetail(lesson.id) else Screen.Lessons
+                        },
                         onProgress = { screen = Screen.Progress }
                     )
                     Screen.Lessons -> LessonsScreen(

@@ -120,16 +120,16 @@ fun TodayScreen(
                     Spacer(Modifier.height(12.dp))
                     Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                         BigButton(
-                            text = if (due > 0) "ابدأ المراجعة (" + due + ")" else "ابدأ بطاقات اليوم",
+                            text = "افتح درس النهاردة",
                             color = colors.der,
                             modifier = Modifier.weight(1f),
-                            onClick = onReview
+                            onClick = onLesson
                         )
                         BigButton(
-                            text = if (done) "خلصت النهاردة ✓" else "خلصت النهاردة",
+                            text = if (due > 0) "مراجعة (" + due + ")" else if (done) "خلصت ✓" else "خلصت النهاردة",
                             color = if (done) colors.good else colors.cardAlt,
                             modifier = Modifier.weight(1f),
-                            onClick = { store.completeDay(day) }
+                            onClick = { if (due > 0) onReview() else store.completeDay(day) }
                         )
                     }
                 }
