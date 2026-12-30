@@ -94,16 +94,6 @@ jobs:
             bash ci/shot.sh 02-lessons
             python3 ci/tap.py tap "التحيات" || true
             sleep 2
-            adb shell input swipe 540 1500 540 700 300
-            sleep 1
-            adb shell input swipe 540 1500 540 700 300
-            sleep 1
-            python3 ci/tap.py tap "ابدأ التمارين" || true
-            sleep 3
-            bash ci/shot.sh 03-card-front
-            python3 ci/tap.py tap "اظهر الإجابة" || true
-            sleep 2
-            bash ci/shot.sh 04-card-revealed
             python3 ci/tap.py tap "رجوع" || true
             sleep 1
             python3 ci/tap.py tap "القاموس" || true
@@ -130,6 +120,17 @@ jobs:
             python3 ci/tap.py tap "الأرقام من صفر" || true
             sleep 3
             bash ci/shot.sh 10-lesson
+            adb shell am force-stop com.wsalahe.deutscha1
+            adb shell am start -n com.wsalahe.deutscha1/.MainActivity
+            sleep 8
+            python3 ci/tap.py tap "المزيد" || true
+            sleep 2
+            python3 ci/tap.py tap "مراجعة سريعة" || true
+            sleep 3
+            bash ci/shot.sh 14-card-front
+            python3 ci/tap.py tap "اظهر الإجابة" || true
+            sleep 2
+            bash ci/shot.sh 15-card-revealed
             adb shell am force-stop com.wsalahe.deutscha1
             adb shell am start -n com.wsalahe.deutscha1/.MainActivity
             sleep 8
