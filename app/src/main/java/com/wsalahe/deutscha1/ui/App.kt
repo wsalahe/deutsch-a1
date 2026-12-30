@@ -52,6 +52,7 @@ import com.wsalahe.deutscha1.ui.screens.LessonScreen
 import com.wsalahe.deutscha1.ui.screens.LessonsScreen
 import com.wsalahe.deutscha1.ui.screens.MoreScreen
 import com.wsalahe.deutscha1.ui.screens.ProgressScreen
+import com.wsalahe.deutscha1.ui.screens.CoverageScreen
 import com.wsalahe.deutscha1.ui.screens.ReadingScreen
 import com.wsalahe.deutscha1.ui.screens.TodayScreen
 import com.wsalahe.deutscha1.ui.screens.VerbsScreen
@@ -68,6 +69,7 @@ sealed class Screen {
     data class Practice(val lessonId: String) : Screen()
     object Progress : Screen()
     object Reading : Screen()
+    object Coverage : Screen()
     object More : Screen()
 }
 
@@ -108,6 +110,7 @@ fun AppRoot(repo: ContentRepo, store: ProgressStore, audio: AudioPlayer) {
         Screen.Cards -> "مراجعة"
         Screen.Progress -> "تقدمي"
         Screen.Reading -> "إزاي تقرا"
+        Screen.Coverage -> "التغطية"
         Screen.More -> "المزيد"
     }
 
@@ -227,12 +230,14 @@ fun AppRoot(repo: ContentRepo, store: ProgressStore, audio: AudioPlayer) {
                         onBack = { screen = Screen.Today }
                     )
                     Screen.Reading -> ReadingScreen(repo = repo, play = play)
+                    Screen.Coverage -> CoverageScreen(repo = repo, store = store, audio = audio)
                     Screen.More -> MoreScreen(
                         repo = repo,
                         store = store,
                         onProgress = { screen = Screen.Progress },
                         onReview = { screen = Screen.Cards },
-                        onReading = { screen = Screen.Reading }
+                        onReading = { screen = Screen.Reading },
+                        onCoverage = { screen = Screen.Coverage }
                     )
                 }
             }

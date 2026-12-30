@@ -62,6 +62,18 @@ class AudioPlayer(private val context: Context) {
         return true
     }
 
+    fun availableClips(): Set<String> {
+        val out = HashSet<String>()
+        try {
+            val list = context.assets.list("audio") ?: return out
+            for (name in list) {
+                if (name.endsWith(".mp3")) out.add(name.removeSuffix(".mp3"))
+            }
+        } catch (e: Exception) {
+        }
+        return out
+    }
+
     fun hasRecording(audioId: String): Boolean = try {
         context.assets.openFd("audio/" + audioId + ".mp3").use { true }
     } catch (e: Exception) {

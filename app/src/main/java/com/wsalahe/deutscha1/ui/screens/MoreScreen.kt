@@ -38,7 +38,8 @@ fun MoreScreen(
     store: ProgressStore,
     onProgress: () -> Unit,
     onReview: () -> Unit,
-    onReading: () -> Unit
+    onReading: () -> Unit,
+    onCoverage: () -> Unit
 ) {
     val colors = LocalAppColors.current
     val context = LocalContext.current
@@ -63,6 +64,9 @@ fun MoreScreen(
         }
         item {
             Tile("إزاي تقرا أي كلمة", "الحروف وقواعد النطق، وجرّب أي كلمة بنفسك", colors.prep, { onReading() })
+        }
+        item {
+            Tile("التغطية: A1 كامل ولا لأ؟", "أرقام حقيقية لكل قسم، من غير تجميل", colors.die, { onCoverage() })
         }
         item {
             Text(text = "مصادر استماع إضافية", fontSize = 15.sp, fontWeight = FontWeight.Bold)
