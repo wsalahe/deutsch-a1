@@ -18,6 +18,7 @@ import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
@@ -126,7 +127,12 @@ private fun Tile(title: String, subtitle: String, color: androidx.compose.ui.gra
                 color = MaterialTheme.colorScheme.onSurface,
                 modifier = Modifier.weight(1f)
             )
-            Text(text = "‹", fontSize = 20.sp, color = colors.muted)
+            Icon(
+                imageVector = androidx.compose.material.icons.Icons.Filled.KeyboardArrowLeft,
+                contentDescription = null,
+                tint = colors.muted,
+                modifier = Modifier.size(20.dp)
+            )
         }
         Spacer(Modifier.height(4.dp))
         Muted(text = subtitle, size = 12)

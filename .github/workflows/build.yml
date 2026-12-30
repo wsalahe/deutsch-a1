@@ -121,7 +121,7 @@ jobs:
             sleep 8
             python3 ci/tap.py tap "الدروس" || true
             sleep 2
-            python3 ci/tap.py tap "الحروف والتحيات" || true
+            python3 ci/tap.py tap "الأرقام من صفر" || true
             sleep 3
             bash ci/shot.sh 10-lesson
             adb shell am force-stop com.wsalahe.deutscha1
