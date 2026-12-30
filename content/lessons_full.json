@@ -1477,5 +1477,367 @@
     "ar": "لأ، القطر مباشر."
    }
   ]
+ },
+ {
+  "id": "17",
+  "day": 17,
+  "title": "الفندق والحجز",
+  "subtitle": "es gibt والحجز بالتليفون",
+  "explain": "في الفندق بتقول Ich möchte ein Zimmer reservieren، أو Ich habe eine Reservierung. وبنسأل: Haben Sie noch ein Zimmer frei؟ يعني فيه أوضة فاضية؟ ولو عايز تعرف فيه إيه في الأوضة: Gibt es ein Bad؟ و es gibt معناها «فيه» وبييجي بعدها المفعول به: es gibt einen Balkon. وفي الآخر بتسأل عن الفطار: Ist das Frühstück inklusive؟",
+  "note": "es gibt دايماً معاها مفعول به (Akkusativ): es gibt einen Aufzug، es gibt keine Küche.",
+  "grammar": [
+   {
+    "item": "reservieren",
+    "meaning": "يحجز",
+    "note": "Ich möchte ein Zimmer reservieren"
+   },
+   {
+    "item": "es gibt",
+    "meaning": "فيه",
+    "note": "Es gibt einen Balkon"
+   },
+   {
+    "item": "das Einzelzimmer",
+    "meaning": "أوضة فردية",
+    "note": "Einzelzimmer oder Doppelzimmer؟"
+   },
+   {
+    "item": "das Doppelzimmer",
+    "meaning": "أوضة مزدوجة",
+    "note": "für zwei Personen"
+   },
+   {
+    "item": "inklusive",
+    "meaning": "شامل",
+    "note": "Frühstück inklusive"
+   }
+  ],
+  "examples": [
+   {
+    "de": "Ich möchte ein Zimmer reservieren.",
+    "ar": "عايز أحجز أوضة."
+   },
+   {
+    "de": "Haben Sie noch ein Zimmer frei?",
+    "ar": "عندكم أوضة فاضية لسه؟"
+   },
+   {
+    "de": "Gibt es einen Aufzug?",
+    "ar": "فيه أسانسير؟"
+   },
+   {
+    "de": "Ist das Frühstück inklusive?",
+    "ar": "الفطار شامل؟"
+   },
+   {
+    "de": "Ich bleibe drei Nächte.",
+    "ar": "هقعد تلات ليالي."
+   }
+  ],
+  "dialogue": [
+   {
+    "speaker": "Rezeption",
+    "gender": "f",
+    "de": "Guten Abend. Haben Sie eine Reservierung?",
+    "ar": "مسا الخير. حضرتك عامل حجز؟"
+   },
+   {
+    "speaker": "Waleed",
+    "gender": "m",
+    "de": "Ja, Salah. Ein Einzelzimmer für drei Nächte.",
+    "ar": "أيوه، صلاح. أوضة فردية لتلات ليالي."
+   },
+   {
+    "speaker": "Rezeption",
+    "gender": "f",
+    "de": "Gibt es einen Wunsch?",
+    "ar": "فيه طلب معين؟"
+   },
+   {
+    "speaker": "Waleed",
+    "gender": "m",
+    "de": "Gibt es ein Zimmer mit Balkon?",
+    "ar": "فيه أوضة ببلكونة؟"
+   },
+   {
+    "speaker": "Rezeption",
+    "gender": "f",
+    "de": "Ja, Zimmer zwölf. Ist das Frühstück inklusive?",
+    "ar": "أيوه، أوضة اتناشر. الفطار شامل؟"
+   },
+   {
+    "speaker": "Waleed",
+    "gender": "m",
+    "de": "Ja, Frühstück ist inklusive.",
+    "ar": "أيوه، الفطار شامل."
+   }
+  ]
+ },
+ {
+  "id": "18",
+  "day": 18,
+  "title": "الصحة والجسم",
+  "subtitle": "müssen و sollen — اللي لازم تعمله",
+  "explain": "müssen معناها لازم، وبتصرف كده: ich muss، du musst، er muss، wir müssen. و sollen معناها المفروض أو لازم بحسب كلام حد تاني، زي نصيحة الدكتور: Sie sollen viel trinken. وبعد الأفعال دي الفعل التاني بيروح آخر الجملة: Ich muss heute zum Arzt gehen. وأعضاء الجسم: der Kopf الراس، der Bauch البطن، der Arm الدراع، das Bein الرجل.",
+  "note": "بعد müssen و sollen الفعل بييجي في آخر الجملة في صيغته الأصلية: Ich muss gehen، مش Ich muss gehe.",
+  "grammar": [
+   {
+    "item": "ich muss",
+    "meaning": "لازم",
+    "note": "muss, musst, muss, müssen"
+   },
+   {
+    "item": "ich soll",
+    "meaning": "المفروض",
+    "note": "نصيحة أو أمر من حد"
+   },
+   {
+    "item": "der Kopf / der Bauch",
+    "meaning": "الراس / البطن",
+    "note": "Mein Kopf tut weh"
+   },
+   {
+    "item": "weh tun",
+    "meaning": "يوجع",
+    "note": "Mir tut der Kopf weh"
+   },
+   {
+    "item": "zum Arzt gehen",
+    "meaning": "يروح للدكتور",
+    "note": "zum = zu dem"
+   }
+  ],
+  "examples": [
+   {
+    "de": "Ich muss heute zum Arzt gehen.",
+    "ar": "لازم أروح للدكتور النهاردة."
+   },
+   {
+    "de": "Du sollst viel Wasser trinken.",
+    "ar": "المفروض تشرب مية كتير."
+   },
+   {
+    "de": "Mein Kopf tut weh.",
+    "ar": "راسي بيوجعني."
+   },
+   {
+    "de": "Ich bin krank.",
+    "ar": "أنا عيان."
+   },
+   {
+    "de": "Ich brauche ein Medikament.",
+    "ar": "محتاج دوا."
+   }
+  ],
+  "dialogue": [
+   {
+    "speaker": "Ärztin",
+    "gender": "f",
+    "de": "Was fehlt Ihnen?",
+    "ar": "حضرتك مالك؟"
+   },
+   {
+    "speaker": "Waleed",
+    "gender": "m",
+    "de": "Mein Kopf tut weh und ich bin müde.",
+    "ar": "راسي بيوجعني وأنا تعبان."
+   },
+   {
+    "speaker": "Ärztin",
+    "gender": "f",
+    "de": "Sie sollen viel Wasser trinken und schlafen.",
+    "ar": "لازم تشرب مية كتير وتنام."
+   },
+   {
+    "speaker": "Waleed",
+    "gender": "m",
+    "de": "Muss ich Medikamente nehmen?",
+    "ar": "لازم آخد دوا؟"
+   },
+   {
+    "speaker": "Ärztin",
+    "gender": "f",
+    "de": "Ja, diese Tabletten. Kommen Sie am Freitag wieder.",
+    "ar": "أيوه، الأقراص دي. تعالى تاني يوم الجمعة."
+   }
+  ]
+ },
+ {
+  "id": "19",
+  "day": 19,
+  "title": "عند الدكتور والسماح",
+  "subtitle": "dürfen و wollen — مسموح وعايز",
+  "explain": "dürfen معناها مسموح: Hier darf man nicht rauchen يعني ممنوع التدخين هنا. و wollen معناها عايز بقوة: Ich will gesund werden. وبنستخدم dürfen كتير في الأسئلة المؤدبة: Darf ich hier sitzen؟ يعني ممكن أقعد هنا؟ وفي الصيدلية: Ich brauche etwas gegen Kopfschmerzen يعني محتاج حاجة للصداع.",
+  "note": "wollen قوية شوية، في المحلات والمطاعم استخدم möchten أحسن.",
+  "grammar": [
+   {
+    "item": "ich darf",
+    "meaning": "مسموح لي",
+    "note": "darf, darfst, darf, dürfen"
+   },
+   {
+    "item": "ich will",
+    "meaning": "عايز",
+    "note": "wollen قوية"
+   },
+   {
+    "item": "nicht dürfen",
+    "meaning": "ممنوع",
+    "note": "Hier darf man nicht rauchen"
+   },
+   {
+    "item": "etwas gegen",
+    "meaning": "حاجة ضد",
+    "note": "etwas gegen Kopfschmerzen"
+   },
+   {
+    "item": "die Apotheke",
+    "meaning": "الصيدلية",
+    "note": "In der Apotheke"
+   }
+  ],
+  "examples": [
+   {
+    "de": "Darf ich hier sitzen?",
+    "ar": "ممكن أقعد هنا؟"
+   },
+   {
+    "de": "Hier darf man nicht rauchen.",
+    "ar": "ممنوع التدخين هنا."
+   },
+   {
+    "de": "Ich will gesund werden.",
+    "ar": "عايز أبقى كويس."
+   },
+   {
+    "de": "Ich brauche etwas gegen Kopfschmerzen.",
+    "ar": "محتاج حاجة للصداع."
+   },
+   {
+    "de": "Sie dürfen keine Milch trinken.",
+    "ar": "ممنوع تشرب لبن."
+   }
+  ],
+  "dialogue": [
+   {
+    "speaker": "Waleed",
+    "gender": "m",
+    "de": "Guten Tag. Ich brauche etwas gegen Kopfschmerzen.",
+    "ar": "نهارك سعيد. محتاج حاجة للصداع."
+   },
+   {
+    "speaker": "Apothekerin",
+    "gender": "f",
+    "de": "Nehmen Sie diese Tabletten. Zweimal am Tag.",
+    "ar": "خد الأقراص دي. مرتين في اليوم."
+   },
+   {
+    "speaker": "Waleed",
+    "gender": "m",
+    "de": "Darf ich sie mit Kaffee nehmen?",
+    "ar": "ممكن آخدها مع قهوة؟"
+   },
+   {
+    "speaker": "Apothekerin",
+    "gender": "f",
+    "de": "Nein, mit Wasser. Und Sie dürfen keinen Alkohol trinken.",
+    "ar": "لأ، بمية. وممنوع تشرب كحول."
+   },
+   {
+    "speaker": "Waleed",
+    "gender": "m",
+    "de": "Alles klar. Ich will schnell gesund werden.",
+    "ar": "تمام. عايز أبقى كويس بسرعة."
+   }
+  ]
+ },
+ {
+  "id": "20",
+  "day": 20,
+  "title": "الوقت الفاضي والهوايات",
+  "subtitle": "gern و lieber — بحب وأحب أكتر",
+  "explain": "لما تقول بتحب تعمل حاجة، بتحط gern بعد الفعل: Ich lese gern يعني بحب أقرا. ولو بتحب حاجة أكتر من حاجة: lieber — Ich lese lieber als ich sehe fern. وأكتر حاجة بتحبها: am liebsten. والهوايات: Musik hören، Sport machen، ins Kino gehen، Freunde treffen.",
+  "note": "gern بتيجي بعد الفعل على طول، مش قبلها زي الإنجليزي.",
+  "grammar": [
+   {
+    "item": "gern",
+    "meaning": "بحب",
+    "note": "Ich lese gern"
+   },
+   {
+    "item": "lieber",
+    "meaning": "أحب أكتر",
+    "note": "Ich trinke lieber Tee"
+   },
+   {
+    "item": "am liebsten",
+    "meaning": "أكتر حاجة بحبها",
+    "note": "Am liebsten spiele ich Fußball"
+   },
+   {
+    "item": "ins Kino gehen",
+    "meaning": "يروح السينما",
+    "note": "ins = in das"
+   },
+   {
+    "item": "Freunde treffen",
+    "meaning": "يقابل أصحابه",
+    "note": "Ich treffe Freunde"
+   }
+  ],
+  "examples": [
+   {
+    "de": "Ich lese gern Bücher.",
+    "ar": "بحب أقرا كتب."
+   },
+   {
+    "de": "Ich trinke lieber Tee als Kaffee.",
+    "ar": "بحب الشاي أكتر من القهوة."
+   },
+   {
+    "de": "Am liebsten spiele ich Fußball.",
+    "ar": "أكتر حاجة بحبها كورة القدم."
+   },
+   {
+    "de": "Am Wochenende gehe ich ins Kino.",
+    "ar": "في الويك إند بروح السينما."
+   },
+   {
+    "de": "Was machst du in deiner Freizeit?",
+    "ar": "بتعمل إيه في وقت فراغك؟"
+   }
+  ],
+  "dialogue": [
+   {
+    "speaker": "Nora",
+    "gender": "f",
+    "de": "Was machst du in deiner Freizeit?",
+    "ar": "بتعمل إيه في وقت فراغك؟"
+   },
+   {
+    "speaker": "Waleed",
+    "gender": "m",
+    "de": "Ich lese gern und ich spiele gern Fußball.",
+    "ar": "بحب أقرا وبحب ألعب كورة."
+   },
+   {
+    "speaker": "Nora",
+    "gender": "f",
+    "de": "Gehst du auch ins Kino?",
+    "ar": "بتروح السينما كمان؟"
+   },
+   {
+    "speaker": "Waleed",
+    "gender": "m",
+    "de": "Ja, aber ich sehe lieber Filme zu Hause.",
+    "ar": "أيوه، بس بحب أتفرج على أفلام في البيت أكتر."
+   },
+   {
+    "speaker": "Nora",
+    "gender": "f",
+    "de": "Am liebsten höre ich Musik.",
+    "ar": "أنا أكتر حاجة بحبها الموسيقى."
+   }
+  ]
  }
 ]
