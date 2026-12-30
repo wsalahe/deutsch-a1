@@ -128,6 +128,7 @@ data class DialogueLine(
 )
 
 data class CourseLesson(
+    val words: List<String>,
     val id: String,
     val day: Int,
     val title: String,

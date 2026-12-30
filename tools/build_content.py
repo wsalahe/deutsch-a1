@@ -102,6 +102,20 @@ def exam_clips(exam):
     return out
 
 
+def lesson_word_map():
+    path = os.path.join(CONTENT, 'lesson_words.txt')
+    out = {}
+    if not os.path.exists(path):
+        return out
+    for line in open(path, encoding='utf-8'):
+        line = line.strip()
+        if not line or '|' not in line:
+            continue
+        lid, ids = line.split('|', 1)
+        out[lid] = [i.strip() for i in ids.split(',') if i.strip()]
+    return out
+
+
 def build_course():
     path = os.path.join(CONTENT, 'lessons_full.json')
     if not os.path.exists(path):
@@ -125,6 +139,7 @@ def build_course():
                 'pron': translit.text(line['de']), 'audio': 'l%s_d%d' % (lid, n),
             })
         out.append({
+            'words': lesson_word_map().get(lid, []),
             'id': lid, 'day': lesson.get('day', 0),
             'title': lesson['title'], 'subtitle': lesson.get('subtitle', ''),
             'explain': lesson.get('explain', ''), 'note': lesson.get('note', ''),

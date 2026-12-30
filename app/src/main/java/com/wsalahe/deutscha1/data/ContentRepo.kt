@@ -114,7 +114,11 @@ class ContentRepo(context: Context) {
                     )
                 )
             }
+            val wArr = o.optJSONArray("words") ?: JSONArray()
+            val wordIds = ArrayList<String>()
+            for (i in 0 until wArr.length()) wordIds.add(wArr.getString(i))
             CourseLesson(
+                words = wordIds,
                 id = o.getString("id"),
                 day = o.optInt("day", 0),
                 title = o.optString("title"),

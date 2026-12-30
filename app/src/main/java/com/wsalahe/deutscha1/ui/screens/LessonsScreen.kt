@@ -84,7 +84,7 @@ private fun CourseRow(lesson: com.wsalahe.deutscha1.data.CourseLesson, onOpen: (
                 Text(text = lesson.title, fontSize = 15.sp, fontWeight = FontWeight.SemiBold)
                 Muted(text = lesson.subtitle, size = 11)
             }
-            Tag(text = "يوم " + lesson.day, color = colors.das)
+            Tag(text = lesson.words.size.toString() + " كلمة", color = colors.das)
         }
     }
 }

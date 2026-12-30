@@ -62,7 +62,12 @@ fun FlashcardScreen(
             val dueWords = repo.words.filter { due.contains(it.id) }
             if (dueWords.isEmpty()) repo.words.take(20) else dueWords
         } else {
-            repo.wordsOfLesson(lessonId)
+            val courseLesson = repo.courseLesson(lessonId)
+            if (courseLesson != null && courseLesson.words.isNotEmpty()) {
+                courseLesson.words.mapNotNull { repo.word(it) }
+            } else {
+                repo.wordsOfLesson(lessonId)
+            }
         }
     }
     var index by remember(lessonId) { mutableStateOf(0) }
