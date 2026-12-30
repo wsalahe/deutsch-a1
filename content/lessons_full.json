@@ -1839,5 +1839,367 @@
     "ar": "أنا أكتر حاجة بحبها الموسيقى."
    }
   ]
+ },
+ {
+  "id": "21",
+  "day": 21,
+  "title": "المكان: in و auf و an و bei",
+  "subtitle": "فين بالظبط؟ + Dativ",
+  "explain": "لما تقول حاجة فين وبتسكن فين، بتستخدم حروف جر وبعدها الاسم بيتغير لـ Dativ: in dem = im، in der = in der، an dem = am، bei dem = beim. أهم أربعة: in جوه، auf على السطح، an جنب أو ملاصق، bei عند شخص. يعني Ich bin in der Schule، Das Buch ist auf dem Tisch، Ich wohne bei meinen Eltern.",
+  "note": "im = in dem، am = an dem، beim = bei dem. الاختصارات دي بتتقال كل يوم.",
+  "grammar": [
+   {
+    "item": "in der Schule",
+    "meaning": "في المدرسة",
+    "note": "die → der في Dativ"
+   },
+   {
+    "item": "im Haus",
+    "meaning": "في البيت",
+    "note": "das → dem = im"
+   },
+   {
+    "item": "auf dem Tisch",
+    "meaning": "على الترابيزة",
+    "note": "der → dem"
+   },
+   {
+    "item": "am Bahnhof",
+    "meaning": "عند المحطة",
+    "note": "an dem = am"
+   },
+   {
+    "item": "bei meinen Eltern",
+    "meaning": "عند والديّا",
+    "note": "bei + Dativ جمع = meinen"
+   }
+  ],
+  "examples": [
+   {
+    "de": "Ich bin in der Schule.",
+    "ar": "أنا في المدرسة."
+   },
+   {
+    "de": "Das Buch liegt auf dem Tisch.",
+    "ar": "الكتاب على الترابيزة."
+   },
+   {
+    "de": "Ich warte am Bahnhof.",
+    "ar": "مستني عند المحطة."
+   },
+   {
+    "de": "Ich wohne bei meinen Eltern.",
+    "ar": "ساكن عند والديّا."
+   },
+   {
+    "de": "Der Schlüssel ist in der Tasche.",
+    "ar": "المفتاح في الشنطة."
+   }
+  ],
+  "dialogue": [
+   {
+    "speaker": "Nora",
+    "gender": "f",
+    "de": "Wo ist mein Handy?",
+    "ar": "فين موبايلي؟"
+   },
+   {
+    "speaker": "Waleed",
+    "gender": "m",
+    "de": "Es liegt auf dem Tisch, neben dem Brot.",
+    "ar": "على الترابيزة، جنب العيش."
+   },
+   {
+    "speaker": "Nora",
+    "gender": "f",
+    "de": "Und meine Tasche?",
+    "ar": "وشنطتي؟"
+   },
+   {
+    "speaker": "Waleed",
+    "gender": "m",
+    "de": "Sie ist in der Küche.",
+    "ar": "في المطبخ."
+   },
+   {
+    "speaker": "Nora",
+    "gender": "f",
+    "de": "Danke. Ich warte am Eingang.",
+    "ar": "شكراً. هستناك عند المدخل."
+   }
+  ]
+ },
+ {
+  "id": "22",
+  "day": 22,
+  "title": "الماضي التام مع haben",
+  "subtitle": "Ich habe gemacht — إزاي تحكي عن اللي فات",
+  "explain": "عشان تحكي عن حاجة حصلت وخلصت، بتستخدم الفعل المساعد haben والفعل التاني بيبقى في صيغة الـ Partizip في آخر الجملة: Ich habe gearbeitet، Ich habe gegessen. القاعدة العامة: الأفعال اللي مش بتتحرك من مكان لمكان بتاخد haben. والـ Partizip بيبدأ بـ ge في أغلب الأفعال: gemacht، gelernt، gekauft.",
+  "note": "الترتيب: الفاعل + haben + أي حاجة تانية + الـ Partizip في الآخر.",
+  "grammar": [
+   {
+    "item": "ich habe gemacht",
+    "meaning": "عملت",
+    "note": "haben + ge...t"
+   },
+   {
+    "item": "ich habe gegessen",
+    "meaning": "أكلت",
+    "note": "haben + ge...en"
+   },
+   {
+    "item": "ich habe gelernt",
+    "meaning": "اتعلمت",
+    "note": "الأفعال المنتظمة"
+   },
+   {
+    "item": "gestern / letzte Woche",
+    "meaning": "امبارح / الأسبوع اللي فات",
+    "note": "كلمات الماضي"
+   },
+   {
+    "item": "schon",
+    "meaning": "خلاص",
+    "note": "Ich habe schon gegessen"
+   }
+  ],
+  "examples": [
+   {
+    "de": "Ich habe heute viel gearbeitet.",
+    "ar": "اشتغلت كتير النهاردة."
+   },
+   {
+    "de": "Hast du schon gegessen?",
+    "ar": "أكلت خلاص؟"
+   },
+   {
+    "de": "Ich habe Deutsch gelernt.",
+    "ar": "اتعلمت ألماني."
+   },
+   {
+    "de": "Wir haben ein Haus gekauft.",
+    "ar": "اشترينا بيت."
+   },
+   {
+    "de": "Gestern habe ich nicht geschlafen.",
+    "ar": "امبارح مانمتش."
+   }
+  ],
+  "dialogue": [
+   {
+    "speaker": "Nora",
+    "gender": "f",
+    "de": "Was hast du am Wochenende gemacht?",
+    "ar": "عملت إيه في الويك إند؟"
+   },
+   {
+    "speaker": "Waleed",
+    "gender": "m",
+    "de": "Ich habe Deutsch gelernt und ich habe eingekauft.",
+    "ar": "اتعلمت ألماني واشتريت حاجات."
+   },
+   {
+    "speaker": "Nora",
+    "gender": "f",
+    "de": "Hast du auch Sport gemacht?",
+    "ar": "عملت رياضة كمان؟"
+   },
+   {
+    "speaker": "Waleed",
+    "gender": "m",
+    "de": "Nein, ich habe keine Zeit gehabt.",
+    "ar": "لأ، مكنش عندي وقت."
+   },
+   {
+    "speaker": "Nora",
+    "gender": "f",
+    "de": "Ich habe einen Film gesehen.",
+    "ar": "أنا شفت فيلم."
+   }
+  ]
+ },
+ {
+  "id": "23",
+  "day": 23,
+  "title": "الماضي مع sein",
+  "subtitle": "Ich bin gefahren — الأفعال الحركية",
+  "explain": "الأفعال اللي بتتحرك من مكان لمكان، أو اللي بتعبّر عن تغيّر حالة، بتاخد sein مش haben: Ich bin nach Berlin gefahren، Ich bin gekommen، Ich bin aufgestanden. القاعدة: لو الفعل فيه حركة أو تغيير، استخدم sein؛ لو مفيش، استخدم haben. وأهم الأفعال دي: gehen، fahren، kommen، fliegen، aufstehen.",
+  "note": "sein معناها «أنا» مش «عندي» هنا: Ich bin gefahren يعني أنا سافرت، مش أنا عندي سواقة.",
+  "grammar": [
+   {
+    "item": "ich bin gefahren",
+    "meaning": "سافرت/سقت",
+    "note": "fahren → ist gefahren"
+   },
+   {
+    "item": "ich bin gekommen",
+    "meaning": "جيت",
+    "note": "kommen → ist gekommen"
+   },
+   {
+    "item": "ich bin gegangen",
+    "meaning": "روحت",
+    "note": "gehen → ist gegangen"
+   },
+   {
+    "item": "ich bin aufgestanden",
+    "meaning": "صحيت",
+    "note": "aufstehen → ist aufgestanden"
+   },
+   {
+    "item": "ich bin geblieben",
+    "meaning": "قعدت/فضلت",
+    "note": "bleiben → ist geblieben"
+   }
+  ],
+  "examples": [
+   {
+    "de": "Ich bin gestern nach Berlin gefahren.",
+    "ar": "سافرت برلين امبارح."
+   },
+   {
+    "de": "Er ist um sechs Uhr aufgestanden.",
+    "ar": "صحى الساعة ستة."
+   },
+   {
+    "de": "Wir sind zu Hause geblieben.",
+    "ar": "قعدنا في البيت."
+   },
+   {
+    "de": "Sie ist spät gekommen.",
+    "ar": "جات متأخر."
+   },
+   {
+    "de": "Ich bin mit dem Bus gefahren.",
+    "ar": "روحت بالأتوبيس."
+   }
+  ],
+  "dialogue": [
+   {
+    "speaker": "Nora",
+    "gender": "f",
+    "de": "Wie bist du nach Berlin gefahren?",
+    "ar": "سافرت برلين إزاي؟"
+   },
+   {
+    "speaker": "Waleed",
+    "gender": "m",
+    "de": "Ich bin mit dem Zug gefahren.",
+    "ar": "سافرت بالقطر."
+   },
+   {
+    "speaker": "Nora",
+    "gender": "f",
+    "de": "Wann bist du angekommen?",
+    "ar": "وصلت امتى؟"
+   },
+   {
+    "speaker": "Waleed",
+    "gender": "m",
+    "de": "Ich bin um acht Uhr angekommen.",
+    "ar": "وصلت الساعة تمانية."
+   },
+   {
+    "speaker": "Nora",
+    "gender": "f",
+    "de": "Und wo bist du geblieben?",
+    "ar": "وقعدت فين؟"
+   },
+   {
+    "speaker": "Waleed",
+    "gender": "m",
+    "de": "Ich bin bei einem Freund geblieben.",
+    "ar": "قعدت عند صاحبي."
+   }
+  ]
+ },
+ {
+  "id": "24",
+  "day": 24,
+  "title": "war و hatte",
+  "subtitle": "كان وعنده في الماضي",
+  "explain": "sein في الماضي بتبقى war: Ich war müde يعني كنت تعبان. و haben في الماضي بتبقى hatte: Ich hatte keine Zeit يعني مكنش عندي وقت. الاتنين بيستخدموا كتير في الحكايات والوصف، وبيتصرفوا زي العادي: ich war، du warst، er war، wir waren. و ich hatte، du hattest، er hatte، wir hatten.",
+  "note": "war و hatte مش بياخدوا ge في الآخر — هما شاذين.",
+  "grammar": [
+   {
+    "item": "ich war",
+    "meaning": "كنت",
+    "note": "war, warst, war, waren"
+   },
+   {
+    "item": "ich hatte",
+    "meaning": "كان عندي",
+    "note": "hatte, hattest, hatte, hatten"
+   },
+   {
+    "item": "es war",
+    "meaning": "كان (للجو والموقف)",
+    "note": "Es war schön"
+   },
+   {
+    "item": "früher",
+    "meaning": "زمان",
+    "note": "Früher war ich in Ägypten"
+   },
+   {
+    "item": "damals",
+    "meaning": "ساعتها",
+    "note": "Damals hatte ich kein Auto"
+   }
+  ],
+  "examples": [
+   {
+    "de": "Ich war gestern sehr müde.",
+    "ar": "كنت تعبان جداً امبارح."
+   },
+   {
+    "de": "Wir waren im Kino.",
+    "ar": "كنا في السينما."
+   },
+   {
+    "de": "Ich hatte keine Zeit.",
+    "ar": "مكنش عندي وقت."
+   },
+   {
+    "de": "Es war sehr schön.",
+    "ar": "كان حلو جداً."
+   },
+   {
+    "de": "Früher hatte ich ein Fahrrad.",
+    "ar": "زمان كان عندي عجلة."
+   }
+  ],
+  "dialogue": [
+   {
+    "speaker": "Nora",
+    "gender": "f",
+    "de": "Wo warst du gestern?",
+    "ar": "كنت فين امبارح؟"
+   },
+   {
+    "speaker": "Waleed",
+    "gender": "m",
+    "de": "Ich war zu Hause. Ich war krank.",
+    "ar": "كنت في البيت. كنت عيان."
+   },
+   {
+    "speaker": "Nora",
+    "gender": "f",
+    "de": "Hattest du Medikamente?",
+    "ar": "كان عندك دوا؟"
+   },
+   {
+    "speaker": "Waleed",
+    "gender": "m",
+    "de": "Ja, aber ich hatte keine Zeit für den Arzt.",
+    "ar": "أيوه، بس مكنش عندي وقت للدكتور."
+   },
+   {
+    "speaker": "Nora",
+    "gender": "f",
+    "de": "Das war nicht gut.",
+    "ar": "ده مكانش كويس."
+   }
+  ]
  }
 ]
