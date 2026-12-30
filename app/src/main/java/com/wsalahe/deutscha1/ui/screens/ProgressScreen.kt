@@ -2,6 +2,7 @@ package com.wsalahe.deutscha1.ui.screens
 
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.aspectRatio
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
@@ -60,18 +61,26 @@ fun ProgressScreen(repo: ContentRepo, store: ProgressStore, onBack: () -> Unit) 
                 Spacer(Modifier.height(4.dp))
                 Muted(text = "كل مربع يوم، وآخر مربع هو النهاردة. الملوّن يعني إنك اشتغلت فيه.")
                 Spacer(Modifier.height(10.dp))
-                for (row in days.chunked(7)) {
-                    Row(horizontalArrangement = Arrangement.spacedBy(4.dp)) {
-                        for (active in row) {
-                            Box(
-                                modifier = Modifier
-                                    .size(13.dp)
-                                    .clip(RoundedCornerShape(3.dp))
-                                    .background(if (active) colors.good else colors.cardAlt)
-                            )
+                Row(
+                    modifier = Modifier.fillMaxWidth(),
+                    horizontalArrangement = Arrangement.spacedBy(4.dp)
+                ) {
+                    for (week in days.chunked(7)) {
+                        Column(
+                            modifier = Modifier.weight(1f),
+                            verticalArrangement = Arrangement.spacedBy(4.dp)
+                        ) {
+                            for (active in week) {
+                                Box(
+                                    modifier = Modifier
+                                        .fillMaxWidth()
+                                        .aspectRatio(1f)
+                                        .clip(RoundedCornerShape(4.dp))
+                                        .background(if (active) colors.good else colors.cardAlt)
+                                )
+                            }
                         }
                     }
-                    Spacer(Modifier.height(3.dp))
                 }
             }
         }
