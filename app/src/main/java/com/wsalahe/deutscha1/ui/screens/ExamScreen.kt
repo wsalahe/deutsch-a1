@@ -140,7 +140,7 @@ private fun QuizSection(
     ) {
         item {
             Row(verticalAlignment = Alignment.CenterVertically) {
-                Muted(text = (index + 1).toString() + " / " + questions.size)
+                Muted(text = "سؤال " + (index + 1) + " من " + questions.size)
                 Spacer(Modifier.weight(1f))
                 Tag(text = title, color = colors.der)
             }
@@ -176,7 +176,7 @@ private fun QuizSection(
             }
         }
         item {
-            Text(text = q.q, fontSize = 17.sp, fontWeight = FontWeight.SemiBold)
+            LtrText(text = q.q, size = 17, weight = FontWeight.SemiBold, maxLines = 6)
         }
         items(q.options.size) { i ->
             val option = q.options[i]
@@ -271,7 +271,7 @@ private fun WritingSection(repo: ContentRepo, play: (String, String, Boolean) ->
                 ) {
                     Text(text = "مهمة " + (i + 1), fontSize = 12.sp, color = colors.der)
                     Spacer(Modifier.height(4.dp))
-                    Text(text = task.task, fontSize = 14.sp)
+                    LtrText(text = task.task, size = 14, maxLines = 6)
                 }
             }
         }
