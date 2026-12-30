@@ -94,8 +94,10 @@ jobs:
             bash ci/shot.sh 02-lessons
             python3 ci/tap.py tap "التحيات" || true
             sleep 2
+            python3 ci/tap.py tap "ابدأ التمارين" || true
+            sleep 3
             bash ci/shot.sh 03-card-front
-            python3 ci/tap.py tap "die" || true
+            python3 ci/tap.py tap "اظهر الإجابة" || true
             sleep 2
             bash ci/shot.sh 04-card-revealed
             python3 ci/tap.py tap "رجوع" || true
