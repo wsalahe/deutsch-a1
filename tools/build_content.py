@@ -41,6 +41,54 @@ def rows(name):
     return out
 
 
+def build_course():
+    path = os.path.join(CONTENT, 'lessons_full.json')
+    if not os.path.exists(path):
+        return []
+    lessons = json.load(open(path, encoding='utf-8'))
+    out = []
+    for lesson in lessons:
+        lid = lesson['id']
+        examples = []
+        for n, ex in enumerate(lesson.get('examples', []), start=1):
+            examples.append({
+                'de': ex['de'], 'ar': ex.get('ar', ''),
+                'pron': translit.text(ex['de']), 'audio': 'l%s_ex%d' % (lid, n),
+            })
+        dialogue = []
+        for n, line in enumerate(lesson.get('dialogue', []), start=1):
+            dialogue.append({
+                'speaker': line.get('speaker', ''),
+                'gender': line.get('gender', 'm'),
+                'de': line['de'], 'ar': line.get('ar', ''),
+                'pron': translit.text(line['de']), 'audio': 'l%s_d%d' % (lid, n),
+            })
+        out.append({
+            'id': lid, 'day': lesson.get('day', 0),
+            'title': lesson['title'], 'subtitle': lesson.get('subtitle', ''),
+            'explain': lesson.get('explain', ''), 'note': lesson.get('note', ''),
+            'explain_audio': 'l%s_explain' % lid,
+            'grammar': lesson.get('grammar', []),
+            'examples': examples, 'dialogue': dialogue,
+        })
+    with open(os.path.join(ASSETS, 'course.json'), 'w', encoding='utf-8') as fh:
+        json.dump(out, fh, ensure_ascii=False, separators=(',', ':'))
+    return out
+
+
+def course_clips(course):
+    german = []
+    explain = []
+    for lesson in course:
+        if lesson['explain']:
+            explain.append((lesson['explain_audio'], lesson['explain']))
+        for ex in lesson['examples']:
+            german.append((ex['audio'], ex['de']))
+        for line in lesson['dialogue']:
+            german.append((line['audio'], line['de']))
+    return german, explain
+
+
 def build_reading():
     items = []
     letters = 0
@@ -138,6 +186,7 @@ def build():
                           'level': 'A1', 'plan_day': i // 5 + 1, 'pron': pron(r[1])})
 
     reading = build_reading()
+    course = build_course()
     for name, data in (('words', words), ('verbs', verbs), ('phrases', phrases),
                        ('sentences', sentences), ('lessons', lessons), ('reading', reading)):
         with open(os.path.join(ASSETS, name + '.json'), 'w', encoding='utf-8') as fh:
@@ -218,5 +267,8 @@ if __name__ == '__main__':
           % (len(words), len(verbs), len(phrases), len(sentences),
              len(rows('lessons.txt')), len(rows('reading.txt'))))
     items = clips(words, verbs, phrases, sentences)
-    write_job(number, items + reading_clips(build_reading()), label)
+    german_extra, explain = course_clips(build_course())
+    write_job(number, items + reading_clips(build_reading()) + german_extra, label)
+    if explain:
+        write_job(90, explain, 'Lesson explanations (Arabic) - German A1 course')
     write_review(words, verbs, phrases, sentences, number)

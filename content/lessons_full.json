@@ -1,0 +1,371 @@
+[
+ {
+  "id": "01",
+  "day": 1,
+  "title": "الحروف والأصوات والتحيات",
+  "subtitle": "إزاي تقرا أي كلمة، وأول تحية تقولها",
+  "explain": "الألماني بيتكتب بحروف لاتينية زي الإنجليزي، بس كل حرف ليه صوت ثابت تقريباً، فلما تعرف القواعد دي تقدر تقرا أي كلمة أول مرة تشوفها. أهم حاجة: sch بتطلع «ش»، و ch بعد a أو o أو u بتطلع «خ» وبعد i أو e بتطلع «ش» خفيفة، و ei بتطلع «آي»، و ie بتطلع «إي» طويلة، و w و v الاتنين بيتنطقوا «ف»، و z بتطلع «تس». والتحيات بتتغير حسب الوقت: الصبح Guten Morgen، وبعد كده لحد المسا Guten Tag، وبالليل Guten Abend.",
+  "note": "في ألمانيا الناس بتقول du للأصحاب والعيلة والزمايل القريبين، و Sie للناس الغريبة أو الرسمي. لو مش متأكد، ابدأ بـ Sie.",
+  "grammar": [
+   {
+    "item": "sch",
+    "meaning": "ش",
+    "note": "زي «شمس»، في أي مكان في الكلمة"
+   },
+   {
+    "item": "ch",
+    "meaning": "خ أو ش",
+    "note": "بعد a و o و u بتطلع خ، وبعد i و e بتطلع ش خفيفة"
+   },
+   {
+    "item": "ei",
+    "meaning": "آي",
+    "note": "زي «أي» في العربي"
+   },
+   {
+    "item": "ie",
+    "meaning": "إي",
+    "note": "مد طويلة، عكس ei خالص"
+   },
+   {
+    "item": "w / v",
+    "meaning": "ف",
+    "note": "الاتنين بيتنطقوا ف، مش و"
+   },
+   {
+    "item": "z",
+    "meaning": "تس",
+    "note": "زي «تس» في أول الكلمة"
+   },
+   {
+    "item": "du / Sie",
+    "meaning": "إنت / حضرتك",
+    "note": "du للقريب، Sie للرسمي والغريب"
+   }
+  ],
+  "examples": [
+   {
+    "de": "Guten Morgen!",
+    "ar": "صباح الخير!"
+   },
+   {
+    "de": "Guten Tag, ich heiße Waleed.",
+    "ar": "نهارك سعيد، اسمي وليد."
+   },
+   {
+    "de": "Wie heißt du?",
+    "ar": "اسمك إيه؟"
+   },
+   {
+    "de": "Ich komme aus Ägypten.",
+    "ar": "أنا من مصر."
+   },
+   {
+    "de": "Wo wohnst du?",
+    "ar": "إنت ساكن فين؟"
+   }
+  ],
+  "dialogue": [
+   {
+    "speaker": "Nora",
+    "gender": "f",
+    "de": "Guten Tag! Ich heiße Nora. Und du?",
+    "ar": "نهارك سعيد! اسمي نورا. وأنت؟"
+   },
+   {
+    "speaker": "Waleed",
+    "gender": "m",
+    "de": "Guten Tag, Nora. Ich heiße Waleed.",
+    "ar": "نهارك سعيد يا نورا. اسمي وليد."
+   },
+   {
+    "speaker": "Nora",
+    "gender": "f",
+    "de": "Woher kommst du?",
+    "ar": "إنت منين؟"
+   },
+   {
+    "speaker": "Waleed",
+    "gender": "m",
+    "de": "Ich komme aus Ägypten.",
+    "ar": "أنا من مصر."
+   },
+   {
+    "speaker": "Nora",
+    "gender": "f",
+    "de": "Und wo wohnst du?",
+    "ar": "وساكن فين؟"
+   },
+   {
+    "speaker": "Waleed",
+    "gender": "m",
+    "de": "Ich wohne in Kairo.",
+    "ar": "أنا ساكن في القاهرة."
+   }
+  ]
+ },
+ {
+  "id": "02",
+  "day": 2,
+  "title": "الضمائر وفعل sein",
+  "subtitle": "أنا، أنت، هو — وأهم فعل في الألماني",
+  "explain": "كل فعل في الألماني بيتصرف مع الضمير، يعني الشكل بيتغير حسب مين اللي بيعمل الفعل. و sein يعني «يكون» وهو أهم فعل وأكتر واحد شاذ، مفيش قاعدة تمشي عليه، لازم تحفظه زي ما هو. والجملة الألمانية فيها قاعدة واحدة ثابتة: الفعل بييجي تاني عنصر، يعني بعد الفاعل أو بعد أول كلمة في الجملة، مش زي العربي.",
+  "note": "sein شاذ تماماً: ich bin, du bist, er ist. متحاولش تقيس عليه أي فعل تاني.",
+  "grammar": [
+   {
+    "item": "ich bin",
+    "meaning": "أنا",
+    "note": "أنا أكون / أنا موجود"
+   },
+   {
+    "item": "du bist",
+    "meaning": "إنت",
+    "note": "للقريب"
+   },
+   {
+    "item": "er / sie / es ist",
+    "meaning": "هو / هي / (شيء)",
+    "note": "نفس الشكل للتلاتة"
+   },
+   {
+    "item": "wir sind",
+    "meaning": "احنا",
+    "note": ""
+   },
+   {
+    "item": "ihr seid",
+    "meaning": "انتم",
+    "note": "لجماعة بتكلمهم"
+   },
+   {
+    "item": "sie / Sie sind",
+    "meaning": "هم / حضرتك",
+    "note": "Sie بحرف كبير للرسمي"
+   }
+  ],
+  "examples": [
+   {
+    "de": "Ich bin Lehrer.",
+    "ar": "أنا مدرس."
+   },
+   {
+    "de": "Du bist müde.",
+    "ar": "إنت تعبان."
+   },
+   {
+    "de": "Er ist aus Berlin.",
+    "ar": "هو من برلين."
+   },
+   {
+    "de": "Wir sind zu Hause.",
+    "ar": "احنا في البيت."
+   },
+   {
+    "de": "Sind Sie Frau Müller?",
+    "ar": "حضرتك السيدة مولر؟"
+   }
+  ],
+  "dialogue": [
+   {
+    "speaker": "Lehrerin",
+    "gender": "f",
+    "de": "Guten Tag! Sind Sie der neue Student?",
+    "ar": "نهارك سعيد! حضرتك الطالب الجديد؟"
+   },
+   {
+    "speaker": "Waleed",
+    "gender": "m",
+    "de": "Ja, ich bin Waleed. Ich bin aus Ägypten.",
+    "ar": "أيوه، أنا وليد. أنا من مصر."
+   },
+   {
+    "speaker": "Lehrerin",
+    "gender": "f",
+    "de": "Und das ist Frau Klein. Sie ist Ihre Lehrerin.",
+    "ar": "و دي السيدة كلاين. هي مدرستك."
+   },
+   {
+    "speaker": "Waleed",
+    "gender": "m",
+    "de": "Freut mich. Sind Sie aus Berlin?",
+    "ar": "تشرّفت. حضرتك من برلين؟"
+   },
+   {
+    "speaker": "Lehrerin",
+    "gender": "f",
+    "de": "Nein, wir sind aus Hamburg.",
+    "ar": "لأ، احنا من هامبورج."
+   }
+  ]
+ },
+ {
+  "id": "03",
+  "day": 3,
+  "title": "الأرقام من صفر لمية",
+  "subtitle": "السن، التليفون، والعنوان",
+  "explain": "الأرقام من صفر لاتناشر لازم تحفظهم صم. من تلتاشر لتسعتاشر بنضيف زين على الرقم، فـ فيرزين يعني أربعتاشر. من واحد وعشرين وفوق الدنيا بتتقلب: بنقول الوحدة الأول، وبعدها أوند، وبعدها العشرة، فـ آين أوند تسفانتسيش يعني «واحد وعشرين». التليفون والعنوان بيتقالوا رقم رقم.",
+  "note": "القلب في الأرقام من 21 لفوق هو أكتر حاجة بتلخبط المصريين. einundzwanzig = واحد وعشرين، مش عشرين وواحد.",
+  "grammar": [
+   {
+    "item": "null – zwölf",
+    "meaning": "صفر – اتناشر",
+    "note": "حفظ صم"
+   },
+   {
+    "item": "dreizehn – neunzehn",
+    "meaning": "13 – 19",
+    "note": "الرقم + zehn"
+   },
+   {
+    "item": "zwanzig, dreißig, vierzig",
+    "meaning": "20، 30، 40",
+    "note": "زي بعض بزيادة zig أو ßig"
+   },
+   {
+    "item": "einundzwanzig",
+    "meaning": "واحد وعشرين",
+    "note": "الوحدة الأول + und + العشرة"
+   },
+   {
+    "item": "hundert",
+    "meaning": "مية",
+    "note": "بعد كده tausend = ألف"
+   }
+  ],
+  "examples": [
+   {
+    "de": "Ich bin achtundzwanzig Jahre alt.",
+    "ar": "عندي تمانية وعشرين سنة."
+   },
+   {
+    "de": "Das kostet neunzehn Euro.",
+    "ar": "ده بتسعتاشر يورو."
+   },
+   {
+    "de": "Meine Nummer ist null eins sieben vier.",
+    "ar": "رقمي صفر واحد سبعة أربعة."
+   },
+   {
+    "de": "Ich wohne in Zimmer dreiundzwanzig.",
+    "ar": "أنا ساكن في أوضة تلاتة وعشرين."
+   }
+  ],
+  "dialogue": [
+   {
+    "speaker": "Beamter",
+    "gender": "m",
+    "de": "Wie alt sind Sie?",
+    "ar": "عندك كام سنة؟"
+   },
+   {
+    "speaker": "Waleed",
+    "gender": "m",
+    "de": "Ich bin achtundzwanzig.",
+    "ar": "عندي تمانية وعشرين."
+   },
+   {
+    "speaker": "Beamter",
+    "gender": "m",
+    "de": "Und Ihre Telefonnummer?",
+    "ar": "ورقم تليفونك؟"
+   },
+   {
+    "speaker": "Waleed",
+    "gender": "m",
+    "de": "Null eins null, neun fünf vier, zwei eins.",
+    "ar": "صفر واحد صفر، تسعة خمسة أربعة، اتنين واحد."
+   },
+   {
+    "speaker": "Beamter",
+    "gender": "m",
+    "de": "Danke. Das ist Zimmer zwölf.",
+    "ar": "شكراً. دي أوضة اتناشر."
+   }
+  ]
+ },
+ {
+  "id": "04",
+  "day": 4,
+  "title": "الساعة والأيام والشهور",
+  "subtitle": "امتى؟ والفرق بين um و am و im",
+  "explain": "الساعة بنقولها: Es ist drei Uhr. وللنص خد بالك: halb drei معناه تلاتة إلا تلت، يعني نص قبل الساعة مش بعدها. ربع بعد بـ Viertel nach، وربع قبل بـ Viertel vor. المواعيد بنستخدم معاها um: um acht Uhr. الأيام بـ am: am Montag. الشهور بـ im: im Januar.",
+  "note": "halb drei = 2:30 مش 3:30. دي أكتر غلطة بتتكرر.",
+  "grammar": [
+   {
+    "item": "um",
+    "meaning": "الساعة (للوقت المحدد)",
+    "note": "um acht Uhr = الساعة تمانية"
+   },
+   {
+    "item": "am",
+    "meaning": "في (لليوم)",
+    "note": "am Montag = يوم الاتنين"
+   },
+   {
+    "item": "im",
+    "meaning": "في (للشهر أو الفصل)",
+    "note": "im Januar = في يناير"
+   },
+   {
+    "item": "halb drei",
+    "meaning": "تلاتة إلا تلت",
+    "note": "نص قبل الساعة"
+   },
+   {
+    "item": "Viertel nach / vor",
+    "meaning": "وربع / إلا ربع",
+    "note": "Viertel nach acht = تمانية وربع"
+   }
+  ],
+  "examples": [
+   {
+    "de": "Der Kurs beginnt um neun Uhr.",
+    "ar": "الكورس بيبدأ الساعة تسعة."
+   },
+   {
+    "de": "Am Montag habe ich frei.",
+    "ar": "يوم الاتنين عندي أجازة."
+   },
+   {
+    "de": "Im Januar fahre ich nach Berlin.",
+    "ar": "في يناير بروح برلين."
+   },
+   {
+    "de": "Es ist halb acht.",
+    "ar": "الساعة سبعة ونص."
+   }
+  ],
+  "dialogue": [
+   {
+    "speaker": "Nora",
+    "gender": "f",
+    "de": "Wann beginnt der Deutschkurs?",
+    "ar": "الكورس بيبدأ امتى؟"
+   },
+   {
+    "speaker": "Waleed",
+    "gender": "m",
+    "de": "Am Montag um halb neun.",
+    "ar": "يوم الاتنين الساعة تمانية ونص."
+   },
+   {
+    "speaker": "Nora",
+    "gender": "f",
+    "de": "Und am Mittwoch?",
+    "ar": "ويوم الأربع؟"
+   },
+   {
+    "speaker": "Waleed",
+    "gender": "m",
+    "de": "Am Mittwoch ist der Kurs um Viertel nach zehn.",
+    "ar": "يوم الأربع الكورس الساعة عشرة وربع."
+   },
+   {
+    "speaker": "Nora",
+    "gender": "f",
+    "de": "Gut, dann sehen wir uns im Januar.",
+    "ar": "طيب، نشوف بعض في يناير."
+   }
+  ]
+ }
+]
