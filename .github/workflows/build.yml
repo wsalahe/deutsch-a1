@@ -116,6 +116,39 @@ jobs:
             sleep 2
             bash ci/shot.sh 09-progress
             ls -l shots
+            adb shell am force-stop com.wsalahe.deutscha1
+            adb shell am start -n com.wsalahe.deutscha1/.MainActivity
+            sleep 8
+            python3 ci/tap.py tap "الدروس" || true
+            sleep 2
+            python3 ci/tap.py tap "الحروف والتحيات" || true
+            sleep 3
+            bash ci/shot.sh 10-lesson
+            adb shell am force-stop com.wsalahe.deutscha1
+            adb shell am start -n com.wsalahe.deutscha1/.MainActivity
+            sleep 8
+            python3 ci/tap.py tap "المزيد" || true
+            sleep 2
+            python3 ci/tap.py tap "إزاي تقرا" || true
+            sleep 2
+            bash ci/shot.sh 11-reading
+            adb shell am force-stop com.wsalahe.deutscha1
+            adb shell am start -n com.wsalahe.deutscha1/.MainActivity
+            sleep 8
+            python3 ci/tap.py tap "المزيد" || true
+            sleep 2
+            python3 ci/tap.py tap "امتحان المستوى" || true
+            sleep 2
+            bash ci/shot.sh 12-exam
+            adb shell am force-stop com.wsalahe.deutscha1
+            adb shell am start -n com.wsalahe.deutscha1/.MainActivity
+            sleep 8
+            python3 ci/tap.py tap "المزيد" || true
+            sleep 2
+            python3 ci/tap.py tap "التغطية" || true
+            sleep 2
+            bash ci/shot.sh 13-coverage
+            ls -l shots
 
       - uses: actions/upload-artifact@v4
         if: always()
