@@ -56,11 +56,12 @@ fun LessonScreen(
         return
     }
 
+    Box(modifier = Modifier.fillMaxSize()) {
     Column(
         modifier = Modifier
             .fillMaxSize()
             .verticalScroll(rememberScrollState())
-            .padding(16.dp)
+            .padding(start = 16.dp, end = 16.dp, top = 16.dp, bottom = 88.dp)
     ) {
         Text(text = "اليوم " + lesson.day, fontSize = 12.sp, color = colors.der)
         Spacer(Modifier.height(4.dp))
@@ -91,19 +92,6 @@ fun LessonScreen(
                 ) {
                     Text(text = lesson.note, fontSize = 13.sp, color = colors.prep)
                 }
-            }
-            Spacer(Modifier.height(12.dp))
-            Row(verticalAlignment = Alignment.CenterVertically) {
-                AudioButton(onClick = { play(lesson.explainAudio, lesson.explain, false) })
-                Spacer(Modifier.size(2.dp))
-                Text(
-                    text = "اسمع الشرح",
-                    fontSize = 13.sp,
-                    fontWeight = FontWeight.SemiBold,
-                    color = colors.der
-                )
-                Spacer(Modifier.weight(1f))
-                SlowButton(onClick = { play(lesson.explainAudio, lesson.explain, true) })
             }
         }
 
@@ -216,5 +204,25 @@ fun LessonScreen(
             Text(text = "ابدأ التمارين على كلمات الدرس", fontSize = 14.sp, fontWeight = FontWeight.Bold, color = Color.White)
         }
         Spacer(Modifier.height(24.dp))
+    }
+        Row(
+            modifier = Modifier
+                .align(Alignment.BottomCenter)
+                .fillMaxWidth()
+                .background(colors.card)
+                .padding(horizontal = 16.dp, vertical = 8.dp),
+            verticalAlignment = Alignment.CenterVertically
+        ) {
+            AudioButton(onClick = { play(lesson.explainAudio, lesson.explain, false) })
+            Spacer(Modifier.size(2.dp))
+            Text(
+                text = "اسمع الشرح",
+                fontSize = 13.sp,
+                fontWeight = FontWeight.SemiBold,
+                color = colors.der
+            )
+            Spacer(Modifier.weight(1f))
+            SlowButton(onClick = { play(lesson.explainAudio, lesson.explain, true) })
+        }
     }
 }
