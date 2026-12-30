@@ -15,6 +15,10 @@ import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.filled.Check
+import androidx.compose.material3.Icon
+import androidx.compose.material3.IconButton
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
@@ -126,12 +130,12 @@ fun FlashcardScreen(
                 Spacer(Modifier.size(6.dp))
                 Tag(text = word.level, color = colors.der)
                 Spacer(Modifier.weight(1f))
-                androidx.compose.material3.IconButton(
+                IconButton(
                     onClick = { store.markLearned(word.id) },
                     modifier = Modifier.size(34.dp)
                 ) {
-                    androidx.compose.material3.Icon(
-                        imageVector = androidx.compose.material.icons.Icons.Filled.Check,
+                    Icon(
+                        imageVector = Icons.Filled.Check,
                         contentDescription = "اتعلمتها",
                         tint = if (store.learned.contains(word.id)) colors.good else colors.muted,
                         modifier = Modifier.size(20.dp)
