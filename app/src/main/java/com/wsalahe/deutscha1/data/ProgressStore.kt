@@ -117,7 +117,7 @@ class ProgressStore(context: Context) {
 
     fun dueCount(): Int = dueIds().size
 
-    fun setExamBest(score: Int) {
+    fun recordExam(score: Int) {
         if (score > examBest) {
             examBest = score
             prefs.edit().putInt("exam_best", score).apply()
