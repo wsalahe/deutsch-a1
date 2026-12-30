@@ -9,12 +9,15 @@ import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
@@ -23,6 +26,7 @@ import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import com.wsalahe.deutscha1.BuildConfig
 import com.wsalahe.deutscha1.data.ContentRepo
 import com.wsalahe.deutscha1.data.ProgressStore
 import com.wsalahe.deutscha1.ui.components.Muted
@@ -88,7 +92,9 @@ fun MoreScreen(
         }
         item {
             Spacer(Modifier.height(6.dp))
-            Muted(text = "المحتوى: " + repo.words.size + " كلمة، " + repo.verbs.size + " فعل، " + repo.sentences.size + " جملة، " + repo.phrases.size + " عبارة. النسخة 1.0.0")
+            Muted(text = "المحتوى: " + repo.words.size + " كلمة، " + repo.verbs.size + " فعل، " + repo.sentences.size + " جملة، " + repo.phrases.size + " عبارة")
+            Spacer(Modifier.height(2.dp))
+            Muted(text = "النسخة " + BuildConfig.VERSION_NAME, size = 11)
         }
     }
 }
@@ -104,10 +110,24 @@ private fun Tile(title: String, subtitle: String, color: androidx.compose.ui.gra
             .clickable { onClick() }
             .padding(16.dp)
     ) {
-        Row {
-            Text(text = title, fontSize = 15.sp, fontWeight = FontWeight.Bold, color = color)
+        Row(verticalAlignment = androidx.compose.ui.Alignment.CenterVertically) {
+            Box(
+                modifier = Modifier
+                    .size(8.dp)
+                    .clip(RoundedCornerShape(4.dp))
+                    .background(color)
+            )
+            Spacer(Modifier.width(10.dp))
+            Text(
+                text = title,
+                fontSize = 15.sp,
+                fontWeight = FontWeight.SemiBold,
+                color = MaterialTheme.colorScheme.onSurface,
+                modifier = Modifier.weight(1f)
+            )
+            Text(text = "‹", fontSize = 20.sp, color = colors.muted)
         }
-        Spacer(Modifier.height(2.dp))
+        Spacer(Modifier.height(4.dp))
         Muted(text = subtitle, size = 12)
     }
 }

@@ -85,14 +85,14 @@ fun Tag(text: String, color: Color, modifier: Modifier = Modifier) {
 }
 
 @Composable
-fun AudioButton(onClick: () -> Unit, size: Int = 36) {
+fun AudioButton(onClick: () -> Unit, size: Int = 44) {
     val colors = LocalAppColors.current
     IconButton(onClick = onClick, modifier = Modifier.size(size.dp)) {
         Icon(
             imageVector = Icons.Filled.VolumeUp,
             contentDescription = "استماع",
             tint = colors.der,
-            modifier = Modifier.size((size - 8).dp)
+            modifier = Modifier.size((size - 16).dp)
         )
     }
 }
@@ -105,7 +105,7 @@ fun SlowButton(onClick: () -> Unit) {
             .clip(RoundedCornerShape(8.dp))
             .background(colors.cardAlt)
             .clickable { onClick() }
-            .padding(horizontal = 7.dp, vertical = 4.dp)
+            .padding(horizontal = 9.dp, vertical = 6.dp)
     ) {
         LtrText(text = "0.6x", size = 11, color = colors.muted, maxLines = 1)
     }
