@@ -51,10 +51,7 @@ fun ReadingScreen(repo: ContentRepo, play: (String, String, Boolean) -> Unit) {
         verticalArrangement = Arrangement.spacedBy(10.dp)
     ) {
         item {
-            Column {
-                Text(text = "إزاي تقرا أي كلمة", fontSize = 22.sp, fontWeight = FontWeight.Bold)
-                Muted(text = "الحروف وأصواتها، والقواعد اللي بتحدد النطق، وجرّب أي كلمة بنفسك")
-            }
+            Muted(text = "الحروف وأصواتها، والقواعد اللي بتحدد النطق، وجرّب أي كلمة بنفسك")
         }
 
         item {

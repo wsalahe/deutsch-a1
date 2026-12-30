@@ -49,10 +49,7 @@ fun CoverageScreen(repo: ContentRepo, store: ProgressStore, audio: AudioPlayer) 
         verticalArrangement = Arrangement.spacedBy(10.dp)
     ) {
         item {
-            Column {
-                Text(text = "التغطية", fontSize = 22.sp, fontWeight = FontWeight.Bold)
-                Muted(text = "أرقام حقيقية من المحتوى اللي جوه التطبيق دلوقتي، مش وعود")
-            }
+            Muted(text = "أرقام حقيقية من المحتوى اللي جوه التطبيق دلوقتي، مش وعود")
         }
         item {
             val lessonsDone = repo.course.size >= 28
