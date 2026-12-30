@@ -81,7 +81,7 @@ fun CoverageScreen(repo: ContentRepo, store: ProgressStore, audio: AudioPlayer) 
                 )
             }
         }
-        item { CoverageRow("كلمات من قايمة جوته", repo.words.size.toString(), "698", colors.das) }
+        item { CoverageRow("كلمات من قايمة جوته", repo.words.size.toString(), "766", colors.das) }
         item { CoverageRow("أفعال بتصريفات كاملة", repo.verbs.size.toString(), "151", colors.prep) }
         item { CoverageRow("عبارات ومحادثات قصيرة", repo.phrases.size.toString(), "18", colors.der) }
         item { CoverageRow("جمل استماع", repo.sentences.size.toString(), "150", colors.der) }
@@ -132,6 +132,6 @@ private fun CoverageRow(label: String, value: String, target: String, color: and
         verticalAlignment = Alignment.CenterVertically
     ) {
         Text(text = label, fontSize = 13.sp, modifier = Modifier.weight(1f))
-        Text(text = value + " / " + target, fontSize = 13.sp, fontWeight = FontWeight.Bold, color = color)
+        Text(text = value + " من " + target, fontSize = 13.sp, fontWeight = FontWeight.Bold, color = color)
     }
 }
