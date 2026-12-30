@@ -13,6 +13,7 @@ class ContentRepo(context: Context) {
     val lessons: List<Lesson>
     val reading: List<ReadingItem>
     val course: List<CourseLesson>
+    val exam: ExamData
 
     init {
         words = parse(context, "words.json") { o ->
@@ -88,6 +89,7 @@ class ContentRepo(context: Context) {
                 pron = o.optString("pron")
             )
         }
+        exam = readExam(context)
         course = parse(context, "course.json") { o ->
             val gArr = o.optJSONArray("grammar") ?: JSONArray()
             val grammar = ArrayList<GrammarRow>()
@@ -157,6 +159,58 @@ class ContentRepo(context: Context) {
                 icon = o.optString("icon")
             )
         }
+    }
+
+    private fun readExam(context: Context): ExamData {
+        val raw = try {
+            context.assets.open("exam.json").bufferedReader().use { it.readText() }
+        } catch (e: Exception) {
+            return ExamData(emptyList(), emptyList(), emptyList(), emptyList())
+        }
+        val root = JSONObject(raw)
+        fun questions(key: String): List<ExamQuestion> {
+            val arr = root.optJSONArray(key) ?: JSONArray()
+            val out = ArrayList<ExamQuestion>()
+            for (i in 0 until arr.length()) {
+                val o = arr.getJSONObject(i)
+                val opts = o.optJSONArray("options") ?: JSONArray()
+                val list = ArrayList<String>()
+                for (j in 0 until opts.length()) list.add(opts.getString(j))
+                out.add(
+                    ExamQuestion(
+                        text = o.optString("text"),
+                        audio = o.optString("audio"),
+                        q = o.optString("q"),
+                        options = list,
+                        answer = o.optInt("answer", 0),
+                        pron = o.optString("pron")
+                    )
+                )
+            }
+            return out
+        }
+        val wArr = root.optJSONArray("writing") ?: JSONArray()
+        val writing = ArrayList<WritingTask>()
+        for (i in 0 until wArr.length()) {
+            val o = wArr.getJSONObject(i)
+            val eArr = o.optJSONArray("elements") ?: JSONArray()
+            val elements = ArrayList<WritingElement>()
+            for (j in 0 until eArr.length()) {
+                val e = eArr.getJSONObject(j)
+                val kArr = e.optJSONArray("keywords") ?: JSONArray()
+                val keys = ArrayList<String>()
+                for (k in 0 until kArr.length()) keys.add(kArr.getString(k))
+                elements.add(WritingElement(e.optString("label"), keys))
+            }
+            writing.add(WritingTask(o.optString("task"), elements, o.optString("model")))
+        }
+        val sArr = root.optJSONArray("speaking") ?: JSONArray()
+        val speaking = ArrayList<SpeakingTask>()
+        for (i in 0 until sArr.length()) {
+            val o = sArr.getJSONObject(i)
+            speaking.add(SpeakingTask(o.optString("prompt"), o.optString("model"), o.optString("audio")))
+        }
+        return ExamData(questions("reading"), questions("listening"), writing, speaking)
     }
 
     fun wordsOfLesson(lessonId: String): List<Word> = words.filter { it.lesson == lessonId }

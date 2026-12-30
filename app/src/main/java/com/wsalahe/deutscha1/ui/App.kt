@@ -47,6 +47,7 @@ import com.wsalahe.deutscha1.data.ContentRepo
 import com.wsalahe.deutscha1.data.ProgressStore
 import com.wsalahe.deutscha1.ui.components.Tag
 import com.wsalahe.deutscha1.ui.screens.DictionaryScreen
+import com.wsalahe.deutscha1.ui.screens.ExamScreen
 import com.wsalahe.deutscha1.ui.screens.FlashcardScreen
 import com.wsalahe.deutscha1.ui.screens.LessonScreen
 import com.wsalahe.deutscha1.ui.screens.LessonsScreen
@@ -70,6 +71,7 @@ sealed class Screen {
     object Progress : Screen()
     object Reading : Screen()
     object Coverage : Screen()
+    object Exam : Screen()
     object More : Screen()
 }
 
@@ -111,6 +113,7 @@ fun AppRoot(repo: ContentRepo, store: ProgressStore, audio: AudioPlayer) {
         Screen.Progress -> "تقدمي"
         Screen.Reading -> "إزاي تقرا"
         Screen.Coverage -> "التغطية"
+        Screen.Exam -> "امتحان المستوى"
         Screen.More -> "المزيد"
     }
 
@@ -231,13 +234,15 @@ fun AppRoot(repo: ContentRepo, store: ProgressStore, audio: AudioPlayer) {
                     )
                     Screen.Reading -> ReadingScreen(repo = repo, play = play)
                     Screen.Coverage -> CoverageScreen(repo = repo, store = store, audio = audio)
+                    Screen.Exam -> ExamScreen(repo = repo, store = store, play = play)
                     Screen.More -> MoreScreen(
                         repo = repo,
                         store = store,
                         onProgress = { screen = Screen.Progress },
                         onReview = { screen = Screen.Cards },
                         onReading = { screen = Screen.Reading },
-                        onCoverage = { screen = Screen.Coverage }
+                        onCoverage = { screen = Screen.Coverage },
+                        onExam = { screen = Screen.Exam }
                     )
                 }
             }

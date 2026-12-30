@@ -78,6 +78,30 @@ def merge_goethe(words):
     return merged
 
 
+def build_exam():
+    path = os.path.join(CONTENT, 'exam.json')
+    if not os.path.exists(path):
+        return {}
+    exam = json.load(open(path, encoding='utf-8'))
+    for n, item in enumerate(exam.get('listening', []), start=1):
+        item['audio'] = 'ex_l%d' % n
+        item['pron'] = translit.text(item['de'])
+    for n, item in enumerate(exam.get('speaking', []), start=1):
+        item['audio'] = 'ex_s%d' % n
+    with open(os.path.join(ASSETS, 'exam.json'), 'w', encoding='utf-8') as fh:
+        json.dump(exam, fh, ensure_ascii=False, separators=(',', ':'))
+    return exam
+
+
+def exam_clips(exam):
+    out = []
+    for item in exam.get('listening', []):
+        out.append((item['audio'], item['de']))
+    for item in exam.get('speaking', []):
+        out.append((item['audio'], item['model']))
+    return out
+
+
 def build_course():
     path = os.path.join(CONTENT, 'lessons_full.json')
     if not os.path.exists(path):
@@ -226,6 +250,7 @@ def build():
 
     reading = build_reading()
     course = build_course()
+    exam = build_exam()
     for name, data in (('words', words), ('verbs', verbs), ('phrases', phrases),
                        ('sentences', sentences), ('lessons', lessons), ('reading', reading)):
         with open(os.path.join(ASSETS, name + '.json'), 'w', encoding='utf-8') as fh:
@@ -307,6 +332,7 @@ if __name__ == '__main__':
              len(rows('lessons.txt')), len(rows('reading.txt'))))
     items = clips(words, verbs, phrases, sentences)
     german_extra, explain = course_clips(build_course())
+    german_extra += exam_clips(build_exam())
     write_job(number, items + reading_clips(build_reading()) + german_extra, label)
     if explain:
         write_job(90, explain, 'Lesson explanations (Arabic) - German A1 course')

@@ -92,6 +92,28 @@ data class Lesson(
 
 data class SrsState(val due: Long, val box: Int)
 
+data class ExamQuestion(
+    val text: String,
+    val audio: String,
+    val q: String,
+    val options: List<String>,
+    val answer: Int,
+    val pron: String
+)
+
+data class WritingElement(val label: String, val keywords: List<String>)
+
+data class WritingTask(val task: String, val elements: List<WritingElement>, val model: String)
+
+data class SpeakingTask(val prompt: String, val model: String, val audio: String)
+
+data class ExamData(
+    val reading: List<ExamQuestion>,
+    val listening: List<ExamQuestion>,
+    val writing: List<WritingTask>,
+    val speaking: List<SpeakingTask>
+)
+
 data class GrammarRow(val item: String, val meaning: String, val note: String)
 
 data class LessonExample(val de: String, val ar: String, val pron: String, val audio: String)

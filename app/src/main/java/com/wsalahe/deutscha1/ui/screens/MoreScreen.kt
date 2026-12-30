@@ -39,7 +39,8 @@ fun MoreScreen(
     onProgress: () -> Unit,
     onReview: () -> Unit,
     onReading: () -> Unit,
-    onCoverage: () -> Unit
+    onCoverage: () -> Unit,
+    onExam: () -> Unit
 ) {
     val colors = LocalAppColors.current
     val context = LocalContext.current
@@ -64,6 +65,9 @@ fun MoreScreen(
         }
         item {
             Tile("إزاي تقرا أي كلمة", "الحروف وقواعد النطق، وجرّب أي كلمة بنفسك", colors.prep, { onReading() })
+        }
+        item {
+            Tile("امتحان المستوى", "قراءة وسماع وكتابة وكلام، بنتيجة على كل قسم", colors.der, { onExam() })
         }
         item {
             Tile("التغطية: A1 كامل ولا لأ؟", "أرقام حقيقية لكل قسم، من غير تجميل", colors.die, { onCoverage() })
