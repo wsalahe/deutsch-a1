@@ -97,8 +97,14 @@ def build_exam():
         part = int(item.get('part', 1))
         item['part'] = part
         item['partTitle'] = part_titles.get(part, '')
+    speaking_titles = {1: 'الجزء ١: عرّف نفسك', 2: 'الجزء ٢: اسأل وأجاوب',
+                       3: 'الجزء ٣: طلبات'}
     for n, item in enumerate(exam.get('speaking', []), start=1):
-        item['audio'] = 'ex_s%d' % n
+        if not item.get('audio'):
+            item['audio'] = 'ex_s%d' % n
+        sp_part = int(item.get('part', 1))
+        item['part'] = sp_part
+        item['partTitle'] = speaking_titles.get(sp_part, '')
     with open(os.path.join(ASSETS, 'exam.json'), 'w', encoding='utf-8') as fh:
         json.dump(exam, fh, ensure_ascii=False, separators=(',', ':'))
     return exam

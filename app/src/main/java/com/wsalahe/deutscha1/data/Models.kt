@@ -117,7 +117,8 @@ data class WritingTask(
     val minWords: Int = 0
 )
 
-data class SpeakingTask(val prompt: String, val model: String, val audio: String)
+data class SpeakingTask(val prompt: String, val model: String, val audio: String,
+                        val part: Int = 0, val partTitle: String = "")
 
 data class ExamData(
     val reading: List<ExamQuestion>,

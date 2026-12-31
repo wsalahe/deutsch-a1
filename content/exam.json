@@ -506,19 +506,27 @@
  "speaking": [
   {
    "prompt": "قدّم نفسك: اسمك، منين، ساكن فين، وبتشتغل إيه.",
-   "model": "Ich heiße Waleed Salah. Ich komme aus Ägypten und wohne in Kairo. Ich arbeite als Lehrer."
+   "model": "Ich heiße Waleed Salah. Ich komme aus Ägypten und wohne in Kairo. Ich arbeite als Lehrer.",
+   "audio": "ex_s1",
+   "part": 1
   },
   {
    "prompt": "اتكلم عن يومك: بتصحى امتى، بتبدأ شغلك امتى، وبتعمل إيه بالليل.",
-   "model": "Ich stehe um sechs Uhr auf. Die Arbeit beginnt um acht Uhr. Am Abend lerne ich Deutsch."
-  },
-  {
-   "prompt": "اطلب أكل في مطعم: عايز شوربة ومية، وبعدها عايز تحاسب.",
-   "model": "Ich möchte eine Suppe und ein Wasser, bitte. Danach möchte ich zahlen."
+   "model": "Ich stehe um sechs Uhr auf. Die Arbeit beginnt um acht Uhr. Am Abend lerne ich Deutsch.",
+   "audio": "ex_s2",
+   "part": 1
   },
   {
    "prompt": "اسأل عن طريق المحطة، وافهم الرد: مترو خط تلاتة، خمس دقايق.",
-   "model": "Entschuldigung, wie komme ich zum Bahnhof? – Mit der U-Bahn, Linie drei, fünf Minuten."
+   "model": "Entschuldigung, wie komme ich zum Bahnhof? – Mit der U-Bahn, Linie drei, fünf Minuten.",
+   "audio": "ex_s4",
+   "part": 2
+  },
+  {
+   "prompt": "اطلب أكل في مطعم: عايز شوربة ومية، وبعدها عايز تحاسب.",
+   "model": "Ich möchte eine Suppe und ein Wasser, bitte. Danach möchte ich zahlen.",
+   "audio": "ex_s3",
+   "part": 3
   }
  ]
 }

@@ -233,7 +233,15 @@ class ContentRepo(context: Context) {
         val speaking = ArrayList<SpeakingTask>()
         for (i in 0 until sArr.length()) {
             val o = sArr.getJSONObject(i)
-            speaking.add(SpeakingTask(o.optString("prompt"), o.optString("model"), o.optString("audio")))
+            speaking.add(
+                    SpeakingTask(
+                        prompt = o.optString("prompt"),
+                        model = o.optString("model"),
+                        audio = o.optString("audio"),
+                        part = o.optInt("part", 0),
+                        partTitle = o.optString("partTitle")
+                    )
+                )
         }
         return ExamData(questions("reading"), questions("listening"), writing, speaking)
     }

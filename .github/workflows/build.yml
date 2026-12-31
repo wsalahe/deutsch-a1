@@ -150,6 +150,9 @@ jobs:
             python3 ci/tap.py tap "سماع" || true
             sleep 2
             bash ci/shot.sh 16-exam-listening
+            python3 ci/tap.py tap "كلام" || true
+            sleep 2
+            bash ci/shot.sh 19-exam-speaking
             python3 ci/tap.py tap "كتابة" || true
             sleep 2
             bash ci/shot.sh 17-exam-writing

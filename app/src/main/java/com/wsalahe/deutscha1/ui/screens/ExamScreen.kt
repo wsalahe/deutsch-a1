@@ -462,6 +462,16 @@ private fun SpeakingSection(repo: ContentRepo, play: (String, String, Boolean) -
                     .background(colors.card)
                     .padding(14.dp)
             ) {
+                val prev = if (i > 0) repo.exam.speaking[i - 1].partTitle else ""
+                if (item.partTitle.isNotEmpty() && item.partTitle != prev) {
+                    Text(
+                        text = item.partTitle,
+                        fontSize = 12.sp,
+                        fontWeight = FontWeight.SemiBold,
+                        color = colors.prep
+                    )
+                    Spacer(Modifier.height(4.dp))
+                }
                 Text(text = item.prompt, fontSize = 14.sp, fontWeight = FontWeight.SemiBold)
                 Spacer(Modifier.height(8.dp))
                 Row(verticalAlignment = Alignment.CenterVertically) {
