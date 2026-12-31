@@ -147,6 +147,9 @@ jobs:
             python3 ci/tap.py tap "امتحان المستوى" || true
             sleep 2
             bash ci/shot.sh 12-exam
+            python3 ci/tap.py tap "سماع" || true
+            sleep 2
+            bash ci/shot.sh 16-exam-listening
             adb shell am force-stop com.wsalahe.deutscha1
             adb shell am start -n com.wsalahe.deutscha1/.MainActivity
             sleep 8
