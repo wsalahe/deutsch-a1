@@ -155,12 +155,7 @@ jobs:
             bash ci/shot.sh 19-exam-speaking
             python3 ci/tap.py tap "قراءة" || true
             sleep 2
-            for n in $(seq 1 15); do
-              python3 ci/tap.py tap-option || true
-              sleep 1
-              python3 ci/tap.py tap "السؤال اللي بعده" || python3 ci/tap.py tap "شوف النتيجة" || true
-              sleep 1
-            done
+            bash ci/answer-section.sh
             sleep 2
             bash ci/shot.sh 20-exam-result
             adb shell am force-stop com.wsalahe.deutscha1
