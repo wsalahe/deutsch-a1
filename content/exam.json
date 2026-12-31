@@ -1,6 +1,56 @@
 {
  "reading": [
   {
+   "part": 1,
+   "text": "Hallo Ali, ich bin heute krank. Der Deutschkurs ist morgen wieder.",
+   "q": "الرسالة بتقول إن صاحبها عيان النهاردة.",
+   "options": [
+    "صح",
+    "غلط"
+   ],
+   "answer": 0
+  },
+  {
+   "part": 1,
+   "text": "Liebe Frau Müller, Ihr Termin am Freitag um zehn Uhr ist bestätigt.",
+   "q": "الميعاد يوم الجمعة الساعة عشرة.",
+   "options": [
+    "صح",
+    "غلط"
+   ],
+   "answer": 0
+  },
+  {
+   "part": 1,
+   "text": "Wir treffen uns um neunzehn Uhr dreißig vor dem Restaurant, nicht um zwanzig Uhr.",
+   "q": "الميعاد الساعة تمانية بالليل.",
+   "options": [
+    "صح",
+    "غلط"
+   ],
+   "answer": 1
+  },
+  {
+   "part": 1,
+   "text": "Bitte bringen Sie zum Kurs ein Wörterbuch mit.",
+   "q": "مطلوب تجيب قاموس معاك للكورس.",
+   "options": [
+    "صح",
+    "غلط"
+   ],
+   "answer": 0
+  },
+  {
+   "part": 1,
+   "text": "Das Büro ist am Montag geschlossen. Wir sind am Dienstag wieder da.",
+   "q": "المكتب فاتح يوم الاثنين.",
+   "options": [
+    "صح",
+    "غلط"
+   ],
+   "answer": 1
+  },
+  {
    "text": "Hallo Nora, ich kann am Montag nicht zum Kurs kommen. Ich bin krank. Können wir am Mittwoch zusammen lernen? Viele Grüße, Waleed",
    "q": "Warum kann Waleed am Montag nicht kommen?",
    "options": [
@@ -8,7 +58,8 @@
     "Er ist krank.",
     "Er ist im Urlaub."
    ],
-   "answer": 1
+   "answer": 1,
+   "part": 2
   },
   {
    "text": "Öffnungszeiten: Montag bis Freitag 8 bis 18 Uhr. Samstag 9 bis 13 Uhr. Sonntag geschlossen.",
@@ -18,7 +69,8 @@
     "Von 9 bis 13 Uhr.",
     "Er ist geschlossen."
    ],
-   "answer": 1
+   "answer": 1,
+   "part": 2
   },
   {
    "text": "Liebe Frau Klein, ich möchte einen Termin. Haben Sie am Dienstag um 10 Uhr Zeit? Mit freundlichen Grüßen, Waleed Salah",
@@ -28,7 +80,8 @@
     "Eine Rechnung.",
     "Eine Fahrkarte."
    ],
-   "answer": 0
+   "answer": 0,
+   "part": 2
   },
   {
    "text": "Die Wohnung: 2 Zimmer, Küche, Bad, Balkon. 600 Euro pro Monat. Ab 1. März frei.",
@@ -38,7 +91,8 @@
     "600 Euro.",
     "1.600 Euro."
    ],
-   "answer": 1
+   "answer": 1,
+   "part": 2
   },
   {
    "text": "Achtung: Der Zug nach Hamburg fährt heute von Gleis 7, nicht von Gleis 3.",
@@ -48,7 +102,58 @@
     "Gleis 7.",
     "Gleis 17."
    ],
+   "answer": 1,
+   "part": 2
+  },
+  {
+   "part": 3,
+   "text": "Kein Trinkwasser",
+   "q": "المية دي صالحة للشرب.",
+   "options": [
+    "صح",
+    "غلط"
+   ],
    "answer": 1
+  },
+  {
+   "part": 3,
+   "text": "Öffnungszeiten: Montag bis Freitag neun bis achtzehn Uhr, Samstag geschlossen",
+   "q": "المكان فاتح يوم السبت.",
+   "options": [
+    "صح",
+    "غلط"
+   ],
+   "answer": 1
+  },
+  {
+   "part": 3,
+   "text": "Bitte nicht rauchen",
+   "q": "التدخين ممنوع هنا.",
+   "options": [
+    "صح",
+    "غلط"
+   ],
+   "answer": 0
+  },
+  {
+   "part": 3,
+   "text": "Ausgang",
+   "q": "اللافتة دي معناها مدخل.",
+   "options": [
+    "صح",
+    "غلط"
+   ],
+   "answer": 1
+  },
+  {
+   "part": 3,
+   "text": "Kasse geschlossen. Bitte am Automaten zahlen.",
+   "q": "لازم تدفع من الماكينة.",
+   "options": [
+    "صح",
+    "غلط"
+   ],
+   "answer": 0
   }
  ],
  "listening": [

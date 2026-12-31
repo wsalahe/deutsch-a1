@@ -83,6 +83,12 @@ def build_exam():
     if not os.path.exists(path):
         return {}
     exam = json.load(open(path, encoding='utf-8'))
+    reading_titles = {1: 'الجزء ١: رسائل قصيرة', 2: 'الجزء ٢: إعلانات ولافتات',
+                      3: 'الجزء ٣: لافتات، صح ولا غلط'}
+    for item in exam.get('reading', []):
+        rp = int(item.get('part', 1))
+        item['part'] = rp
+        item['partTitle'] = reading_titles.get(rp, '')
     part_titles = {1: 'الجزء ١: جُمل قصيرة', 2: 'الجزء ٢: رسائل صوتية',
                    3: 'الجزء ٣: إعلانات، صح ولا غلط'}
     for n, item in enumerate(exam.get('listening', []), start=1):
