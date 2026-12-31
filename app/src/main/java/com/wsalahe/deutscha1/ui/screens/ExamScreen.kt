@@ -76,7 +76,10 @@ fun ExamScreen(repo: ContentRepo, store: ProgressStore, play: (String, String, B
         }
 
         Box(modifier = Modifier.fillMaxWidth().padding(horizontal = 16.dp)) {
-            Muted(text = "زي جوته: كل قسم 25 درجة، والنجاح 15 في كل قسم، يعني 60 من 100", size = 11)
+            Column {
+                Muted(text = "زي جوته: كل قسم 25 درجة", size = 11)
+                Muted(text = "النجاح 15 في كل قسم، يعني 60 من 100", size = 11)
+            }
         }
         Spacer(Modifier.height(6.dp))
         when (section) {
