@@ -105,7 +105,17 @@ data class ExamQuestion(
 
 data class WritingElement(val label: String, val keywords: List<String>)
 
-data class WritingTask(val task: String, val elements: List<WritingElement>, val model: String)
+data class WritingField(val label: String, val answer: String, val keywords: List<String>)
+
+data class WritingTask(
+    val task: String,
+    val elements: List<WritingElement>,
+    val model: String,
+    val source: String = "",
+    val fields: List<WritingField> = emptyList(),
+    val partTitle: String = "",
+    val minWords: Int = 0
+)
 
 data class SpeakingTask(val prompt: String, val model: String, val audio: String)
 

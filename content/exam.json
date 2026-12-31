@@ -320,6 +320,54 @@
  ],
  "writing": [
   {
+   "partTitle": "الجزء ١: استمارة تسجيل",
+   "task": "اقرا البيانات اللي في الإيميل واملا الاستمارة.",
+   "source": "Hallo, ich heiße Sara Hassan. Ich komme aus Ägypten und wohne in der Bergstraße 12 in Kairo. Ich bin am 3. Mai 1999 geboren. Meine Telefonnummer ist null eins fünf, vier vier zwei. Meine Muttersprache ist Arabisch.",
+   "fields": [
+    {
+     "label": "الاسم",
+     "answer": "Sara Hassan",
+     "keywords": [
+      "sara",
+      "hassan"
+     ]
+    },
+    {
+     "label": "تاريخ الميلاد",
+     "answer": "3. Mai 1999",
+     "keywords": [
+      "mai",
+      "1999"
+     ]
+    },
+    {
+     "label": "العنوان",
+     "answer": "Bergstraße 12, Kairo",
+     "keywords": [
+      "bergstraße",
+      "kairo"
+     ]
+    },
+    {
+     "label": "التليفون",
+     "answer": "015 442",
+     "keywords": [
+      "015",
+      "442"
+     ]
+    },
+    {
+     "label": "اللغة الأم",
+     "answer": "Arabisch",
+     "keywords": [
+      "arabisch"
+     ]
+    }
+   ],
+   "elements": [],
+   "model": "Sara Hassan | 3. Mai 1999 | Bergstraße 12, Kairo | 015 442 | Arabisch"
+  },
+  {
    "task": "اكتب إيميل قصير لمدرّسك: اعتذر إنك مش هتيجي النهاردة، وقل السبب، واسأل عن الواجب.",
    "elements": [
     {
@@ -357,7 +405,9 @@
      ]
     }
    ],
-   "model": "Liebe Frau Klein,\nleider kann ich heute nicht zum Kurs kommen. Ich bin krank.\nKönnen Sie mir bitte die Hausaufgabe schicken?\nViele Grüße\nWaleed Salah"
+   "model": "Liebe Frau Klein,\nleider kann ich heute nicht zum Kurs kommen. Ich bin krank.\nKönnen Sie mir bitte die Hausaufgabe schicken?\nViele Grüße\nWaleed Salah",
+   "partTitle": "الجزء ٢: رسالة قصيرة",
+   "minWords": 30
   },
   {
    "task": "املا بيانات التسجيل: الاسم، تاريخ الميلاد، العنوان، التليفون، الحالة الاجتماعية.",
@@ -404,7 +454,9 @@
      ]
     }
    ],
-   "model": "Familienname: Salah\nVorname: Waleed\nGeburtsdatum: 04.06.1998\nAdresse: Gartenstraße 12, 10115 Berlin\nTelefon: 0109 541 8955\nFamilienstand: ledig"
+   "model": "Familienname: Salah\nVorname: Waleed\nGeburtsdatum: 04.06.1998\nAdresse: Gartenstraße 12, 10115 Berlin\nTelefon: 0109 541 8955\nFamilienstand: ledig",
+   "partTitle": "الجزء ٢: رسالة قصيرة",
+   "minWords": 30
   },
   {
    "task": "اكتب رسالة قصيرة لصاحب البيت: الحمام مش شغال، واطلب منه يجي بكرة.",
@@ -446,7 +498,9 @@
      ]
     }
    ],
-   "model": "Sehr geehrter Herr Müller,\nim Bad gibt es kein warmes Wasser mehr. Können Sie bitte morgen vorbeikommen?\nMit freundlichen Grüßen\nWaleed Salah"
+   "model": "Sehr geehrter Herr Müller,\nim Bad gibt es kein warmes Wasser mehr. Können Sie bitte morgen vorbeikommen?\nMit freundlichen Grüßen\nWaleed Salah",
+   "partTitle": "الجزء ٢: رسالة قصيرة",
+   "minWords": 30
   }
  ],
  "speaking": [

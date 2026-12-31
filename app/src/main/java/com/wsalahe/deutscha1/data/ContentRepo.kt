@@ -208,7 +208,26 @@ class ContentRepo(context: Context) {
                 for (k in 0 until kArr.length()) keys.add(kArr.getString(k))
                 elements.add(WritingElement(e.optString("label"), keys))
             }
-            writing.add(WritingTask(o.optString("task"), elements, o.optString("model")))
+            val fArr = o.optJSONArray("fields") ?: JSONArray()
+            val fields = ArrayList<WritingField>()
+            for (j in 0 until fArr.length()) {
+                val f = fArr.getJSONObject(j)
+                val kArr2 = f.optJSONArray("keywords") ?: JSONArray()
+                val keys2 = ArrayList<String>()
+                for (k in 0 until kArr2.length()) keys2.add(kArr2.getString(k))
+                fields.add(WritingField(f.optString("label"), f.optString("answer"), keys2))
+            }
+            writing.add(
+                WritingTask(
+                    task = o.optString("task"),
+                    elements = elements,
+                    model = o.optString("model"),
+                    source = o.optString("source"),
+                    fields = fields,
+                    partTitle = o.optString("partTitle"),
+                    minWords = o.optInt("minWords", 0)
+                )
+            )
         }
         val sArr = root.optJSONArray("speaking") ?: JSONArray()
         val speaking = ArrayList<SpeakingTask>()

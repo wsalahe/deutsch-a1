@@ -2,6 +2,8 @@ package com.wsalahe.deutscha1.ui.screens
 
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.verticalScroll
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -248,6 +250,7 @@ private fun WritingSection(repo: ContentRepo, play: (String, String, Boolean) ->
     val colors = LocalAppColors.current
     var openIndex by remember { mutableStateOf(-1) }
     var answer by remember { mutableStateOf("") }
+    var formAnswers by remember { mutableStateOf(listOf<String>()) }
     var checked by remember { mutableStateOf(false) }
     var showModel by remember { mutableStateOf(false) }
 
@@ -273,11 +276,16 @@ private fun WritingSection(repo: ContentRepo, play: (String, String, Boolean) ->
                         .clickable {
                             openIndex = i
                             answer = ""
+                            formAnswers = List(repo.exam.writing[i].fields.size) { "" }
                             checked = false
                             showModel = false
                         }
                         .padding(14.dp)
                 ) {
+                    if (task.partTitle.isNotEmpty()) {
+                        Text(text = task.partTitle, fontSize = 12.sp, fontWeight = FontWeight.SemiBold, color = colors.prep)
+                        Spacer(Modifier.height(2.dp))
+                    }
                     Text(text = "مهمة " + (i + 1), fontSize = 12.sp, color = colors.der)
                     Spacer(Modifier.height(4.dp))
                     LtrText(text = task.task, size = 14, maxLines = 6)
@@ -291,10 +299,51 @@ private fun WritingSection(repo: ContentRepo, play: (String, String, Boolean) ->
     Column(
         modifier = Modifier
             .fillMaxSize()
+            .verticalScroll(rememberScrollState())
             .padding(16.dp)
     ) {
+        if (task.partTitle.isNotEmpty()) {
+            Text(text = task.partTitle, fontSize = 13.sp, fontWeight = FontWeight.SemiBold, color = colors.prep)
+            Spacer(Modifier.height(4.dp))
+        }
         Text(text = task.task, fontSize = 15.sp, fontWeight = FontWeight.SemiBold)
         Spacer(Modifier.height(10.dp))
+        if (task.source.isNotEmpty()) {
+            Column(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .clip(RoundedCornerShape(14.dp))
+                    .background(colors.card)
+                    .padding(14.dp)
+            ) {
+                LtrText(text = task.source, size = 14, maxLines = 10)
+            }
+            Spacer(Modifier.height(10.dp))
+        }
+        if (task.fields.isNotEmpty()) {
+            for ((fi, field) in task.fields.withIndex()) {
+                Text(text = field.label, fontSize = 13.sp, fontWeight = FontWeight.SemiBold)
+                Spacer(Modifier.height(4.dp))
+                OutlinedTextField(
+                    value = formAnswers.getOrElse(fi) { "" },
+                    onValueChange = { v ->
+                        formAnswers = formAnswers.toMutableList().also { it[fi] = v }
+                    },
+                    modifier = Modifier.fillMaxWidth(),
+                    singleLine = true,
+                    shape = RoundedCornerShape(12.dp)
+                )
+                if (checked) {
+                    val ok = field.keywords.all { formAnswers.getOrElse(fi) { "" }.contains(it, ignoreCase = true) }
+                    Text(
+                        text = if (ok) "✓ صح" else "✗ الصح: " + field.answer,
+                        fontSize = 12.sp,
+                        color = if (ok) colors.good else colors.die
+                    )
+                }
+                Spacer(Modifier.height(8.dp))
+            }
+        } else {
         OutlinedTextField(
             value = answer,
             onValueChange = { answer = it },
@@ -304,6 +353,7 @@ private fun WritingSection(repo: ContentRepo, play: (String, String, Boolean) ->
             placeholder = { Text("اكتب بالألماني هنا") },
             shape = RoundedCornerShape(12.dp)
         )
+        }
         Spacer(Modifier.height(10.dp))
         Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
             Box(
@@ -330,7 +380,7 @@ private fun WritingSection(repo: ContentRepo, play: (String, String, Boolean) ->
             }
         }
         Spacer(Modifier.height(12.dp))
-        if (checked) {
+        if (checked && task.fields.isEmpty()) {
             Column(
                 modifier = Modifier
                     .fillMaxWidth()
