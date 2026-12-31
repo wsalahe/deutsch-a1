@@ -116,7 +116,7 @@ fun ProgressScreen(repo: ContentRepo, store: ProgressStore, onBack: () -> Unit) 
                 Spacer(Modifier.height(6.dp))
                 Muted(text = "كلمات: " + repo.words.size + " • أفعال: " + repo.verbs.size + " • جمل: " + repo.sentences.size + " • عبارات: " + repo.phrases.size)
                 Spacer(Modifier.height(4.dp))
-                Muted(text = "أفضل نتيجة في الاختبار: " + store.examBest + "%")
+                Muted(text = "أفضل نتيجة في قسم من الاختبار: " + store.examBest + " من 100 (النجاح 60)")
             }
         }
     }

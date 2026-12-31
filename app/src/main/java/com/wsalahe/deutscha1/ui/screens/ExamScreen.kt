@@ -75,6 +75,8 @@ fun ExamScreen(repo: ContentRepo, store: ProgressStore, play: (String, String, B
             }
         }
 
+        Muted(text = "زي جوته: كل قسم 25 درجة، والنجاح 15 في كل قسم (60 من 100)", size = 11)
+        Spacer(Modifier.height(6.dp))
         when (section) {
             0 -> QuizSection("قراءة", repo.exam.reading, play, store, reading = true)
             1 -> QuizSection("سماع", repo.exam.listening, play, store, reading = false)
@@ -106,7 +108,8 @@ private fun QuizSection(
     }
 
     if (finished) {
-        val percent = correct * 100 / questions.size
+        val points = correct * 25 / questions.size
+        val passed = points >= 15
         Column(
             modifier = Modifier.fillMaxSize().padding(24.dp),
             verticalArrangement = Arrangement.Center,
@@ -114,7 +117,14 @@ private fun QuizSection(
         ) {
             Text(text = title + ": " + correct + " من " + questions.size, fontSize = 22.sp, fontWeight = FontWeight.Bold)
             Spacer(Modifier.height(8.dp))
-            Muted(text = percent.toString() + "% في القسم ده")
+            Muted(text = points.toString() + " من 25 في القسم ده")
+            Spacer(Modifier.height(4.dp))
+            Text(
+                text = if (passed) "عدّيت القسم ده (المطلوب 15 من 25)" else "مش عدّيت: المطلوب 15 من 25",
+                fontSize = 13.sp,
+                fontWeight = FontWeight.SemiBold,
+                color = if (passed) colors.good else colors.die
+            )
             Spacer(Modifier.height(16.dp))
             Box(
                 modifier = Modifier
@@ -225,7 +235,7 @@ private fun QuizSection(
                         .clickable {
                             if (index + 1 >= questions.size) {
                                 finished = true
-                                store.recordExam(correct * 100 / questions.size)
+                                store.recordExam(correct * 25 / questions.size * 4)
                             } else {
                                 index++
                                 chosen = -1
