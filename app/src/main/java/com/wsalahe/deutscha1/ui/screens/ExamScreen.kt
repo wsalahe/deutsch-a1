@@ -144,6 +144,15 @@ private fun QuizSection(
                 Spacer(Modifier.weight(1f))
                 Tag(text = title, color = colors.der)
             }
+            if (q.partTitle.isNotEmpty()) {
+                Spacer(Modifier.height(6.dp))
+                Text(
+                    text = q.partTitle,
+                    fontSize = 13.sp,
+                    fontWeight = FontWeight.SemiBold,
+                    color = colors.prep
+                )
+            }
         }
         if (reading && q.text.isNotEmpty()) {
             item {

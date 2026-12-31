@@ -187,7 +187,9 @@ class ContentRepo(context: Context) {
                         q = o.optString("q"),
                         options = list,
                         answer = o.optInt("answer", 0),
-                        pron = o.optString("pron")
+                        pron = o.optString("pron"),
+                        part = o.optInt("part", 0),
+                        partTitle = o.optString("partTitle")
                     )
                 )
             }

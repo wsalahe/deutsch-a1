@@ -83,9 +83,14 @@ def build_exam():
     if not os.path.exists(path):
         return {}
     exam = json.load(open(path, encoding='utf-8'))
+    part_titles = {1: 'الجزء ١: جُمل قصيرة', 2: 'الجزء ٢: رسائل صوتية',
+                   3: 'الجزء ٣: إعلانات، صح ولا غلط'}
     for n, item in enumerate(exam.get('listening', []), start=1):
         item['audio'] = 'ex_l%d' % n
         item['pron'] = translit.text(item['de'])
+        part = int(item.get('part', 1))
+        item['part'] = part
+        item['partTitle'] = part_titles.get(part, '')
     for n, item in enumerate(exam.get('speaking', []), start=1):
         item['audio'] = 'ex_s%d' % n
     with open(os.path.join(ASSETS, 'exam.json'), 'w', encoding='utf-8') as fh:

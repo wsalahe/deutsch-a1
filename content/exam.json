@@ -60,7 +60,8 @@
     "Kaffee und Brot.",
     "Wasser und Salat."
    ],
-   "answer": 1
+   "answer": 1,
+   "part": 1
   },
   {
    "de": "Der Kurs beginnt am Montag um neun Uhr.",
@@ -70,7 +71,8 @@
     "Am Mittwoch um zehn.",
     "Am Montag um halb neun."
    ],
-   "answer": 0
+   "answer": 0,
+   "part": 1
   },
   {
    "de": "Die Fahrkarte nach Berlin kostet vierzig Euro.",
@@ -80,7 +82,8 @@
     "Vierzig Euro.",
     "Vierhundert Euro."
    ],
-   "answer": 1
+   "answer": 1,
+   "part": 1
   },
   {
    "de": "Meine Telefonnummer ist null eins sieben vier, drei zwei eins.",
@@ -90,7 +93,8 @@
     "Null zwei eins vier.",
     "Eins sieben vier null."
    ],
-   "answer": 0
+   "answer": 0,
+   "part": 1
   },
   {
    "de": "Ich wohne in der Gartenstraße, im dritten Stock.",
@@ -99,6 +103,112 @@
     "Im Erdgeschoss.",
     "Im dritten Stock.",
     "Im Garten."
+   ],
+   "answer": 1,
+   "part": 1
+  },
+  {
+   "part": 1,
+   "de": "Der Zug nach Hamburg fährt von Gleis drei ab.",
+   "q": "من أنهي رصيف بيقوم القطر؟",
+   "options": [
+    "Gleis drei.",
+    "Gleis dreizehn.",
+    "Gleis dreißig."
+   ],
+   "answer": 0
+  },
+  {
+   "part": 2,
+   "de": "Guten Tag, hier ist Frau Klein. Der Termin am Dienstag passt mir nicht. Können wir am Donnerstag kommen?",
+   "q": "هي عايزة تغيّر الميعاد لإمتى؟",
+   "options": [
+    "الثلاثاء",
+    "الأربعاء",
+    "الخميس"
+   ],
+   "answer": 2
+  },
+  {
+   "part": 2,
+   "de": "Hallo, ich bin im Supermarkt. Brauchen wir noch Milch und Brot?",
+   "q": "بيسأل إذا محتاجين إيه؟",
+   "options": [
+    "لبن وعيش",
+    "مية وشاي",
+    "جبن وبيض"
+   ],
+   "answer": 0
+  },
+  {
+   "part": 2,
+   "de": "Guten Tag, Ihr Paket ist da. Sie können es morgen ab acht Uhr abholen.",
+   "q": "هيستلم الطرد إمتى؟",
+   "options": [
+    "النهاردة",
+    "بكرة من تمانية الصبح",
+    "بعد بكرة"
+   ],
+   "answer": 1
+  },
+  {
+   "part": 2,
+   "de": "Hallo Waleed, ich warte vor dem Kino. Der Film beginnt in zehn Minuten.",
+   "q": "هو مستني فين؟",
+   "options": [
+    "قدام السينما",
+    "جوه القهوة",
+    "في المحطة"
+   ],
+   "answer": 0
+  },
+  {
+   "part": 3,
+   "de": "Liebe Fahrgäste, der Aufzug ist außer Betrieb. Bitte benutzen Sie die Treppe.",
+   "q": "المصعد شغال.",
+   "options": [
+    "صح",
+    "غلط"
+   ],
+   "answer": 1
+  },
+  {
+   "part": 3,
+   "de": "Das Schwimmbad ist heute bis zweiundzwanzig Uhr geöffnet.",
+   "q": "حمام السباحة فاتح لحد عشرة بالليل.",
+   "options": [
+    "صح",
+    "غلط"
+   ],
+   "answer": 0
+  },
+  {
+   "part": 3,
+   "de": "Der Deutschkurs am Montag fällt aus. Wir treffen uns am Mittwoch.",
+   "q": "درس الاثنين موجود زي ما هو.",
+   "options": [
+    "صح",
+    "غلط"
+   ],
+   "answer": 1
+  },
+  {
+   "part": 3,
+   "de": "Im Wartezimmer ist Essen und Trinken nicht erlaubt.",
+   "q": "الأكل والشرب ممنوعين في غرفة الانتظار.",
+   "options": [
+    "صح",
+    "غلط"
+   ],
+   "answer": 0
+  },
+  {
+   "part": 3,
+   "de": "Kinder unter sechs Jahren brauchen keine Fahrkarte.",
+   "q": "الأطفال تحت ست سنين محتاجين تذكرة.",
+   "options": [
+    "صح",
+    "غلط"
    ],
    "answer": 1
   }

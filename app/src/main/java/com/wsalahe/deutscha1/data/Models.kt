@@ -98,7 +98,9 @@ data class ExamQuestion(
     val q: String,
     val options: List<String>,
     val answer: Int,
-    val pron: String
+    val pron: String,
+    val part: Int = 0,
+    val partTitle: String = ""
 )
 
 data class WritingElement(val label: String, val keywords: List<String>)
