@@ -150,9 +150,10 @@ private fun QuizSection(
     }
 
     val q = questions[index]
+    Box(modifier = Modifier.fillMaxSize()) {
     LazyColumn(
         modifier = Modifier.fillMaxSize(),
-        contentPadding = PaddingValues(16.dp),
+        contentPadding = PaddingValues(start = 16.dp, end = 16.dp, top = 16.dp, bottom = 96.dp),
         verticalArrangement = Arrangement.spacedBy(10.dp)
     ) {
         item {
@@ -230,8 +231,15 @@ private fun QuizSection(
                 LtrText(text = option, size = 15)
             }
         }
+    }
         if (chosen != -1) {
-            item {
+            Box(
+                modifier = Modifier
+                    .align(Alignment.BottomCenter)
+                    .fillMaxWidth()
+                    .background(colors.card.copy(alpha = 0.97f))
+                    .padding(16.dp)
+            ) {
                 Box(
                     modifier = Modifier
                         .fillMaxWidth()
