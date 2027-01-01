@@ -34,6 +34,7 @@ import androidx.compose.ui.unit.sp
 import com.wsalahe.deutscha1.data.ContentRepo
 import com.wsalahe.deutscha1.data.ExamQuestion
 import com.wsalahe.deutscha1.data.ProgressStore
+import com.wsalahe.deutscha1.data.WritingTask
 import com.wsalahe.deutscha1.ui.components.AudioButton
 import com.wsalahe.deutscha1.ui.components.LtrText
 import com.wsalahe.deutscha1.ui.components.Muted
@@ -356,16 +357,29 @@ private fun WritingSection(repo: ContentRepo, play: (String, String, Boolean) ->
     }
 
     val task = repo.exam.writing[openIndex]
+    Box(modifier = Modifier.fillMaxSize()) {
     Column(
         modifier = Modifier
             .fillMaxSize()
             .verticalScroll(rememberScrollState())
-            .padding(16.dp)
+            .padding(start = 16.dp, end = 16.dp, top = 16.dp, bottom = 120.dp)
     ) {
-        if (task.partTitle.isNotEmpty()) {
-            Text(text = task.partTitle, fontSize = 13.sp, fontWeight = FontWeight.SemiBold, color = colors.prep)
-            Spacer(Modifier.height(4.dp))
+        Row(verticalAlignment = Alignment.CenterVertically) {
+            if (task.partTitle.isNotEmpty()) {
+                Text(text = task.partTitle, fontSize = 13.sp, fontWeight = FontWeight.SemiBold, color = colors.prep)
+            }
+            Spacer(Modifier.weight(1f))
+            Box(
+                modifier = Modifier
+                    .clip(RoundedCornerShape(10.dp))
+                    .background(colors.cardAlt)
+                    .clickable { openIndex = -1 }
+                    .padding(horizontal = 10.dp, vertical = 5.dp)
+            ) {
+                Text(text = "رجوع", fontSize = 11.sp)
+            }
         }
+        Spacer(Modifier.height(4.dp))
         Text(text = task.task, fontSize = 15.sp, fontWeight = FontWeight.SemiBold)
         Spacer(Modifier.height(10.dp))
         if (task.source.isNotEmpty()) {
@@ -414,53 +428,6 @@ private fun WritingSection(repo: ContentRepo, play: (String, String, Boolean) ->
             shape = RoundedCornerShape(12.dp)
         )
         }
-        Spacer(Modifier.height(10.dp))
-        Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-            Box(
-                modifier = Modifier
-                    .weight(1f)
-                    .clip(RoundedCornerShape(12.dp))
-                    .background(colors.der)
-                    .clickable {
-                        checked = true
-                        val correctCount: Int
-                        val totalCount: Int
-                        if (task.fields.isNotEmpty()) {
-                            totalCount = task.fields.size
-                            correctCount = task.fields.count { f ->
-                                f.keywords.all { formAnswers.getOrElse(task.fields.indexOf(f)) { "" }.contains(it, ignoreCase = true) }
-                            }
-                        } else {
-                            totalCount = task.elements.size
-                            correctCount = task.elements.count { e ->
-                                e.keywords.any { answer.contains(it, ignoreCase = true) }
-                            }
-                        }
-                        val ratio = if (totalCount == 0) 0 else correctCount * 100 / totalCount
-                        taskRatios = taskRatios + (openIndex to ratio)
-                        store.recordSection(2, writingPoints(taskRatios))
-                    }
-                    .padding(vertical = 12.dp),
-                contentAlignment = Alignment.Center
-            ) {
-                Text(text = "صحح", color = Color.White, fontWeight = FontWeight.SemiBold)
-            }
-            Box(
-                modifier = Modifier
-                    .weight(1f)
-                    .clip(RoundedCornerShape(12.dp))
-                    .background(colors.cardAlt)
-                    .clickable { showModel = true }
-                    .padding(vertical = 12.dp),
-                contentAlignment = Alignment.Center
-            ) {
-                Text(text = "نموذج الإجابة", fontSize = 13.sp)
-            }
-        }
-        if (checked) {
-            Spacer(Modifier.height(8.dp))
-            Muted(text = "نقطتك في القسم: " + writingPoints(taskRatios) + " من 25 (من المهام اللي عملتها)")
-        }
         Spacer(Modifier.height(12.dp))
         if (checked && task.fields.isEmpty()) {
             Column(
@@ -508,16 +475,47 @@ private fun WritingSection(repo: ContentRepo, play: (String, String, Boolean) ->
                 LtrText(text = task.model, size = 14, maxLines = 20)
             }
         }
-        Spacer(Modifier.height(10.dp))
-        Box(
-            modifier = Modifier
-                .clip(RoundedCornerShape(12.dp))
-                .background(colors.cardAlt)
-                .clickable { openIndex = -1 }
-                .padding(horizontal = 20.dp, vertical = 10.dp)
-        ) {
-            Text(text = "رجوع للمهام", fontSize = 13.sp)
+    }
+    Column(
+        modifier = Modifier
+            .align(Alignment.BottomCenter)
+            .fillMaxWidth()
+            .background(colors.card.copy(alpha = 0.97f))
+            .padding(16.dp)
+    ) {
+        if (checked) {
+            Muted(text = "نقطتك في القسم: " + writingPoints(taskRatios) + " من 25 (من المهام اللي عملتها)")
+            Spacer(Modifier.height(8.dp))
         }
+            Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                Box(
+                    modifier = Modifier
+                        .weight(1f)
+                        .clip(RoundedCornerShape(12.dp))
+                        .background(colors.der)
+                        .clickable {
+                            checked = true
+                            taskRatios = taskRatios + (openIndex to writingRatio(task, formAnswers, answer))
+                            store.recordSection(2, writingPoints(taskRatios))
+                        }
+                        .padding(vertical = 12.dp),
+                    contentAlignment = Alignment.Center
+                ) {
+                    Text(text = "صحح", color = Color.White, fontWeight = FontWeight.SemiBold)
+                }
+                Box(
+                    modifier = Modifier
+                        .weight(1f)
+                        .clip(RoundedCornerShape(12.dp))
+                        .background(colors.cardAlt)
+                        .clickable { showModel = true }
+                        .padding(vertical = 12.dp),
+                    contentAlignment = Alignment.Center
+                ) {
+                    Text(text = "نموذج الإجابة", fontSize = 13.sp)
+                }
+            }
+    }
     }
 }
 
@@ -566,6 +564,21 @@ private fun SpeakingSection(repo: ContentRepo, play: (String, String, Boolean) -
             }
         }
     }
+}
+
+private fun writingRatio(task: WritingTask, formAnswers: List<String>, answer: String): Int {
+    val correct: Int
+    val total: Int
+    if (task.fields.isNotEmpty()) {
+        total = task.fields.size
+        correct = task.fields.withIndex().count { (i, f) ->
+            f.keywords.all { formAnswers.getOrElse(i) { "" }.contains(it, ignoreCase = true) }
+        }
+    } else {
+        total = task.elements.size
+        correct = task.elements.count { e -> e.keywords.any { answer.contains(it, ignoreCase = true) } }
+    }
+    return if (total == 0) 0 else correct * 100 / total
 }
 
 private fun writingOrdinal(index: Int): String = when (index) {
