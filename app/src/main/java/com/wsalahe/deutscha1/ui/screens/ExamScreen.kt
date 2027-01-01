@@ -346,7 +346,7 @@ private fun WritingSection(repo: ContentRepo, play: (String, String, Boolean) ->
                         Text(text = task.partTitle, fontSize = 12.sp, fontWeight = FontWeight.SemiBold, color = colors.prep)
                         Spacer(Modifier.height(2.dp))
                     }
-                    Text(text = "مهمة " + (i + 1), fontSize = 12.sp, color = colors.der)
+                    Text(text = writingOrdinal(i), fontSize = 12.sp, color = colors.der)
                     Spacer(Modifier.height(4.dp))
                     LtrText(text = task.task, size = 14, maxLines = 6)
                 }
@@ -566,6 +566,13 @@ private fun SpeakingSection(repo: ContentRepo, play: (String, String, Boolean) -
             }
         }
     }
+}
+
+private fun writingOrdinal(index: Int): String = when (index) {
+    0 -> "المهمة الأولى"
+    1 -> "المهمة التانية"
+    2 -> "المهمة التالتة"
+    else -> "المهمة " + (index + 1)
 }
 
 private fun writingPoints(ratios: Map<Int, Int>): Int {
