@@ -174,16 +174,13 @@ jobs:
             python3 ci/tap.py tap "مهمة" || true
             sleep 2
             bash ci/shot.sh 18-exam-form
-            python3 ci/tap.py tap "رجوع للمهام" || true
-            sleep 2
-            python3 ci/tap.py tap "المهمة التانية" || true
-            sleep 2
-            bash ci/shot.sh 18c-writing-message
-            python3 ci/tap.py tap-edit || true
-            sleep 1
-            adb shell input text "Hallo%sich%skann%sheute%snicht%skommen" || true
-            sleep 1
             adb shell input keyevent 111 || true
+            sleep 1
+            adb shell input swipe 160 560 160 200 400 || true
+            sleep 1
+            adb shell input swipe 160 560 160 200 400 || true
+            sleep 1
+            adb shell input swipe 160 560 160 200 400 || true
             sleep 1
             python3 ci/tap.py tap "صحح" || true
             sleep 2
