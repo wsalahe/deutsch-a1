@@ -11,8 +11,8 @@ android {
         applicationId = "com.wsalahe.deutscha1"
         minSdk = 24
         targetSdk = 34
-        versionCode = 17
-        versionName = "0.9.0"
+        versionCode = 16
+        versionName = "0.8.6"
         val shortClock = (project.findProperty("shortClock") as String?) == "true"
         buildConfigField("boolean", "SHORT_CLOCK", if (shortClock) "true" else "false")
     }

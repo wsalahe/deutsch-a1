@@ -10,7 +10,7 @@ g008|der|Apfel|-Ä|Ein Pfund Äpfel bitte.
 g009|der|Appetit||Guten Appetit!
 g010||arbeiten||Wo arbeiten Sie?
 g011|die|Arbeit|-en|Mein Bruder sucht Arbeit.
-g012||arbeitslos||Es gibt bei uns viele Leute, die schon lange arbeitslos | sind.
+g012||arbeitslos||Es gibt bei uns viele Leute, die schon lange arbeitslos sind.| sind.
 g013|der|Arbeitsplatz|Arbeitsplätze|
 g014|der|Arm|Arme|Mein Arm tut weh.
 g015|der|Arzt|-Ä, e|Morgen habe ich einen Termin bei meiner Ärztin.
@@ -28,7 +28,7 @@ g026||ausfüllen||Füllen Sie bitte dieses Formular aus.
 g027|der|Ausgang||Wo ist der Ausgang?
 g028|die|Auskunft|Auskünfte|Können Sie mir eine Auskunft geben?
 g029|das|Ausland||Fahren Sie ins Ausland?
-g030|der|Ausländer|Ausländer|SInd Sie Ausländerin?
+g030|der|Ausländer|Ausländer|Sind Sie Ausländerin?
 g031||ausländisch||Leider habe ich nur ausländisches Geld.
 g032||ausmachen||Mach bitte das Licht aus!
 g033|die|Aussage|Aussagen|Ist die Aussage richtig oder falsch?
@@ -63,7 +63,7 @@ g061||bei||Offenbach liegt bei Frankfurt. | Ich wohne bei meinen Eltern.
 g062||beide||Beide Eltern arbeiten. | Wir kommen beide.
 g063|das|Bein|Beine|Mein rechtes Bein tut weh.
 g064|das|Beispiel|Beispiele|Kannst du mir ein Beispiel sagen?
-g065||zum Beispiel/z. B.||Viele meiner Verwandten, z. B. meine beiden | Brüder, arbeiten auch hier.
+g065||zum Beispiel/z. B.||Viele meiner Verwandten, z. B. meine beiden Brüder, arbeiten auch hier.| Brüder, arbeiten auch hier.
 g066||bekannt||Picasso ist sehr bekannt.
 g067|der/die|Bekannte|Bekannten|Ein Bekannter von mir heißt Klaus.
 g068||bekommen||Haben Sie meinen Brief bekommen? | Was bekommen Sie?
@@ -82,14 +82,14 @@ g080|das|Bild|Bilder|Hast du ein Bild von deinem Sohn?
 g081||billig||Die Jacke kostet nur 10 Euro! Die ist aber billig!
 g082|die|Birne|Birnen|Ein Kilo Birnen, bitte!
 g083||bis||Ich fahre nur bis Stuttgart. | Ich warte bis morgen.
-g084||bisschen||Ich spreche Englisch, Französisch und ein bisschen | Deutsch.
+g084||bisschen||Ich spreche Englisch, Französisch und ein bisschen Deutsch.| Deutsch.
 g085||bitte||Eine Tasse Kaffee, bitte! | Sprechen Sie bitte leise!
 g086|die|Bitte|-n|Ich habe noch eine Bitte.
 g087||bitten||Darf ich Sie um etwas bitten?
 g088||bitter||Der Kaffee schmeckt bitter.
 g089||bleiben||Ich bleibe heute zu Hause. | Wir bleiben nur bis morgen.
 g090|der|Bleistift|Bleistifte|Hast du einen Bleistift?
-g091|der|Blick||Von diesem Hotel hat man einen guten Blick auf den | Rhein.
+g091|der|Blick||Von diesem Hotel hat man einen guten Blick auf den Rhein.| Rhein.
 g092|die|Blume|Blumen|Gefallen dir die Blumen?
 g093|der|Bogen||Schreiben Sie Ihre Lösungen bitte auf den Antwortbogen.
 g094||böse||Sie ist böse auf mich.
@@ -110,7 +110,7 @@ g108||C||
 g109|das|Café|Cafés|Sollen wir uns im Café treffen?
 g110|die|CD|CDs|Bring bitte deine Lieblings-CD mit.
 g111|der|Chef||Wir haben eine neue Chefin.
-g112||circa/ca.||Von Mainz nach Frankfurt sind es circa fünfzig | Kilometer.
+g112||circa/ca.||Von Mainz nach Frankfurt sind es circa fünfzig Kilometer.| Kilometer.
 g113|der|Computer|–|Wann bekommst du deinen neuen Computer?
 g114||D||
 g115||da||Da hinten ist er ja. | Wir sprechen gerade über Paul. Da kommt er ja gerade.
@@ -161,7 +161,7 @@ g159|der|Eintritt||Der Preis für den Eintritt ist fünf Euro.
 g160|das|Einzelzimmer||Haben Sie noch ein Einzelzimmer?
 g161|die|Eltern (pl.)||Meine Eltern leben in Spanien.
 g162|die|E-Mail|E-Mails|Ich habe Ihre E-Mail nicht bekommen.
-g163|der|Empfänger|–|Auf dem Brief steht dein Name, also bist du der | Empfänger.
+g163|der|Empfänger|–|Auf dem Brief steht dein Name, also bist du der Empfänger.| Empfänger.
 g164||empfehlen||Welchen Wein können Sie mir empfehlen?
 g165||enden||Die Straße endet hier.
 g166|das|Ende||Sie wohnt am Ende der Straße. | Er bekommt sein Geld am Ende des Monats.
@@ -276,7 +276,7 @@ g274|das|Haar|Haare|Sie hat lange Haare.
 g275||haben||Ich habe ein neues Auto.
 g276|das|Hähnchen|-|Ein Hähnchen mit Pommes bitte!
 g277|die|Halbpension||Möchten Sie Vollpension oder Halbpension?
-g278|die|Halle||Wir treffen uns in Halle B
+g278|die|Halle||Wir treffen uns in Halle B.
 g279||hallo||Hallo Inge! Wie geht’s?
 g280||halten||Dieser Zug hält nicht in Rüdesheim.
 g281|die|Haltestelle||An der nächsten Haltestelle müssen Sie aussteigen.
@@ -285,7 +285,7 @@ g283|das|Handy|Handys|In der Schule bitte die Handys ausmachen!
 g284|das|Haus|-ä, er|In welchem Haus wohnst du? | Ich gehe jetzt nach Hause.
 g285|die|Hausaufgabe|-n|Kannst du mir bei den Hausaufgaben helfen?
 g286|die|Hausfrau|Hausfrauen|
-g287|der|Hausmann||Die Hausfrau/der Hausmann wäscht, kocht und kauft | ein.
+g287|der|Hausmann||Die Hausfrau/der Hausmann wäscht, kocht und kauft ein.| ein.
 g288|die|Heimat||Ich komme aus der Schweiz. Das ist meine Heimat.
 g289||heiraten||Meine Schwester heiratet einen Japaner.
 g290||heißen||Ich heiße Charlotte Meier. | Wie heißt das auf Deutsch?
@@ -312,7 +312,7 @@ g310||ihr/ihm/ihn||Gib ihr/ihm bitte das Buch. | Ruf ihn bitte an.
 g311||immer||Frau Bast kommt immer zu spät.
 g312||in||Ich wohne in Wiesbaden. | Der Zug kommt in fünf Minuten.
 g313|die|Information|Informationen|Wenn Sie Fragen haben, gehen Sie zur Information. | Wir haben hier wichtige Informationen für Sie.
-g314||international||Unser Deutschkurs ist international: Silvana kommt | aus Italien, Conchi aus Spanien, Yin aus China ...
+g314||international||Unser Deutschkurs ist international: Silvana kommt aus Italien, Conchi aus Spanien, Yin aus China ...| aus Italien, Conchi aus Spanien, Yin aus China ...
 g315|das|Internet||Das findest du im Internet.
 g316||J||
 g317||ja||Sind Sie Herr Watanabe? – Ja.
@@ -337,10 +337,10 @@ g335||kennenlernen||Wir sind neu hier. Wir möchten Sie kennenlernen.
 g336|das|Kind|-er|Wie viele Kinder haben Sie?
 g337|der|Kindergarten||Die kleine Laura geht schon in den Kindergarten.
 g338|das|Kino|-s|Wir sehen heute Abend im Kino einen schönen Film.
-g339|der|Kiosk||Am Kiosk bekommen Sie Getränke, Zigaretten und | Zeitungen.
+g339|der|Kiosk||Am Kiosk bekommen Sie Getränke, Zigaretten und Zeitungen.| Zeitungen.
 g340||klar||Kommst du mit? – Klar!
 g341|die|Klasse||In unserer Klasse sind fünfundzwanzig Schüler. | Im Zug fahre ich immer 2. Klasse.
-g342|die|Kleidung||Wo finde ich Kleidung? – Jacken im ersten, Jeans im | zweiten Stock.
+g342|die|Kleidung||Wo finde ich Kleidung? – Jacken im ersten, Jeans im zweiten Stock.| zweiten Stock.
 g343||klein||Eltville ist eine kleine Stadt am Rhein.
 g344||kochen||Herr Georgi kann gut kochen.
 g345|der|Koffer|–|Ist das Ihr Koffer?
@@ -350,7 +350,7 @@ g348||können||Ich kann Deutsch und Russisch. | Können Sie mir helfen?
 g349|das|Konto||Das Geld überweisen wir am ersten März auf Ihr Konto.
 g350|der|Kopf||Mein Kopf tut weh!
 g351||kosten||Wie viel kostet das? Zehn Euro.
-g352||krank||Ich kann heute nicht zur Arbeit kommen, ich bin krank | und liege im Bett.
+g352||krank||Ich kann heute nicht zur Arbeit kommen, ich bin krank und liege im Bett.| und liege im Bett.
 g353||kriegen||Ich kriege fünfzehn Euro in der Stunde für meine Arbeit.
 g354|die|Küche||Der neue Herd kommt in die Küche.
 g355|der|Kuchen||Ich nehme ein Stück Kuchen.
@@ -432,7 +432,7 @@ g430||nach||Ich gehe jetzt nach Hause. | Ich fliege nach München.
 g431||nächst-||Sehen wir uns nächste Woche?
 g432|der|Name|Namen|Mein Name ist Thomas Schmidt. | Mein Vorname ist Thomas; Schmidt ist der Familienname.
 g433||nehmen||Heute gibt es Hähnchen. Das nehme ich. | Ich nehme den Bus.
-g434||nein||Fährst du auch nach München? – Nein, ich habe keine | Zeit.
+g434||nein||Fährst du auch nach München? – Nein, ich habe keine Zeit.| Zeit.
 g435||neu||Ich bin der neue Kollege. | Wir haben eine neue Wohnung.
 g436||nicht||Das stimmt nicht. | Das ist doch schön, nicht?
 g437||nichts||Das macht nichts. | Hier kaufe ich nichts. Der Laden gefällt mir nicht.
@@ -521,7 +521,7 @@ g519|der|Schrank|Schränke|Die Gläser stehen im Schrank.
 g520||schreiben||Er schreibt jeden Tag fünfzig E-Mails.
 g521|der|Schuh|-e|Zieh die Schuhe aus!
 g522|die|Schule||Meine Tochter geht schon in die Schule. | Die Schule ist gleich hier um die Ecke.
-g523|der|Schüler|–|In meinem Kurs sind acht Schülerinnen und fünf | Schüler.
+g523|der|Schüler|–|In meinem Kurs sind acht Schülerinnen und fünf Schüler.| Schüler.
 g524||schwer||Ist Ihr Gepäck sehr schwer? | Das ist eine schwere Arbeit.
 g525|die|Schwester|-n|Meine Schwester kommt am Dienstag.
 g526||schwimmen||Ich schwimme jeden Tag einen Kilometer.
@@ -578,7 +578,7 @@ g576|der|Termin|Termine|Am besten machen wir sofort einen Termin.
 g577|der|Test||Der Test war einfach.
 g578||teuer||Das ist mir zu teuer.
 g579|der|Text|Texte|Lesen Sie bitte diesen Text.
-g580|das|Thema||Wir sprechen heute über das Thema „Essen und | Trinken“.
+g580|das|Thema||Wir sprechen heute über das Thema „Essen und Trinken“.| Trinken“.
 g581|das|Ticket|Tickets|Wie viel kostet das Ticket?
 g582|der|Tisch|-e|Die Fotos liegen auf dem Tisch.
 g583|die|Tochter|Töchter|Das ist meine Tochter Katharina.
@@ -588,7 +588,7 @@ g586||tot||Sein Vater ist schon lange tot.
 g587||(sich) treffen||Ich treffe in der Stadt einen Kollegen. | Wir treffen uns immer freitags.
 g588|die|Treppe|Treppen|Die Toilette? Die Treppe hoch und dann links.
 g589||trinken||Möchtest du etwas trinken?
-g590||tschüss||Junge Leute sagen meistens „tschüss!“ und nicht | „auf Wiedersehen“.
+g590||tschüss||Junge Leute sagen meistens „tschüss!“ und nicht „auf Wiedersehen“.| „auf Wiedersehen“.
 g591||tun||Ich habe noch etwas zu tun. | Was tut Ihr Mann?
 g592||U||
 g593||über||Gehen Sie hier über die Straße. | Er wohnt im zweiten Stock über Familie Meier.
@@ -623,7 +623,7 @@ g621||von||Das Auto von Felix ist kaputt. | Er kommt gerade von Köln/von zu Hau
 g622||vor||Der Termin war vor einer Stunde. | Das Auto steht vor der Tür.
 g623|der|Vorname|Vornamen|Ich heiße Müller, mein Vorname ist Eva.
 g624|die|Vorsicht||Vorsicht! Da kommt ein Auto.
-g625||(sich) vorstellen||Wir wollen uns kennenlernen. Können Sie sich bitte | vorstellen?
+g625||(sich) vorstellen||Wir wollen uns kennenlernen. Können Sie sich bitte vorstellen?| vorstellen?
 g626|die|Vorwahl||Wie ist die Vorwahl von München?
 g627||W||
 g628||wandern||Wir wandern um den Chiemsee.
