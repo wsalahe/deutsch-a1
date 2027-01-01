@@ -11,8 +11,8 @@ android {
         applicationId = "com.wsalahe.deutscha1"
         minSdk = 24
         targetSdk = 34
-        versionCode = 14
-        versionName = "0.8.4"
+        versionCode = 15
+        versionName = "0.8.5"
     }
 
     buildTypes {

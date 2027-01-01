@@ -46,6 +46,67 @@ private val sections = listOf("قراءة", "سماع", "كتابة", "كلام"
 
 @Composable
 fun ExamScreen(repo: ContentRepo, store: ProgressStore, play: (String, String, Boolean) -> Unit) {
+    var mode by remember { mutableStateOf(0) }
+    if (mode == 0) {
+        ExamChooser(onPractice = { mode = 1 }, onMock = { mode = 2 })
+        return
+    }
+    if (mode == 2) {
+        MockExamScreen(repo = repo, store = store, play = play, onExit = { mode = 0 })
+        return
+    }
+    PracticeExam(repo = repo, store = store, play = play)
+}
+
+@Composable
+private fun ExamChooser(onPractice: () -> Unit, onMock: () -> Unit) {
+    val colors = LocalAppColors.current
+    Column(
+        modifier = Modifier
+            .fillMaxSize()
+            .verticalScroll(rememberScrollState())
+            .padding(16.dp)
+    ) {
+        Text(text = "امتحان المستوى", fontSize = 20.sp, fontWeight = FontWeight.Bold)
+        Spacer(Modifier.height(4.dp))
+        Muted(text = "زي جوته: أربع أقسام، كل قسم 25، والمجموع 100. النجاح 60 من 100 مع إنك تعمل الأربع أقسام.")
+        Spacer(Modifier.height(16.dp))
+        Column(
+            modifier = Modifier
+                .fillMaxWidth()
+                .clip(RoundedCornerShape(18.dp))
+                .background(colors.der.copy(alpha = 0.14f))
+                .clickable(onClick = onMock)
+                .padding(16.dp)
+        ) {
+            Text(text = "امتحان بالوقت", fontSize = 17.sp, fontWeight = FontWeight.Bold, color = colors.der)
+            Spacer(Modifier.height(6.dp))
+            Text(text = "الأقسام بالترتيب ووقت لكل قسم: قراءة 25 دقيقة، سماع 20، كتابة 20، كلام 15.", fontSize = 13.sp)
+            Spacer(Modifier.height(4.dp))
+            Text(text = "كل جملة سماع تتسمع مرتين وبس. مش هينفع توقف ولا ترجع.", fontSize = 13.sp)
+            Spacer(Modifier.height(8.dp))
+            Muted(text = "ده اللي هيحصل في الامتحان الحقيقي، فجرّبه قبل يوم الامتحان.", size = 11)
+        }
+        Spacer(Modifier.height(12.dp))
+        Column(
+            modifier = Modifier
+                .fillMaxWidth()
+                .clip(RoundedCornerShape(18.dp))
+                .background(colors.card)
+                .clickable(onClick = onPractice)
+                .padding(16.dp)
+        ) {
+            Text(text = "تدريب", fontSize = 17.sp, fontWeight = FontWeight.Bold)
+            Spacer(Modifier.height(6.dp))
+            Text(text = "من غير وقت. تختار القسم اللي عايزه، تسمع براحتك وتعيد كتير، وتشوف النتيجة بعد كل قسم.", fontSize = 13.sp)
+            Spacer(Modifier.height(8.dp))
+            Muted(text = "للتعلم والمراجعة، مش محاكاة للامتحان.", size = 11)
+        }
+    }
+}
+
+@Composable
+private fun PracticeExam(repo: ContentRepo, store: ProgressStore, play: (String, String, Boolean) -> Unit) {
     val colors = LocalAppColors.current
     var section by remember { mutableStateOf(0) }
     var showSummary by remember { mutableStateOf(false) }
@@ -566,7 +627,7 @@ private fun SpeakingSection(repo: ContentRepo, play: (String, String, Boolean) -
     }
 }
 
-private fun writingRatio(task: WritingTask, formAnswers: List<String>, answer: String): Int {
+internal fun writingRatio(task: WritingTask, formAnswers: List<String>, answer: String): Int {
     val correct: Int
     val total: Int
     if (task.fields.isNotEmpty()) {
@@ -588,7 +649,7 @@ private fun writingOrdinal(index: Int): String = when (index) {
     else -> "المهمة " + (index + 1)
 }
 
-private fun writingPoints(ratios: Map<Int, Int>): Int {
+internal fun writingPoints(ratios: Map<Int, Int>): Int {
     if (ratios.isEmpty()) return 0
     val avg = ratios.values.sum() / ratios.size
     return avg * 25 / 100
