@@ -51,6 +51,13 @@ def merge_goethe(words):
         parts = line.rstrip('\n').split('|')
         if len(parts) == 3:
             gloss[parts[0]] = (parts[1], parts[2])
+    ex_ar_path = os.path.join(CONTENT, 'ex_ar.tsv')
+    ex_ar = {}
+    if os.path.exists(ex_ar_path):
+        for line in open(ex_ar_path, encoding='utf-8'):
+            parts = line.rstrip('\n').split('|')
+            if len(parts) == 2:
+                ex_ar[parts[0]] = parts[1]
     known = set(w['word'].strip().lower() for w in words)
     extra = []
     for line in open(path, encoding='utf-8'):
@@ -67,7 +74,7 @@ def merge_goethe(words):
         extra.append({
             'id': gid, 'article': article, 'word': word, 'plural': plural,
             'ar': ar, 'en': en, 'pron': translit.text((article + ' ' + word).strip()),
-            'category': 'كلمات جوته A1', 'ex_de': ex.split(' | ')[0], 'ex_ar': '',
+            'category': 'كلمات جوته A1', 'ex_de': ex.split(' | ')[0], 'ex_ar': ex_ar.get(gid, ''),
             'ex_en': '', 'lesson': '', 'level': 'A1', 'plan_day': 0,
             'pron_ex': translit.text(ex.split(' | ')[0]),
         })
