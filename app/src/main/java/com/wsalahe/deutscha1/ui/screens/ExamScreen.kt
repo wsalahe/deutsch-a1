@@ -101,11 +101,13 @@ fun ExamScreen(repo: ContentRepo, store: ProgressStore, play: (String, String, B
             }
         }
         Spacer(Modifier.height(6.dp))
+        Box(modifier = Modifier.weight(1f).fillMaxWidth()) {
         when (section) {
             0 -> QuizSection("قراءة", repo.exam.reading, play, store, reading = true, sectionIndex = 0, onShowSummary = { showSummary = true })
             1 -> QuizSection("سماع", repo.exam.listening, play, store, reading = false, sectionIndex = 1, onShowSummary = { showSummary = true })
             2 -> WritingSection(repo, play, store)
             else -> SpeakingSection(repo, play)
+        }
         }
     }
 }
@@ -587,7 +589,7 @@ private fun ExamSummary(store: ProgressStore, onBack: () -> Unit) {
         modifier = Modifier
             .fillMaxSize()
             .verticalScroll(rememberScrollState())
-            .padding(16.dp)
+            .padding(start = 16.dp, end = 16.dp, top = 16.dp, bottom = 96.dp)
     ) {
         Row(verticalAlignment = Alignment.CenterVertically) {
             Text(text = "الامتحان كامل", fontSize = 20.sp, fontWeight = FontWeight.Bold)
