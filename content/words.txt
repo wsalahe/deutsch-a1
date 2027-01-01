@@ -138,3 +138,29 @@ w137||mit||مع|with||حروف الجر والروابط|Ich fahre mit dem Bus.|
 w138||für||علشان|for||حروف الجر والروابط|Das ist für dich.|ده ليك.|That is for you.|13
 w139||ohne||بدون|without||حروف الجر والروابط|Ich trinke Kaffee ohne Zucker.|بشرب قهوة بدون سكر.|I drink coffee without sugar.|13
 w140||weil||لأن|because||حروف الجر والروابط|Ich lerne Deutsch, weil ich in Berlin arbeiten will.|بتعلم ألماني لأني عايز أشتغل في برلين.|I learn German because I want to work in Berlin.|13
+w901||ab||من / ابتداءً من|from|أب|حروف الجر والروابط|Der Kurs beginnt ab Montag.|الكورس يبدأ من يوم الاتنين.|The course starts from Monday.|05
+w902||abfahren||يقوم / يتحرك|to depart|أبفارن|المدينة والمواصلات|Der Zug fährt um acht Uhr ab.|القطر بيقوم الساعة تمانية.|The train departs at eight.|14
+w903|die|Abfahrt|Abfahrten|القيام / موعد القيام|departure|دي أبفارت|المدينة والمواصلات|Die Abfahrt ist um neun Uhr.|القيام الساعة تسعة.|The departure is at nine.|14
+w904||abgeben||يسلّم|to hand in|أبغيبن|الشغل والدراسة|Ich muss meinen Schlüssel abgeben.|لازم أسلّم المفتاح.|I have to hand in my key.|07
+w905||abholen||يجيب حد أو حاجة|to pick up|أبهولن|المدينة والمواصلات|Ich hole dich um sieben Uhr ab.|هجيبك الساعة سبعة.|I will pick you up at seven.|14
+w906|die|Adresse|Adressen|عنوان|address|دي أدريسه|البيت|Wie ist deine Adresse?|إيه عنوانك؟|What is your address?|07
+w907||alle||كل الناس|all|أله|حروف الجر والروابط|Alle Freunde kommen.|كل الأصحاب جايين.|All the friends are coming.|02
+w908||allein||لوحده|alone|ألاين|الناس والعيلة|Er wohnt allein.|هو ساكن لوحده.|He lives alone.|03
+w909||also||يعني|so|ألزو|حروف الجر والروابط|Also, ich komme morgen.|يعني، هاجي بكرة.|So, I am coming tomorrow.|02
+w910|das|Alter||السن|age|داس ألتر|الناس والعيلة|Wie ist Ihr Alter?|سنك كام؟|What is your age?|03
+w911||andere||تاني / تانيين|other|أنديره|حروف الجر والروابط|Ich möchte die andere Jacke.|عايز الجاكيت التاني.|I would like the other jacket.|08
+w912||anbieten||يقدّم / يعرض|to offer|أنبيتن|الأكل والشرب|Was darf ich dir anbieten?|أقدر أقدّملك إيه؟|What may I offer you?|11
+w913|der|Anfang||البداية|beginning|دير أنفانغ|حروف الجر والروابط|Am Anfang war es schwer.|في البداية كان صعب.|At the beginning it was hard.|09
+w914||anfangen||يبدأ|to begin|أنفانغن|الشغل والدراسة|Der Kurs fängt am Montag an.|الكورس بيبدأ يوم الاتنين.|The course begins on Monday.|05
+w915||ankommen||يوصل|to arrive|أنكومن|المدينة والمواصلات|Der Zug kommt um zehn Uhr an.|القطر بيوصل الساعة عشرة.|The train arrives at ten.|14
+w916||anklicken||يدوس / يضغط|to click|أنكليكن|الوقت الفاضي والهوايات|Klicken Sie das Wort an.|دوس على الكلمة.|Click on the word.|16
+w917||ankreuzen||يعلّم على|to tick|أنكرويتسن|الشغل والدراسة|Kreuzen Sie die richtige Antwort an.|علّم على الإجابة الصح.|Tick the correct answer.|18
+w918||anmachen||يشغّل / ينوّر|to switch on|أنماخن|البيت|Mach bitte das Licht an.|نوّر النور لو سمحت.|Please switch on the light.|07
+w919||anmelden||يسجّل نفسه|to register|أنميلدن|الشغل والدراسة|Ich melde mich für den Kurs an.|هسجّل في الكورس.|I am registering for the course.|05
+w920|die|Anmeldung|Anmeldungen|التسجيل|registration|دي أنميلدونغ|الشغل والدراسة|Die Anmeldung ist am Montag.|التسجيل يوم الاتنين.|The registration is on Monday.|05
+w921||anrufen||يتصل / يكلّم بالتليفون|to call|أنروفن|الوقت الفاضي والهوايات|Ich rufe dich morgen an.|هتصل بيك بكرة.|I will call you tomorrow.|06
+w922|der|Anruf|Anrufe|مكالمة|call|دير أنروف|الوقت الفاضي والهوايات|Ich habe einen Anruf bekommen.|وصلني تليفون.|I got a call.|06
+w923|der|Anrufbeantworter||جهاز الرد الآلي|answering machine|دير أنروفبيانتفورتر|الوقت الفاضي والهوايات|Sprechen Sie auf den Anrufbeantworter.|اتكلم على جهاز الرد الآلي.|Speak on the answering machine.|06
+w924|der|Absender||المرسل|sender|دير أبزيندر|المدينة والمواصلات|Der Absender steht auf dem Brief.|اسم المرسل مكتوب على الجواب.|The sender is written on the letter.|10
+w925|die|Anrede|Anreden|التحية في أول الرسالة|salutation|دي أنريده|الشغل والدراسة|Schreiben Sie eine Anrede.|اكتب تحية في أول الرسالة.|Write a salutation.|18
+w926|die|Ankunft||الوصول|arrival|دي أنكونفت|المدينة والمواصلات|Die Ankunft ist um zwölf Uhr.|الوصول الساعة اتناشر.|The arrival is at twelve.|14

@@ -1,48 +1,48 @@
-g000|die|Ansage|-n|Hören Sie die Ansagen.
+g000|die|Ansage|Ansagen|Hören Sie die Ansagen.
 g001|der|Anschluss||In Mannheim haben Sie Anschluss nach Saarbrücken. | Ist das die Anmeldung für einen Telefonanschluss?
 g002||an sein||Heute Nacht war das Licht an.
 g003||antworten||Er antwortet nicht.
-g004|die|Antwort|-en|Er gibt leider keine Antwort.
-g005|die|Anzeige|-n|Ich habe Ihre Anzeige in der Zeitung gelesen.
+g004|die|Antwort|Antworten|Er gibt leider keine Antwort.
+g005|die|Anzeige|Anzeigen|Ich habe Ihre Anzeige in der Zeitung gelesen.
 g006||(sich) anziehen||Ich muss mich noch anziehen.
-g007|das|Apartment|-s|Wir haben ein Apartment gemietet.
+g007|das|Apartment|Apartments|Wir haben ein Apartment gemietet.
 g008|der|Apfel|-Ä|Ein Pfund Äpfel bitte.
 g009|der|Appetit||Guten Appetit!
 g010||arbeiten||Wo arbeiten Sie?
 g011|die|Arbeit|-en|Mein Bruder sucht Arbeit.
 g012||arbeitslos||Es gibt bei uns viele Leute, die schon lange arbeitslos | sind.
-g013|der|Arbeitsplatz|-ä, e An meinem Arbeitsplatz fehlt ein Drucker.|
-g014|der|Arm|-e|Mein Arm tut weh.
+g013|der|Arbeitsplatz|Arbeitsplätze|
+g014|der|Arm|Arme|Mein Arm tut weh.
 g015|der|Arzt|-Ä, e|Morgen habe ich einen Termin bei meiner Ärztin.
 g016||auch||Ich bin auch Spanier.
 g017||auf||Die Kinder spielen auf der Straße. | Auf Wiedersehen.
-g018|die|Aufgabe|-n|Das ist eine schwere Aufgabe.
+g018|die|Aufgabe|Aufgaben|Das ist eine schwere Aufgabe.
 g019||aufhören||Der Kurs hört in einer Woche auf. | Hier hört die Bahnhofstraße auf.
 g020||auf sein||Du brauchst den Schlüssel nicht. Die Wohnung ist auf.
 g021||aufstehen||Ich muss immer um vier Uhr aufstehen. | Soll ich aufstehen?
-g022|der|Aufzug|-ü, e|In diesem Haus gibt es keinen Aufzug.
-g023|das|Auge|-n|Er hat blaue Augen.
+g022|der|Aufzug|Aufzüge|In diesem Haus gibt es keinen Aufzug.
+g023|das|Auge|Augen|Er hat blaue Augen.
 g024||aus||Er kommt aus Brasilien.
 g025|der|Ausflug||Morgen machen wir einen Ausflug nach Heidelberg.
 g026||ausfüllen||Füllen Sie bitte dieses Formular aus.
 g027|der|Ausgang||Wo ist der Ausgang?
-g028|die|Auskunft|-ü, e|Können Sie mir eine Auskunft geben?
+g028|die|Auskunft|Auskünfte|Können Sie mir eine Auskunft geben?
 g029|das|Ausland||Fahren Sie ins Ausland?
-g030|der|Ausländer|-|SInd Sie Ausländerin?
+g030|der|Ausländer|Ausländer|SInd Sie Ausländerin?
 g031||ausländisch||Leider habe ich nur ausländisches Geld.
 g032||ausmachen||Mach bitte das Licht aus!
-g033|die|Aussage|-n|Ist die Aussage richtig oder falsch?
+g033|die|Aussage|Aussagen|Ist die Aussage richtig oder falsch?
 g034||aussehen||Das sieht schön aus.
 g035||aus sein||Das Licht ist aus. | Die Schule ist aus.
 g036||aussteigen||Wo muss ich aussteigen?
 g037|der|Ausweis||Hier ist mein Ausweis.
 g038||(sich) ausziehen||Zieh die Schuhe aus, bitte!
 g039|das|Auto|-s|Er kommt mit dem Auto.
-g040|die|Autobahn|-en|Wo geht‘s hier bitte zur Autobahn?
+g040|die|Autobahn|Autobahnen|Wo geht‘s hier bitte zur Autobahn?
 g041|der|Automat||Die Fahrkarten gibt es nur am Automaten.
 g042||automatisch||Du musst nichts machen. Das geht automatisch.
 g043||B||
-g044|das|Baby|-s|Mein Kind ist noch ein Baby.
+g044|das|Baby|Babys|Mein Kind ist noch ein Baby.
 g045|die|Bäckerei||Ich geh mal schnell zur Bäckerei.
 g046|das|Bad||Wir haben kein großes Bad.
 g047||baden||Ich bade nicht so gern, ich dusche lieber.
@@ -51,21 +51,21 @@ g049|der|Bahnhof||Komme ich hier zum Bahnhof?
 g050|der|Bahnsteig||Auf welchem Bahnsteig fährt der Zug?
 g051||bald||Ich komme bald.
 g052|der|Balkon||Die Wohnung hat auch einen kleinen Balkon.
-g053|die|Banane|-n|Drei Bananen, bitte!
+g053|die|Banane|Bananen|Drei Bananen, bitte!
 g054|die|Bank||Die Bank schließt schon um vier Uhr. | Er sitzt im Park auf einer Bank und liest.
 g055||bar||Muss ich bar zahlen oder geht‘s auch mit Karte?
 g056|der|Bauch||Seit gestern tut mir der Bauch weh.
-g057|der|Baum|-ä, e|Vorsicht, fahr nicht an den Baum!
-g058|der|Beamte|-n|Fragen Sie die Beamtin an Schalter acht!
+g057|der|Baum|Bäume|Vorsicht, fahr nicht an den Baum!
+g058|der|Beamte|Beamten|Fragen Sie die Beamtin an Schalter acht!
 g059||bedeuten||Was bedeutet das Wort?
 g060||beginnen||Das Spiel beginnt um fünfzehn Uhr dreißig.
 g061||bei||Offenbach liegt bei Frankfurt. | Ich wohne bei meinen Eltern.
 g062||beide||Beide Eltern arbeiten. | Wir kommen beide.
-g063|das|Bein|-e|Mein rechtes Bein tut weh.
-g064|das|Beispiel|-e|Kannst du mir ein Beispiel sagen?
+g063|das|Bein|Beine|Mein rechtes Bein tut weh.
+g064|das|Beispiel|Beispiele|Kannst du mir ein Beispiel sagen?
 g065||zum Beispiel/z. B.||Viele meiner Verwandten, z. B. meine beiden | Brüder, arbeiten auch hier.
 g066||bekannt||Picasso ist sehr bekannt.
-g067|der/die|Bekannte|-n|Ein Bekannter von mir heißt Klaus.
+g067|der/die|Bekannte|Bekannten|Ein Bekannter von mir heißt Klaus.
 g068||bekommen||Haben Sie meinen Brief bekommen? | Was bekommen Sie?
 g069||benutzen||Die Aufzüge bitte nicht benutzen!
 g070|der|Beruf|-e|Was sind Sie von Beruf? | Was ist Ihr Beruf?
@@ -78,9 +78,9 @@ g076||besuchen||Darf ich dich besuchen?
 g077|das|Bett|-en|Wir brauchen noch ein Kinderbett.
 g078||bezahlen||Wo muss ich bezahlen?
 g079|das|Bier||Noch ein Bier bitte.
-g080|das|Bild|-er|Hast du ein Bild von deinem Sohn?
+g080|das|Bild|Bilder|Hast du ein Bild von deinem Sohn?
 g081||billig||Die Jacke kostet nur 10 Euro! Die ist aber billig!
-g082|die|Birne|-n|Ein Kilo Birnen, bitte!
+g082|die|Birne|Birnen|Ein Kilo Birnen, bitte!
 g083||bis||Ich fahre nur bis Stuttgart. | Ich warte bis morgen.
 g084||bisschen||Ich spreche Englisch, Französisch und ein bisschen | Deutsch.
 g085||bitte||Eine Tasse Kaffee, bitte! | Sprechen Sie bitte leise!
@@ -88,33 +88,33 @@ g086|die|Bitte|-n|Ich habe noch eine Bitte.
 g087||bitten||Darf ich Sie um etwas bitten?
 g088||bitter||Der Kaffee schmeckt bitter.
 g089||bleiben||Ich bleibe heute zu Hause. | Wir bleiben nur bis morgen.
-g090|der|Bleistift|-e|Hast du einen Bleistift?
+g090|der|Bleistift|Bleistifte|Hast du einen Bleistift?
 g091|der|Blick||Von diesem Hotel hat man einen guten Blick auf den | Rhein.
-g092|die|Blume|-n|Gefallen dir die Blumen?
+g092|die|Blume|Blumen|Gefallen dir die Blumen?
 g093|der|Bogen||Schreiben Sie Ihre Lösungen bitte auf den Antwortbogen.
 g094||böse||Sie ist böse auf mich.
 g095||brauchen||Brauchst du die Zeitung noch?
 g096||breit||Wie breit ist der Schrank?
-g097|der|Brief|-e|Haben Sie einen Brief für mich?
-g098|die|Briefmarke|-n|Kaufst du bitte Briefmarken bei der Post.
+g097|der|Brief|Briefe|Haben Sie einen Brief für mich?
+g098|die|Briefmarke|Briefmarken|Kaufst du bitte Briefmarken bei der Post.
 g099||bringen||Bringen Sie mir bitte noch einen Kaffee! | Wir müssen ihn zum Arzt bringen.
 g100|das|Brot|-e|Haben Sie auch Weißbrot? | Nimm noch ein paar Brote für die Fahrt mit.
 g101|das|Brötchen|–|Möchtest du Brötchen zum Frühstück?
 g102|der|Bruder|-ü|Sein Bruder arbeitet auch hier.
 g103|das|Buch|-ü, er|Gute Bücher sind oft sehr teuer. | In diesem Wörterbuch finden Sie mehr als 20.000 Wörter.
-g104|der|Buchstabe|-n|Diesen Buchstaben gibt es in meiner Sprache nicht.
+g104|der|Buchstabe|Buchstaben|Diesen Buchstaben gibt es in meiner Sprache nicht.
 g105||buchstabieren||Bitte buchstabieren Sie Ihren Namen.
 g106|der|Bus|-se|Wann kommt der nächste Bus?
 g107|die|Butter||Für mich bitte ein Brötchen mit Butter und Käse.
 g108||C||
-g109|das|Café|-s|Sollen wir uns im Café treffen?
-g110|die|CD|-s|Bring bitte deine Lieblings-CD mit.
+g109|das|Café|Cafés|Sollen wir uns im Café treffen?
+g110|die|CD|CDs|Bring bitte deine Lieblings-CD mit.
 g111|der|Chef||Wir haben eine neue Chefin.
 g112||circa/ca.||Von Mainz nach Frankfurt sind es circa fünfzig | Kilometer.
 g113|der|Computer|–|Wann bekommst du deinen neuen Computer?
 g114||D||
 g115||da||Da hinten ist er ja. | Wir sprechen gerade über Paul. Da kommt er ja gerade.
-g116|die|Dame|-n|Damen (an der Toilette) | Sehr geehrte Damen und Herren!
+g116|die|Dame|Damen|Damen (an der Toilette) | Sehr geehrte Damen und Herren!
 g117||daneben||Du kennst doch die Post. Daneben ist die Bank.
 g118||danken||Ich danke Ihnen für die Einladung.
 g119|der|Dank||Vielen Dank! | Herzlichen Dank!
@@ -124,28 +124,28 @@ g122|das|Datum||Bitte schreiben Sie noch das Datum auf das Formular.
 g123||dauern||Wie lange dauert der Film?
 g124||dein-||Ist das dein Auto? | Ist das deins?
 g125||denn||Ich kann nicht kommen, denn ich bin krank.
-g126||der|die, das|Ich nehme das da. | Hier ist der Brief, den du suchst.
+g126|der|der||Der Mann ist Lehrer, die Frau ist Ärztin, das Kind ist klein.
 g127||dich||Die Blumen sind für dich.
 g128||dies-||Ich nehme lieber diesen Kuchen.
 g129||dir||Gefallen dir die Blumen?
 g130|die|Disco||Heute abend gehen wir in die Disco tanzen.
 g131|der|Doktor||Meine Tochter ist krank. Wir gehen zum Doktor.
 g132|das|Doppelzimmer||Wollen Sie ein Doppelzimmer oder ein Einzelzimmer?
-g133|das|Dorf|-ö, er|Meine Familie lebt in einem Dorf.
-g134||dort|-her, -hin|Deine Tasche kannst du dorthin stellen. | Dort ist unser Haus.
+g133|das|Dorf|Dörfer|Meine Familie lebt in einem Dorf.
+g134||dort||Deine Tasche kannst du dorthin stellen. | Dort ist unser Haus.
 g135||draußen||Wollen wir draußen sitzen?
 g136||drucken||Bitte drucke das Formular für mich.
 g137|der|Drucker|–|Mein Drucker ist kaputt.
 g138||drücken||Drück hier, dann geht der Computer an.
 g139||durch||Am besten gehen Sie durch die Breite Straße.
-g140|die|Durchsage|-n|Ich habe die Durchsage nicht verstanden.
+g140|die|Durchsage|Durchsagen|Ich habe die Durchsage nicht verstanden.
 g141||dürfen||Sie dürfen hier nicht rauchen. | Darf ich Sie zu einem Kaffee einladen?
 g142|der|Durst||Hast du etwas zu trinken? Ich habe großen Durst.
 g143||(sich) duschen||Ich bade nicht so gern, ich dusche lieber.
 g144|die|Dusche||Unsere Wohnung hat nur eine Dusche.
 g145||E||
-g146|die|Ecke|-n|An der nächsten Ecke links.
-g147|die|Ehefrau|-en/|
+g146|die|Ecke|Ecken|An der nächsten Ecke links.
+g147|die|Ehefrau|Ehefrauen|
 g148|der|Ehemann|ä, er|Das ist mein (Ehe-) Mann/meine (Ehe-) Frau.
 g149|das|Ei|-er|Möchtest du ein Ei zum Frühstück?
 g150||eilig||Hast du es eilig?
@@ -160,7 +160,7 @@ g158||einsteigen||Schnell, steig ein, der Zug fährt gleich.
 g159|der|Eintritt||Der Preis für den Eintritt ist fünf Euro.
 g160|das|Einzelzimmer||Haben Sie noch ein Einzelzimmer?
 g161|die|Eltern (pl.)||Meine Eltern leben in Spanien.
-g162|die|E-Mail|-s|Ich habe Ihre E-Mail nicht bekommen.
+g162|die|E-Mail|E-Mails|Ich habe Ihre E-Mail nicht bekommen.
 g163|der|Empfänger|–|Auf dem Brief steht dein Name, also bist du der | Empfänger.
 g164||empfehlen||Welchen Wein können Sie mir empfehlen?
 g165||enden||Die Straße endet hier.
@@ -168,10 +168,10 @@ g166|das|Ende||Sie wohnt am Ende der Straße. | Er bekommt sein Geld am Ende des
 g167||entschuldigen||Entschuldigen Sie bitte!
 g168|die|Entschuldigung||Entschuldigung! – Bitte.
 g169||er||Er heißt Ali.
-g170|das|Ergebnis|-se|Das Ergebnis des Tests bekommen Sie in zwei Wochen.
+g170|das|Ergebnis|Ergebnisse|Das Ergebnis des Tests bekommen Sie in zwei Wochen.
 g171||erklären||Kannst du mir das erklären?
 g172||erlauben||Rauchen ist hier nicht erlaubt.
-g173|der|Erwachsene|-n|Dieser Film ist nur für Erwachsene.
+g173|der|Erwachsene|Erwachsenen|Dieser Film ist nur für Erwachsene.
 g174||erzählen||Wir müssen euch etwas erzählen!
 g175||es||Es regnet.
 g176||essen||Was gibt es zu essen?
@@ -180,14 +180,14 @@ g178||euer||Euer Kurs beginnt heute.
 g179||F||
 g180||fahren||Ich fahre mit dem Auto zur Arbeit.
 g181|der|Fahrer||Bitte nicht mit dem Fahrer sprechen!
-g182|die|Fahrkarte|-n|Hast du schon eine Fahrkarte?
-g183|das|Fahrrad|-ä, er|Fährst du mit dem Fahrrad oder mit dem Auto?
+g182|die|Fahrkarte|Fahrkarten|Hast du schon eine Fahrkarte?
+g183|das|Fahrrad|Fahrräder|Fährst du mit dem Fahrrad oder mit dem Auto?
 g184||falsch||Das ist falsch.
 g185|die|Familie|-n|Meine Familie lebt in Spanien.
 g186|der|Familienname||Meine Familiennamen sind García González.
 g187|der|Familienstand||Bei „Familienstand“ musst du „ledig“ ankreuzen.
-g188|die|Farbe|-n|Die Farbe gefällt mir gut.
-g189|das|Fax|-e|Schicken Sie uns einfach ein Fax!
+g188|die|Farbe|Farben|Die Farbe gefällt mir gut.
+g189|das|Fax|Faxe|Schicken Sie uns einfach ein Fax!
 g190||Feier-||z. B. Feierabend, Feiertag | Am Montag ist Feiertag.
 g191||feiern||Wir feiern heute meinen Geburtstag.
 g192||fehlen||Herr Müller ist nicht da, er fehlt schon seit drei Tagen. | Was fehlt Ihnen?
@@ -199,18 +199,18 @@ g197|das|Fieber||Mein Mann hat noch immer Fieber.
 g198|der|Film|-e|Ich möchte gern diesen Film sehen.
 g199||finden||Wir müssen den Schlüssel finden.
 g200|die|Firma||Er arbeitet jetzt bei einer anderen Firma.
-g201|der|Fisch|-e|Ich esse gern Fisch. Fleisch mag ich nicht.
-g202|die|Flasche|-n|Eine Flasche Bier, bitte.
+g201|der|Fisch|Fische|Ich esse gern Fisch. Fleisch mag ich nicht.
+g202|die|Flasche|Flaschen|Eine Flasche Bier, bitte.
 g203|das|Fleisch||Fleisch mag ich nicht.
 g204||fliegen||Ich fliege nicht gern. Deshalb fahre ich mit dem Zug.
 g205||abfliegen||Wann fliegst du ab?
 g206|der|Abflug||Der Abflug ist um elf Uhr zwanzig.
 g207|der|Flughafen||Kannst du mich zum Flughafen bringen?
 g208|das|Flugzeug||Das Flugzeug aus Berlin kommt heute später an.
-g209|das|Formular|-e|Sie müssen dieses Formular ausfüllen.
-g210|das|Foto|-s|Darf ich ein Foto machen?
+g209|das|Formular|Formulare|Sie müssen dieses Formular ausfüllen.
+g210|das|Foto|Fotos|Darf ich ein Foto machen?
 g211||fragen||Er möchte Sie etwas fragen. Wann kommen Sie?
-g212|die|Frage|-n|Ich habe eine Frage.
+g212|die|Frage|Fragen|Ich habe eine Frage.
 g213|die|Frau|-en|Das ist Frau Becker. | Guten Tag, Frau Schmitt!
 g214||frei||Ist der Platz noch frei?
 g215|die|Freizeit||In meiner Freizeit spiele ich oft Fußball.
@@ -222,11 +222,11 @@ g220||frühstücken||Am Sonntag frühstücke ich gern im Bett.
 g221|das|Frühstück||Möchtest du ein Ei zum Frühstück?
 g222|die|Führung||Die Führung durch das Haus beginnt in drei Minuten.
 g223||für||Das ist für Sie. | Das ist der Schlüssel für die Haustür.
-g224|der|Fuß|-ü, e|Der linke Fuß tut mir weh.
+g224|der|Fuß|Füße|Der linke Fuß tut mir weh.
 g225|der|Fußball||Spielt ihr gerne Fußball?
 g226||G||
 g227|der|Garten||Wir haben leider keinen Garten.
-g228|der|Gast|-ä, e|Am Wochenende haben wir mehrere Gäste.
+g228|der|Gast|Gäste|Am Wochenende haben wir mehrere Gäste.
 g229||geben||Kannst du mir bitte deinen Kugelschreiber geben? | Es gibt keine Karten mehr.
 g230||geboren||Ich bin in Zagreb geboren.
 g231|das|Geburtsjahr||Das Geburtsjahr Ihres Sohnes, bitte?
@@ -242,19 +242,19 @@ g240|das|Gepäck||Wollen Sie Ihr Gepäck mitnehmen?
 g241||gerade||Da kommt er ja gerade.
 g242||geradeaus||Gehen Sie immer geradeaus!
 g243||gern(e)||Ich gehe gerne einkaufen.
-g244|das|Geschäft|-e|Die Geschäfte schließen um achtzehn Uhr dreißig.
+g244|das|Geschäft|Geschäfte|Die Geschäfte schließen um achtzehn Uhr dreißig.
 g245|das|Geschenk|-e|Danke für das schöne Geschenk.
 g246|die|Geschwister (pl.)||Ich habe leider keine Geschwister.
-g247|das|Gespräch|-e|Das Gespräch mit Frau Kunz ist um vierzehn Uhr.
+g247|das|Gespräch|Gespräche|Das Gespräch mit Frau Kunz ist um vierzehn Uhr.
 g248||gestern||Gestern war ich krank.
 g249||gestorben||Meine Frau ist gestern gestorben.
-g250|das|Getränk|-e|Mein Lieblingsgetränk ist Tomatensaft.
+g250|das|Getränk|Getränke|Mein Lieblingsgetränk ist Tomatensaft.
 g251|das|Gewicht||Bei dem Wort Gewicht schreibst du zweiundsechzig Kilo.
 g252||gewinnen||Wer gewinnt das Spiel?
-g253|das|Glas|-ä, er|Bitte noch ein Glas Wein! | Wir brauchen noch drei Gläser.
+g253|das|Glas|Gläser|Bitte noch ein Glas Wein! | Wir brauchen noch drei Gläser.
 g254||glauben||Sie können mir glauben, es ist so. | Ich glaube, er kommt gleich.
 g255||gleich||Das ist mir gleich. | Das ist der gleiche Preis.
-g256|das|Gleis|-e|Der ICE nach Berlin hält heute an Gleis zwölf.
+g256|das|Gleis|Gleise|Der ICE nach Berlin hält heute an Gleis zwölf.
 g257|das|Glück||Viel Glück!
 g258||glücklich||Meine Kinder sind glücklich verheiratet.
 g259|der|Glückwunsch||Herzlichen Glückwunsch zum Geburtstag.
@@ -266,13 +266,13 @@ g264|die|Größe||Haben Sie das auch in Größe vierzig?
 g265|die|Großeltern (pl.)||Meine Großeltern leben in Japan.
 g266|die|Großmutter||Meine Großmutter heißt Eva.
 g267|der|Großvater||Mein Großvater ist schon achtzig.
-g268|die|Gruppe|-n|Die erste Gruppe beginnt um sechzehn Uhr.
-g269|der|Gruß|-ü, e|Viele Grüße an Ihre Frau. | Mit freundlichen Grüßen
+g268|die|Gruppe|Gruppen|Die erste Gruppe beginnt um sechzehn Uhr.
+g269|der|Gruß|Grüße|Viele Grüße an Ihre Frau. | Mit freundlichen Grüßen
 g270||gültig||Der Pass ist nicht mehr gültig.
 g271||günstig||Dort gibt es günstige Angebote.
 g272||gut||Das finde ich gut. | Ich komme um 13 Uhr. – Gut!
 g273||H||
-g274|das|Haar|-e|Sie hat lange Haare.
+g274|das|Haar|Haare|Sie hat lange Haare.
 g275||haben||Ich habe ein neues Auto.
 g276|das|Hähnchen|-|Ein Hähnchen mit Pommes bitte!
 g277|die|Halbpension||Möchten Sie Vollpension oder Halbpension?
@@ -280,11 +280,11 @@ g278|die|Halle||Wir treffen uns in Halle B
 g279||hallo||Hallo Inge! Wie geht’s?
 g280||halten||Dieser Zug hält nicht in Rüdesheim.
 g281|die|Haltestelle||An der nächsten Haltestelle müssen Sie aussteigen.
-g282|die|Hand|-ä, e|Er gibt mir die Hand.
-g283|das|Handy|-s|In der Schule bitte die Handys ausmachen!
+g282|die|Hand|Hände|Er gibt mir die Hand.
+g283|das|Handy|Handys|In der Schule bitte die Handys ausmachen!
 g284|das|Haus|-ä, er|In welchem Haus wohnst du? | Ich gehe jetzt nach Hause.
 g285|die|Hausaufgabe|-n|Kannst du mir bei den Hausaufgaben helfen?
-g286|die|Hausfrau|-en/|
+g286|die|Hausfrau|Hausfrauen|
 g287|der|Hausmann||Die Hausfrau/der Hausmann wäscht, kocht und kauft | ein.
 g288|die|Heimat||Ich komme aus der Schweiz. Das ist meine Heimat.
 g289||heiraten||Meine Schwester heiratet einen Japaner.
@@ -292,26 +292,26 @@ g290||heißen||Ich heiße Charlotte Meier. | Wie heißt das auf Deutsch?
 g291||helfen||Können Sie mir helfen, bitte?
 g292||hell||Im Sommer ist es bis einundzwanzig Uhr hell.
 g293|der|Herd||In der neuen Küche fehlt noch der Herd.
-g294|der|Herr|-en|Guten Tag, Herr Sommer!
+g294|der|Herr|Herren|Guten Tag, Herr Sommer!
 g295||herzlich||Herzlichen Glückwunsch!
 g296||heute||Heute ist ein schöner Tag.
 g297||hier||Hier ist null sechs eins drei eins, fünf fünf drei zwei zwei eins, Pamela Linke.| Hier wohne ich.
 g298|die|Hilfe||Hilfe! Bitte helfen Sie mir! | Brauchen Sie meine Hilfe?
 g299||hinten||Die Tür zum Aussteigen ist hinten.
-g300|das|Hobby|-s|Meine Hobbys sind Wandern und Schwimmen.
+g300|das|Hobby|Hobbys|Meine Hobbys sind Wandern und Schwimmen.
 g301||hoch||Der Mount Everest ist achttausendachthundertachtzig Meter hoch.
 g302|die|Hochzeit||Zur dieser Hochzeit kommen mehr als fünfzig Gäste.
 g303||holen||Ich hole zwei Flaschen Wasser aus der Küche.
 g304||hören||Hör mal! Was ist das? | Ich habe das Lied schon mal gehört.
 g305|das|Hotel|-s|Im Urlaub sind wir in einem Hotel am Meer.
-g306|der|Hund|-e|Der Hund ist noch jung.
+g306|der|Hund|Hunde|Der Hund ist noch jung.
 g307|der|Hunger||Ich habe Hunger! Wann ist das Essen fertig?
 g308||I||
 g309||ich||Ich heiße Veronika.
 g310||ihr/ihm/ihn||Gib ihr/ihm bitte das Buch. | Ruf ihn bitte an.
 g311||immer||Frau Bast kommt immer zu spät.
 g312||in||Ich wohne in Wiesbaden. | Der Zug kommt in fünf Minuten.
-g313|die|Information|-en|Wenn Sie Fragen haben, gehen Sie zur Information. | Wir haben hier wichtige Informationen für Sie.
+g313|die|Information|Informationen|Wenn Sie Fragen haben, gehen Sie zur Information. | Wir haben hier wichtige Informationen für Sie.
 g314||international||Unser Deutschkurs ist international: Silvana kommt | aus Italien, Conchi aus Spanien, Yin aus China ...
 g315|das|Internet||Das findest du im Internet.
 g316||J||
@@ -319,16 +319,16 @@ g317||ja||Sind Sie Herr Watanabe? – Ja.
 g318|die|Jacke|-n|Zieh dir eine Jacke an. Es ist kalt.
 g319||jed-||Blumen kannst du in jedem Bahnhof kaufen.
 g320||jetzt||Jetzt machen wir eine Pause.
-g321|der|Job|-s|Jenny hat einen neuen Job bei der Post.
-g322|der|Jugendliche|-n|Viele Jugendliche kaufen gern ein.
+g321|der|Job|Jobs|Jenny hat einen neuen Job bei der Post.
+g322|der|Jugendliche|Jugendlichen|Viele Jugendliche kaufen gern ein.
 g323||jung||Claudia ist einundzwanzig. Was? Noch so jung?
 g324|der|Junge|-n|Ich habe zwei Kinder. Einen Jungen und ein Mädchen.
 g325||K||
 g326|der|Kaffee||Zum Frühstück trinke ich immer Kaffee.
 g327||kaputt||Das Glas war teuer. Es geht sehr leicht kaputt.
 g328|die|Karte|-n|Ich schreibe meinen Bekannten eine Karte aus dem | Urlaub.
-g329||(Kredit)-Karte|-n|Kann ich auch mit Karte (be-) zahlen?
-g330|die|Kartoffel|-n|Für Pommes frites braucht man Kartoffeln.
+g329||(Kredit)-Karte|Karten|Kann ich auch mit Karte (be-) zahlen?
+g330|die|Kartoffel|Kartoffeln|Für Pommes frites braucht man Kartoffeln.
 g331|die|Kasse||Zahlen Sie bitte an der Kasse.
 g332||kaufen||Tim kauft sich ein neues Auto.
 g333||kein||Es gibt keine Eintrittskarten mehr.
@@ -358,13 +358,13 @@ g356|der|Kugelschreiber||Hast du einen Kugelschreiber für mich?
 g357|der|Kühlschrank||Haben wir noch Milch? – Ja, im Kühlschrank.
 g358||kulturell||Ich bin kulturell interessiert. Ich gehe oft ins Museum.
 g359||sich kümmern||Jede Mutter kümmert sich um ihre kleinen Kinder.
-g360|der|Kunde|-n|Einen Moment, bitte. Ich habe eine Kundin.
+g360|der|Kunde|Kunden|Einen Moment, bitte. Ich habe eine Kundin.
 g361|der|Kurs|-e|Der Deutschkurs geht bis zum Sommer.
 g362||kurz||Ricardo hat kurzes Haar.
 g363||L||
 g364||lachen||Die Kinder lachen viel.
-g365|der|Laden|-ä|Im Buchladen können Sie Bücher kaufen.
-g366|das|Land|-ä, er|Italien ist ein schönes Land.
+g365|der|Laden|Läden|Im Buchladen können Sie Bücher kaufen.
+g366|das|Land|Länder|Italien ist ein schönes Land.
 g367||lang||Die Jeans ist zu lang.
 g368||lange||Wie lange fährt der Zug von Hamburg nach Berlin?
 g369||langsam||Könnten Sie bitte etwas langsamer sprechen?
@@ -389,12 +389,12 @@ g387||lieb-||Liebe Susanne, lieber Hans,
 g388||lieben||Ich liebe dich!
 g389||lieber||Sie fährt lieber mit der Bahn.
 g390||Lieblings-||Mein Lieblingsfilm ist „Schwarze Augen“.
-g391|das|Lied|-er|Welches ist dein Lieblingslied?
+g391|das|Lied|Lieder|Welches ist dein Lieblingslied?
 g392||liegen||Um neun Uhr liegt Judith noch im Bett. | Frankfurt liegt am Main.
 g393||links||Gehen Sie die nächste Straße links.
-g394|der|Lkw|-s|Dieser Lastkraftwagen ist sehr groß.
+g394|der|Lkw|Lkws|Dieser Lastkraftwagen ist sehr groß.
 g395|das|Lokal||In unserer Straße gibt es ein neues Lokal.
-g396|die|Lösung|-en|Die Lösung ist ganz einfach.
+g396|die|Lösung|Lösungen|Die Lösung ist ganz einfach.
 g397||lustig||Frau Mertens ist lustig. Sie lacht immer.
 g398||M||
 g399||machen||Was machst du heute Abend? | Ich muss jetzt das Essen machen.
@@ -402,12 +402,12 @@ g400|das|Mädchen|–|Familie Kurz bekommt ein Baby. – Junge oder Mädchen?
 g401||man||Hier darf man nicht rauchen.
 g402|der|Mann|-ä, er|Mein Mann arbeitet bei der Polizei.
 g403||männlich||Kreuzen Sie bitte an: „weiblich“ oder „männlich“.
-g404|die|Maschine|-n|Die Waschmaschine ist günstig.
+g404|die|Maschine|Maschinen|Die Waschmaschine ist günstig.
 g405|das|Meer||Wir machen Urlaub am Meer.
 g406||mehr||Dieses Auto kostet eintausend Euro mehr als das andere.
 g407||mein||Mein Vater ist Arzt.
 g408||meist-||Die meisten Norddeutschen sind sehr groß.
-g409|der|Mensch|-en|Die Menschen sind hier anders als bei uns.
+g409|der|Mensch|Menschen|Die Menschen sind hier anders als bei uns.
 g410||mieten||Ich möchte ein Auto mieten.
 g411|die|Miete||Die Miete für diese Wohnung ist sechshundert Euro.
 g412|die|Milch||Die Milch steht im Kühlschrank.
@@ -430,7 +430,7 @@ g428|die|Mutter|-ü|Frau Berghäuser ist die Mutter von Michaela.
 g429||N||
 g430||nach||Ich gehe jetzt nach Hause. | Ich fliege nach München.
 g431||nächst-||Sehen wir uns nächste Woche?
-g432|der|Name|-n|Mein Name ist Thomas Schmidt. | Mein Vorname ist Thomas; Schmidt ist der Familienname.
+g432|der|Name|Namen|Mein Name ist Thomas Schmidt. | Mein Vorname ist Thomas; Schmidt ist der Familienname.
 g433||nehmen||Heute gibt es Hähnchen. Das nehme ich. | Ich nehme den Bus.
 g434||nein||Fährst du auch nach München? – Nein, ich habe keine | Zeit.
 g435||neu||Ich bin der neue Kollege. | Wir haben eine neue Wohnung.
@@ -439,7 +439,7 @@ g437||nichts||Das macht nichts. | Hier kaufe ich nichts. Der Laden gefällt mir 
 g438||nie||Er kommt nie pünktlich.
 g439||noch||Vielleicht kommt er noch. | Wir warten noch fünf Minuten.
 g440||normal||Fünfundsiebzig Kilo. Sein Gewicht ist normal.
-g441|die|Nummer|-n|Sie haben Zimmer Nummer zwölf. | Welche Hausnummer haben Sie?
+g441|die|Nummer|Nummern|Sie haben Zimmer Nummer zwölf. | Welche Hausnummer haben Sie?
 g442||nur||Ich möchte nur ein Glas Wasser.
 g443||O||
 g444||oben||Ich wohne oben.
@@ -450,20 +450,20 @@ g448||geöffnet||Der Laden ist samstags bis sechzehn Uhr geöffnet.
 g449||oft||Petra treffe ich oft.
 g450||ohne||Ohne Geld kann er nichts kaufen.
 g451|das|Öl||Den Salat machen wir ohne Öl.
-g452|die|Oma|-s|Meine Oma ist schon tot.
-g453|der|Opa|-s|Mein Opa heißt Hans.
+g452|die|Oma|Omas|Meine Oma ist schon tot.
+g453|der|Opa|Opas|Mein Opa heißt Hans.
 g454|die|Ordnung||Das ist in Ordnung.
-g455|der|Ort|-e|Der Ort liegt am Meer.
+g455|der|Ort|Orte|Der Ort liegt am Meer.
 g456||P||
 g457|das|Papier||Hier sind Papier und Bleistift.
 g458|die|Papiere (pl.)||Haben Sie Ihre Papiere dabei?
-g459|der|Partner|-/|
-g460|die|Partnerin|-nen|Sie ist meine Partnerin.
+g459|der|Partner|Partner|
+g460|die|Partnerin|Partnerinnen|Sie ist meine Partnerin.
 g461|die|Party||Heute Abend machen wir eine Party.
 g462|der|Pass|-ä, e|Im Hotel brauchst du deinen Pass.
-g463|die|Pause|-n|Von zwölf bis zwölf Uhr dreißig haben wir Mittagspause.
-g464|der|Plan|-ä, e|Ich kaufe mir einen Stadtplan.
-g465|der|Platz|-ä, e|Tut mir leid, der Platz ist besetzt. | Bitte nehmen Sie Platz!
+g463|die|Pause|Pausen|Von zwölf bis zwölf Uhr dreißig haben wir Mittagspause.
+g464|der|Plan|Pläne|Ich kaufe mir einen Stadtplan.
+g465|der|Platz|Plätze|Tut mir leid, der Platz ist besetzt. | Bitte nehmen Sie Platz!
 g466|die|Polizei||Holen Sie die Polizei!
 g467|die|Pommes frites (pl.)||Die Kinder essen Hähnchen mit Pommes frites.
 g468|die|Post||Wo ist die Post, bitte? | Ist Post da?
@@ -471,14 +471,14 @@ g469|die|Postleitzahl||Wie ist Ihre Postleitzahl?
 g470|das|Praktikum||Ich mache ein Praktikum bei Siemens.
 g471|die|Praxis||Die Praxis ist ab acht Uhr geöffnet.
 g472|der|Preis|-e|Die Preise sind hoch.
-g473|das|Problem|-e|Mein Problem ist die Sprache.
-g474|der|Prospekt|-e|Bitte schicken Sie mir einen Prospekt von Ihrem Hotel.
+g473|das|Problem|Probleme|Mein Problem ist die Sprache.
+g474|der|Prospekt|Prospekte|Bitte schicken Sie mir einen Prospekt von Ihrem Hotel.
 g475|die|Prüfung||Die Prüfung ist am Montag um 8.00 Uhr.
 g476||pünktlich||Der Bus fährt pünktlich um acht Uhr. | Herr Müller ist immer pünktlich.
 g477||R||
 g478||Rad fahren||Das Kind kann schon Rad fahren.
 g479||rauchen||Ich rauche nicht.
-g480|der|Raum|-ä, e|Der Unterricht ist in Raum dreihundertzweiunddreißig.
+g480|der|Raum|Räume|Der Unterricht ist in Raum dreihundertzweiunddreißig.
 g481|die|Rechnung|-en|Die Rechnung, bitte.
 g482||rechts||Die Schillerstraße ist hier rechts.
 g483||regnen||Heute regnet es.
@@ -486,7 +486,7 @@ g484|der|Regen||Bei diesem Regen gehe ich nicht raus.
 g485|der|Reis||Ich esse gern Reis.
 g486||reisen||Ich reise gern.
 g487|die|Reise||Wir machen eine Reise nach Österreich.
-g488|das|Reisebüro|-s|Mein Mann arbeitet im Reisebüro.
+g488|das|Reisebüro|Reisebüros|Mein Mann arbeitet im Reisebüro.
 g489|der|Reiseführer||Ich kaufe mir einen Reiseführer von Berlin. | Unser Reiseführer heißt Peter.
 g490||reparieren||Er hat das Fahrrad repariert.
 g491|die|Reparatur||Die Reparatur ist sehr teuer.
@@ -500,12 +500,12 @@ g498|der|Saft||Möchtest du einen Apfelsaft?
 g499||sagen||Sag mal, wie geht es dir denn?
 g500|der|Salat||Wie schmeckt dir der Salat?
 g501|das|Salz||Herr Ober, kann ich bitte Salz haben?
-g502||Satz|-ä, e|Dieser Satz ist sehr einfach.
+g502||Satz|Sätze|Dieser Satz ist sehr einfach.
 g503|die|S-Bahn||Ich nehme lieber die S-Bahn.
 g504|der|Schalter||Gehen Sie bitte zum Schalter drei!
 g505||scheinen||Die Sonne scheint.
 g506||schicken||Bitte schicken Sie mir eine E-Mail.
-g507|das|Schild|-er|Haben Sie nicht das Schild gesehen?
+g507|das|Schild|Schilder|Haben Sie nicht das Schild gesehen?
 g508|der|Schinken|–|Ich möchte gern ein Schinkenbrot.
 g509||schlafen||Ich schlafe meistens acht Stunden.
 g510||schlecht||Mir ist schlecht! | Sie sehen schlecht aus.
@@ -517,7 +517,7 @@ g515||schmecken||Schmeckt das gut?
 g516||schnell||Er fährt schnell.
 g517||schon||Ist das Essen schon fertig?
 g518||schön||Schönen Urlaub! | Das ist sehr schön.
-g519|der|Schrank|-ä, e|Die Gläser stehen im Schrank.
+g519|der|Schrank|Schränke|Die Gläser stehen im Schrank.
 g520||schreiben||Er schreibt jeden Tag fünfzig E-Mails.
 g521|der|Schuh|-e|Zieh die Schuhe aus!
 g522|die|Schule||Meine Tochter geht schon in die Schule. | Die Schule ist gleich hier um die Ecke.
@@ -528,7 +528,7 @@ g526||schwimmen||Ich schwimme jeden Tag einen Kilometer.
 g527|das|Schwimmbad||Kommst du mit ins Schwimmbad?
 g528|der|See||Komm, wir fahren zum Starnberger See.
 g529||sehen||Ich kann dich nicht sehen. | Ich habe diesen Jungen schon einmal gesehen.
-g530|die|Sehenswürdigkeit|-en|Welche Sehenswürdigkeiten gibt es in Frankfurt?
+g530|die|Sehenswürdigkeit|Sehenswürdigkeiten|Welche Sehenswürdigkeiten gibt es in Frankfurt?
 g531||sehr||Danke sehr! | Das ist sehr schwer.
 g532||sein||Herr Müller ist in seinem Zimmer. | Mir ist kalt.
 g533||an sein||Das Licht ist noch an.
@@ -544,7 +544,7 @@ g542||sitzen||Wo sitzen Sie?
 g543||so||Sie müssen das so machen! | Fahren Sie bitte nicht so schnell!
 g544|das|Sofa||Das Sofa ist neu.
 g545||sofort||Bitte antworten Sie sofort.
-g546|der|Sohn|-ö, e|Das ist Hans, mein Sohn.
+g546|der|Sohn|Söhne|Das ist Hans, mein Sohn.
 g547||sollen||Soll ich kommen? | Was soll ich mitbringen?
 g548|die|Sonne||Die Sonne scheint.
 g549||spät||Es ist schon spät, ich muss gehen.
@@ -556,7 +556,7 @@ g554|die|Sprache|-n|Welche Sprachen sprichst du?
 g555||sprechen||Kann ich (mit) Herrn Klein sprechen?
 g556|die|Stadt|-ä, e|Heidelberg ist eine alte Stadt.
 g557||stehen||Ich glaube es nicht, aber es steht in der Zeitung. | Der Bus steht schon an der Haltestelle.
-g558|die|Stelle|-n|Ich habe eine neue Stelle.
+g558|die|Stelle|Stellen|Ich habe eine neue Stelle.
 g559||stellen||Stell die Tasche rechts in die Ecke!
 g560|der|Stock||Unsere Wohnung liegt im ersten Stock.
 g561|die|Straße|-n|In welcher Straße wohnen Sie?
@@ -568,25 +568,25 @@ g566|die|Stunde|-n|Ich bin in einer Stunde zurück.
 g567||suchen||Suchst du etwas?
 g568||T||
 g569||tanzen||Tanzen Sie gern?
-g570|die|Tasche|-n|Ich habe die Schlüssel in der Tasche.
-g571|das|Taxi|-s|Es gibt heute keinen Bus mehr. Er fährt mit dem Taxi.
+g570|die|Tasche|Taschen|Ich habe die Schlüssel in der Tasche.
+g571|das|Taxi|Taxis|Es gibt heute keinen Bus mehr. Er fährt mit dem Taxi.
 g572|der|Tee||Ich trinke morgens immer Tee.
-g573|der|Teil|-e|Lies bitte auch den zweiten Teil.
+g573|der|Teil|Teile|Lies bitte auch den zweiten Teil.
 g574||telefonieren||Darf ich mal telefonieren?
 g575|das|Telefon||Haben Sie Telefon?
-g576|der|Termin|-e|Am besten machen wir sofort einen Termin.
+g576|der|Termin|Termine|Am besten machen wir sofort einen Termin.
 g577|der|Test||Der Test war einfach.
 g578||teuer||Das ist mir zu teuer.
-g579|der|Text|-e|Lesen Sie bitte diesen Text.
+g579|der|Text|Texte|Lesen Sie bitte diesen Text.
 g580|das|Thema||Wir sprechen heute über das Thema „Essen und | Trinken“.
-g581|das|Ticket|-s|Wie viel kostet das Ticket?
+g581|das|Ticket|Tickets|Wie viel kostet das Ticket?
 g582|der|Tisch|-e|Die Fotos liegen auf dem Tisch.
-g583|die|Tochter|-ö|Das ist meine Tochter Katharina.
-g584|die|Toilette|-en|Wo ist die Toilette, bitte?
-g585|die|Tomate|-n|Die Tomate ist noch grün.
+g583|die|Tochter|Töchter|Das ist meine Tochter Katharina.
+g584|die|Toilette|Toiletten|Wo ist die Toilette, bitte?
+g585|die|Tomate|Tomaten|Die Tomate ist noch grün.
 g586||tot||Sein Vater ist schon lange tot.
 g587||(sich) treffen||Ich treffe in der Stadt einen Kollegen. | Wir treffen uns immer freitags.
-g588|die|Treppe|-n|Die Toilette? Die Treppe hoch und dann links.
+g588|die|Treppe|Treppen|Die Toilette? Die Treppe hoch und dann links.
 g589||trinken||Möchtest du etwas trinken?
 g590||tschüss||Junge Leute sagen meistens „tschüss!“ und nicht | „auf Wiedersehen“.
 g591||tun||Ich habe noch etwas zu tun. | Was tut Ihr Mann?
@@ -616,12 +616,12 @@ g614|der|Verkäufer|–|Meine Mutter ist Verkäuferin im Kaufhaus.
 g615||vermieten||Die Wohnung ist schon vermietet.
 g616|der|Vermieter||Unser Vermieter heißt Huber. Er wohnt auch hier.
 g617||verstehen||Können Sie mich verstehen?
-g618|der|Verwandte|-n|Peter besucht seine Verwandten in Polen.
+g618|der|Verwandte|Verwandten|Peter besucht seine Verwandten in Polen.
 g619||viel||Hier regnet es viel.
 g620||vielleicht||Ich komme vielleicht mit dem Bus.
 g621||von||Das Auto von Felix ist kaputt. | Er kommt gerade von Köln/von zu Hause.
 g622||vor||Der Termin war vor einer Stunde. | Das Auto steht vor der Tür.
-g623|der|Vorname|-n|Ich heiße Müller, mein Vorname ist Eva.
+g623|der|Vorname|Vornamen|Ich heiße Müller, mein Vorname ist Eva.
 g624|die|Vorsicht||Vorsicht! Da kommt ein Auto.
 g625||(sich) vorstellen||Wir wollen uns kennenlernen. Können Sie sich bitte | vorstellen?
 g626|die|Vorwahl||Wie ist die Vorwahl von München?
@@ -668,7 +668,7 @@ g666||zahlen||Zahlen, bitte!
 g667|die|Zeit||Ich habe heute keine Zeit.
 g668||zurzeit||Zurzeit habe ich sehr viel zu tun.
 g669|die|Zeitung|-en|Ich lese gern Zeitung.
-g670|die|Zigarette|-n|Wie teuer sind die Zigaretten?
+g670|die|Zigarette|Zigaretten|Wie teuer sind die Zigaretten?
 g671|das|Zimmer|–|Das Zimmer ist groß. | Öffne im Schlafzimmer das Fenster, bitte!
 g672|der|Zoll||Wir müssen noch durch den Zoll.
 g673||zu||Der Bus fährt zum Bahnhof. | Ich gehe zu Fuß.
@@ -679,9 +679,9 @@ g677||zusammen||Sollen wir zusammen essen gehen? | Das macht zusammen 2 Euro 80.
 g678||zwischen||Heidelberg liegt zwischen Frankfurt und Stuttgart. | Zwischen 8 und 10 Uhr bin ich zu Hause.
 g700||aber||Ich bin müde, aber ich arbeite.
 g701||dass||Ich denke, dass es gut ist.
-g702|das|Jahr|-e|Ich lerne seit einem Jahr Deutsch.
+g702|das|Jahr|Jahre|Ich lerne seit einem Jahr Deutsch.
 g703||alt||Wie alt bist du?
-g704|der|Monat|-e|Der Kurs dauert einen Monat.
+g704|der|Monat|Monate|Der Kurs dauert einen Monat.
 g705|der|Januar||Im Januar beginnt der Kurs.
 g706|der|Februar||Im Februar ist die Prüfung.
 g707|der|März||Im März wird es warm.
@@ -698,18 +698,18 @@ g717|der|Frühling||Im Frühling sind die Blumen schön.
 g718|der|Sommer||Im Sommer ist es heiß.
 g719|der|Herbst||Im Herbst regnet es viel.
 g720|der|Winter||Im Winter ist es kalt.
-g721|die|Sekunde|-n|Warte eine Sekunde, bitte.
+g721|die|Sekunde|Sekunden|Warte eine Sekunde, bitte.
 g722||an||Das Bild hängt an der Wand.
 g723||gesund||Obst ist gesund.
-g724|die|Tablette|-n|Nehmen Sie eine Tablette am Tag.
+g724|die|Tablette|Tabletten|Nehmen Sie eine Tablette am Tag.
 g725||reservieren||Ich möchte ein Zimmer reservieren.
 g726||anprobieren||Kann ich die Jacke anprobieren?
 g727||passen||Die Schuhe passen mir gut.
-g728|das|Angebot|-e|Heute ist das im Angebot.
+g728|das|Angebot|Angebote|Heute ist das im Angebot.
 g729||umsteigen||Sie müssen in Berlin umsteigen.
-g730|der|Kellner|-|Der Kellner bringt die Rechnung.
-g731|der|Schmerz|-en|Ich habe starke Schmerzen.
-g732|die|Bewerbung|-en|Ich schreibe eine Bewerbung.
+g730|der|Kellner|Kellner|Der Kellner bringt die Rechnung.
+g731|der|Schmerz|Schmerzen|Ich habe starke Schmerzen.
+g732|die|Bewerbung|Bewerbungen|Ich schreibe eine Bewerbung.
 g733||Guten Morgen||Guten Morgen, Frau Klein!
 g734||Guten Tag||Guten Tag, ich heiße Waleed.
 g735||Guten Abend||Guten Abend, kommen Sie rein.
@@ -742,6 +742,6 @@ g761||zweiunddreißig||Das Zimmer ist Nummer zweiunddreißig.
 g762||erste||Das ist der erste Tag.
 g763||zweite||Die zweite Stunde ist Deutsch.
 g764||dritte||Das ist das dritte Zimmer.
-g765|der|Dienstag|-e|Am Dienstag habe ich einen Termin.
-g766|der|Mittwoch|-e|Am Mittwoch ist der Kurs.
-g767|der|Donnerstag|-e|Am Donnerstag arbeite ich nicht.
+g765|der|Dienstag|Dienstage|Am Dienstag habe ich einen Termin.
+g766|der|Mittwoch|Mittwoche|Am Mittwoch ist der Kurs.
+g767|der|Donnerstag|Donnerstage|Am Donnerstag arbeite ich nicht.
