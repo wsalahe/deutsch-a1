@@ -33,6 +33,7 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import com.wsalahe.deutscha1.BuildConfig
 import com.wsalahe.deutscha1.data.ContentRepo
 import com.wsalahe.deutscha1.data.ExamQuestion
 import com.wsalahe.deutscha1.data.ProgressStore
@@ -44,11 +45,13 @@ import kotlinx.coroutines.delay
 
 private data class MockPart(val index: Int, val name: String, val minutes: Int)
 
+private fun partMinutes(real: Int): Int = if (BuildConfig.SHORT_CLOCK) 2 else real
+
 private val mockParts = listOf(
-    MockPart(0, "قراءة", 25),
-    MockPart(1, "سماع", 20),
-    MockPart(2, "كتابة", 20),
-    MockPart(3, "كلام", 15)
+    MockPart(0, "قراءة", partMinutes(25)),
+    MockPart(1, "سماع", partMinutes(20)),
+    MockPart(2, "كتابة", partMinutes(20)),
+    MockPart(3, "كلام", partMinutes(15))
 )
 
 @Composable
