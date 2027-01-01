@@ -180,11 +180,14 @@ jobs:
             sleep 1
             adb shell input keyevent 111 || true
             sleep 1
-            adb shell input swipe 500 600 500 150 || true
-            sleep 1
-            adb shell input swipe 500 600 500 150 || true
-            sleep 1
+            adb shell input swipe 540 1400 540 400 400 || true
+            sleep 2
+            adb shell input swipe 540 1400 540 400 400 || true
+            sleep 2
+            python3 ci/tap.py texts || true
             python3 ci/tap.py tap "صحح" || true
+            sleep 2
+            python3 ci/tap.py texts || true
             sleep 2
             bash ci/shot.sh 18b-writing-score
             adb shell am force-stop com.wsalahe.deutscha1
