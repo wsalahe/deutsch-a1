@@ -170,6 +170,8 @@ jobs:
             sleep 2
             python3 ci/tap.py tap "امتحان المستوى" || true
             sleep 2
+            python3 ci/tap.py tap "تدريب" || true
+            sleep 2
             python3 ci/tap.py tap "كتابة" || true
             sleep 2
             bash ci/shot.sh 17-exam-writing
