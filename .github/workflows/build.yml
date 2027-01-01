@@ -180,7 +180,9 @@ jobs:
             sleep 1
             adb shell input keyevent 111 || true
             sleep 1
-            adb shell input swipe 500 500 500 200 || true
+            adb shell input swipe 500 600 500 150 || true
+            sleep 1
+            adb shell input swipe 500 600 500 150 || true
             sleep 1
             python3 ci/tap.py tap "صحح" || true
             sleep 2
