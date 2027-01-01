@@ -608,6 +608,35 @@ private fun ExamSummary(store: ProgressStore, onBack: () -> Unit) {
         Muted(text = "زي جوته: أربع أقسام، كل قسم 25، والمجموع 100. النجاح 60 من 100 مع إنك تعمل الأربع أقسام.")
         Spacer(Modifier.height(12.dp))
 
+        Column(
+            modifier = Modifier
+                .fillMaxWidth()
+                .clip(RoundedCornerShape(16.dp))
+                .background(colors.card)
+                .padding(14.dp)
+        ) {
+            Text(text = "المجموع: " + total + " من 100", fontSize = 20.sp, fontWeight = FontWeight.Bold)
+            Spacer(Modifier.height(6.dp))
+            val msg = when {
+                taken < 4 -> "لسه فاضل " + (4 - taken) + " أقسام. المطلوب 60 من 100."
+                passed -> "عدّيت: " + total + " من 100."
+                else -> "ناقصك " + (60 - total) + " درجة عشان تعدّي."
+            }
+            Text(
+                text = msg,
+                fontSize = 14.sp,
+                fontWeight = FontWeight.SemiBold,
+                color = when {
+                    taken < 4 -> colors.muted
+                    passed -> colors.good
+                    else -> colors.die
+                }
+            )
+            Spacer(Modifier.height(6.dp))
+            Muted(text = "لو قسم جاب قليل، قسم تاني بيغطيه: المهم المجموع 60.", size = 11)
+        }
+
+        Spacer(Modifier.height(12.dp))
         for (i in summarySections.indices) {
             SummaryRow(name = summarySections[i], pts = scores[i])
             Spacer(Modifier.height(8.dp))
@@ -656,33 +685,6 @@ private fun ExamSummary(store: ProgressStore, onBack: () -> Unit) {
         }
 
         Spacer(Modifier.height(12.dp))
-        Column(
-            modifier = Modifier
-                .fillMaxWidth()
-                .clip(RoundedCornerShape(16.dp))
-                .background(colors.card)
-                .padding(14.dp)
-        ) {
-            Text(text = "المجموع: " + total + " من 100", fontSize = 20.sp, fontWeight = FontWeight.Bold)
-            Spacer(Modifier.height(6.dp))
-            val msg = when {
-                taken < 4 -> "لسه فاضل " + (4 - taken) + " أقسام. المطلوب 60 من 100."
-                passed -> "عدّيت: " + total + " من 100."
-                else -> "ناقصك " + (60 - total) + " درجة عشان تعدّي."
-            }
-            Text(
-                text = msg,
-                fontSize = 14.sp,
-                fontWeight = FontWeight.SemiBold,
-                color = when {
-                    taken < 4 -> colors.muted
-                    passed -> colors.good
-                    else -> colors.die
-                }
-            )
-            Spacer(Modifier.height(6.dp))
-            Muted(text = "لو قسم جاب قليل، قسم تاني بيغطيه: المهم المجموع 60.", size = 11)
-        }
     }
 }
 
