@@ -67,6 +67,23 @@ def main():
             sys.exit(1)
         subprocess.run(['adb', 'shell', 'input', 'tap', str(best[2]), str(best[3])], check=True)
         print('tapped option at', best[2], best[3])
+    elif cmd == 'tap-edit':
+        best = None
+        for node in root.iter('node'):
+            cls = node.get('class') or ''
+            if 'EditText' not in cls:
+                continue
+            nums = re.findall(r'-?\d+', node.get('bounds') or '')
+            if len(nums) < 4:
+                continue
+            x1, y1, x2, y2 = map(int, nums[:4])
+            if best is None or y1 < best[0]:
+                best = (y1, (x1 + x2) // 2, (y1 + y2) // 2)
+        if best is None:
+            print('no edit field found')
+            sys.exit(1)
+        subprocess.run(['adb', 'shell', 'input', 'tap', str(best[1]), str(best[2])], check=True)
+        print('tapped edit field at', best[1], best[2])
     elif cmd == 'texts':
         for node in root.iter('node'):
             t = node.get('text')

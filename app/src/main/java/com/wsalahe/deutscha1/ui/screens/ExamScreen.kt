@@ -14,6 +14,7 @@ import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.OutlinedTextField
@@ -46,6 +47,12 @@ private val sections = listOf("قراءة", "سماع", "كتابة", "كلام"
 fun ExamScreen(repo: ContentRepo, store: ProgressStore, play: (String, String, Boolean) -> Unit) {
     val colors = LocalAppColors.current
     var section by remember { mutableStateOf(0) }
+    var showSummary by remember { mutableStateOf(false) }
+
+    if (showSummary) {
+        ExamSummary(store = store, onBack = { showSummary = false })
+        return
+    }
 
     Column(modifier = Modifier.fillMaxSize()) {
         Row(
@@ -75,17 +82,29 @@ fun ExamScreen(repo: ContentRepo, store: ProgressStore, play: (String, String, B
             }
         }
 
-        Box(modifier = Modifier.fillMaxWidth().padding(horizontal = 16.dp)) {
-            Column {
-                Muted(text = "زي جوته: كل قسم 25 درجة", size = 11)
-                Muted(text = "النجاح 15 في كل قسم، يعني 60 من 100", size = 11)
+        Row(
+            modifier = Modifier.fillMaxWidth().padding(horizontal = 16.dp),
+            verticalAlignment = Alignment.CenterVertically
+        ) {
+            Column(modifier = Modifier.weight(1f)) {
+                Muted(text = "زي جوته: كل قسم 25 درجة، والمجموع 100", size = 11)
+                Muted(text = "النجاح 60 من 100، ولازم تعمل الأربع أقسام", size = 11)
+            }
+            Box(
+                modifier = Modifier
+                    .clip(RoundedCornerShape(10.dp))
+                    .background(colors.cardAlt)
+                    .clickable { showSummary = true }
+                    .padding(horizontal = 10.dp, vertical = 6.dp)
+            ) {
+                Text(text = "الامتحان كامل", fontSize = 11.sp, color = colors.der, fontWeight = FontWeight.SemiBold)
             }
         }
         Spacer(Modifier.height(6.dp))
         when (section) {
-            0 -> QuizSection("قراءة", repo.exam.reading, play, store, reading = true)
-            1 -> QuizSection("سماع", repo.exam.listening, play, store, reading = false)
-            2 -> WritingSection(repo, play)
+            0 -> QuizSection("قراءة", repo.exam.reading, play, store, reading = true, sectionIndex = 0, onShowSummary = { showSummary = true })
+            1 -> QuizSection("سماع", repo.exam.listening, play, store, reading = false, sectionIndex = 1, onShowSummary = { showSummary = true })
+            2 -> WritingSection(repo, play, store)
             else -> SpeakingSection(repo, play)
         }
     }
@@ -97,7 +116,9 @@ private fun QuizSection(
     questions: List<ExamQuestion>,
     play: (String, String, Boolean) -> Unit,
     store: ProgressStore,
-    reading: Boolean
+    reading: Boolean,
+    sectionIndex: Int,
+    onShowSummary: () -> Unit
 ) {
     val colors = LocalAppColors.current
     var index by remember { mutableStateOf(0) }
@@ -125,11 +146,13 @@ private fun QuizSection(
             Muted(text = points.toString() + " من 25 في القسم ده")
             Spacer(Modifier.height(4.dp))
             Text(
-                text = if (passed) "عدّيت القسم ده (المطلوب 15 من 25)" else "مش عدّيت: المطلوب 15 من 25",
+                text = if (passed) "قسم كويس" else "تحت النص، محتاج شغل",
                 fontSize = 13.sp,
                 fontWeight = FontWeight.SemiBold,
                 color = if (passed) colors.good else colors.die
             )
+            Spacer(Modifier.height(4.dp))
+            Muted(text = "القاعدة: المجموع 60 من 100، مفيش حد أدنى لكل قسم لوحده")
             Spacer(Modifier.height(16.dp))
             Box(
                 modifier = Modifier
@@ -144,6 +167,16 @@ private fun QuizSection(
                     .padding(horizontal = 24.dp, vertical = 12.dp)
             ) {
                 Text(text = "أعد القسم", color = Color.White, fontWeight = FontWeight.SemiBold)
+            }
+            Spacer(Modifier.height(10.dp))
+            Box(
+                modifier = Modifier
+                    .clip(RoundedCornerShape(12.dp))
+                    .background(colors.cardAlt)
+                    .clickable(onClick = onShowSummary)
+                    .padding(horizontal = 18.dp, vertical = 10.dp)
+            ) {
+                Text(text = "شوف الامتحان كامل", fontSize = 13.sp)
             }
         }
         return
@@ -248,7 +281,7 @@ private fun QuizSection(
                         .clickable {
                             if (index + 1 >= questions.size) {
                                 finished = true
-                                store.recordExam(correct * 25 / questions.size * 4)
+                                store.recordSection(sectionIndex, correct * 25 / questions.size)
                             } else {
                                 index++
                                 chosen = -1
@@ -269,9 +302,10 @@ private fun QuizSection(
 }
 
 @Composable
-private fun WritingSection(repo: ContentRepo, play: (String, String, Boolean) -> Unit) {
+private fun WritingSection(repo: ContentRepo, play: (String, String, Boolean) -> Unit, store: ProgressStore) {
     val colors = LocalAppColors.current
     var openIndex by remember { mutableStateOf(-1) }
+    var taskRatios by remember { mutableStateOf(mapOf<Int, Int>()) }
     var answer by remember { mutableStateOf("") }
     var formAnswers by remember { mutableStateOf(listOf<String>()) }
     var checked by remember { mutableStateOf(false) }
@@ -286,6 +320,7 @@ private fun WritingSection(repo: ContentRepo, play: (String, String, Boolean) ->
             item {
                 Column {
                     Text(text = "الكتابة", fontSize = 20.sp, fontWeight = FontWeight.Bold)
+                    Muted(text = "زي الامتحان: مهمتين بس — استمارة تسجيل ورسالة قصيرة")
                     Muted(text = "اكتب على الموبايل، والتطبيق يقولك العناصر الناقصة، وبعدين يوريك نموذج إجابة")
                 }
             }
@@ -384,7 +419,25 @@ private fun WritingSection(repo: ContentRepo, play: (String, String, Boolean) ->
                     .weight(1f)
                     .clip(RoundedCornerShape(12.dp))
                     .background(colors.der)
-                    .clickable { checked = true }
+                    .clickable {
+                        checked = true
+                        val correctCount: Int
+                        val totalCount: Int
+                        if (task.fields.isNotEmpty()) {
+                            totalCount = task.fields.size
+                            correctCount = task.fields.count { f ->
+                                f.keywords.all { formAnswers.getOrElse(task.fields.indexOf(f)) { "" }.contains(it, ignoreCase = true) }
+                            }
+                        } else {
+                            totalCount = task.elements.size
+                            correctCount = task.elements.count { e ->
+                                e.keywords.any { answer.contains(it, ignoreCase = true) }
+                            }
+                        }
+                        val ratio = if (totalCount == 0) 0 else correctCount * 100 / totalCount
+                        taskRatios = taskRatios + (openIndex to ratio)
+                        store.recordSection(2, writingPoints(taskRatios))
+                    }
                     .padding(vertical = 12.dp),
                 contentAlignment = Alignment.Center
             ) {
@@ -401,6 +454,10 @@ private fun WritingSection(repo: ContentRepo, play: (String, String, Boolean) ->
             ) {
                 Text(text = "نموذج الإجابة", fontSize = 13.sp)
             }
+        }
+        if (checked) {
+            Spacer(Modifier.height(8.dp))
+            Muted(text = "نقطتك في القسم: " + writingPoints(taskRatios) + " من 25 (من المهام اللي عملتها)")
         }
         Spacer(Modifier.height(12.dp))
         if (checked && task.fields.isEmpty()) {
@@ -506,5 +563,159 @@ private fun SpeakingSection(repo: ContentRepo, play: (String, String, Boolean) -
                 LtrText(text = item.model, size = 13, color = colors.muted, maxLines = 6)
             }
         }
+    }
+}
+
+private fun writingPoints(ratios: Map<Int, Int>): Int {
+    if (ratios.isEmpty()) return 0
+    val avg = ratios.values.sum() / ratios.size
+    return avg * 25 / 100
+}
+
+private val summarySections = listOf("قراءة", "سماع", "كتابة")
+
+@Composable
+private fun ExamSummary(store: ProgressStore, onBack: () -> Unit) {
+    val colors = LocalAppColors.current
+    val scores = (0..2).map { store.examSections[it] ?: -1 }
+    val speaking = store.examSpeaking
+    val taken = scores.count { it >= 0 } + if (speaking >= 0) 1 else 0
+    val total = scores.filter { it >= 0 }.sum() + if (speaking >= 0) speaking else 0
+    val passed = taken == 4 && total >= 60
+
+    Column(
+        modifier = Modifier
+            .fillMaxSize()
+            .verticalScroll(rememberScrollState())
+            .padding(16.dp)
+    ) {
+        Row(verticalAlignment = Alignment.CenterVertically) {
+            Text(text = "الامتحان كامل", fontSize = 20.sp, fontWeight = FontWeight.Bold)
+            Spacer(Modifier.weight(1f))
+            Box(
+                modifier = Modifier
+                    .clip(RoundedCornerShape(10.dp))
+                    .background(colors.cardAlt)
+                    .clickable(onClick = onBack)
+                    .padding(horizontal = 12.dp, vertical = 6.dp)
+            ) {
+                Text(text = "رجوع", fontSize = 12.sp)
+            }
+        }
+        Spacer(Modifier.height(6.dp))
+        Muted(text = "زي جوته: أربع أقسام، كل قسم 25، والمجموع 100. النجاح 60 من 100 مع إنك تعمل الأربع أقسام.")
+        Spacer(Modifier.height(12.dp))
+
+        for (i in summarySections.indices) {
+            SummaryRow(name = summarySections[i], pts = scores[i])
+            Spacer(Modifier.height(8.dp))
+        }
+
+        Column(
+            modifier = Modifier
+                .fillMaxWidth()
+                .clip(RoundedCornerShape(16.dp))
+                .background(colors.card)
+                .padding(14.dp)
+        ) {
+            Row(verticalAlignment = Alignment.CenterVertically) {
+                Text(text = "كلام", fontSize = 15.sp, fontWeight = FontWeight.SemiBold)
+                Spacer(Modifier.weight(1f))
+                Text(
+                    text = if (speaking >= 0) speaking.toString() + " من 25" else "لسه",
+                    fontSize = 13.sp,
+                    color = colors.muted
+                )
+            }
+            Spacer(Modifier.height(6.dp))
+            Muted(text = "الكلام مش بيتصحح تلقائي. اسمع النموذج وقيّم نفسك:", size = 11)
+            Spacer(Modifier.height(6.dp))
+            Row(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+                for (v in listOf(0, 5, 10, 15, 20, 25)) {
+                    val sel = speaking == v
+                    Box(
+                        modifier = Modifier
+                            .weight(1f)
+                            .clip(RoundedCornerShape(8.dp))
+                            .background(if (sel) colors.der.copy(alpha = 0.18f) else colors.cardAlt)
+                            .clickable { store.setSpeakingSelf(v) }
+                            .padding(vertical = 8.dp),
+                        contentAlignment = Alignment.Center
+                    ) {
+                        Text(
+                            text = v.toString(),
+                            fontSize = 12.sp,
+                            color = if (sel) colors.der else colors.muted,
+                            fontWeight = if (sel) FontWeight.Bold else FontWeight.Normal
+                        )
+                    }
+                }
+            }
+        }
+
+        Spacer(Modifier.height(12.dp))
+        Column(
+            modifier = Modifier
+                .fillMaxWidth()
+                .clip(RoundedCornerShape(16.dp))
+                .background(colors.card)
+                .padding(14.dp)
+        ) {
+            Text(text = "المجموع: " + total + " من 100", fontSize = 20.sp, fontWeight = FontWeight.Bold)
+            Spacer(Modifier.height(6.dp))
+            val msg = when {
+                taken < 4 -> "لسه فاضل " + (4 - taken) + " أقسام. المطلوب 60 من 100."
+                passed -> "عدّيت: " + total + " من 100."
+                else -> "ناقصك " + (60 - total) + " درجة عشان تعدّي."
+            }
+            Text(
+                text = msg,
+                fontSize = 14.sp,
+                fontWeight = FontWeight.SemiBold,
+                color = when {
+                    taken < 4 -> colors.muted
+                    passed -> colors.good
+                    else -> colors.die
+                }
+            )
+            Spacer(Modifier.height(6.dp))
+            Muted(text = "لو قسم جاب قليل، قسم تاني بيغطيه: المهم المجموع 60.", size = 11)
+        }
+    }
+}
+
+@Composable
+private fun SummaryRow(name: String, pts: Int) {
+    val colors = LocalAppColors.current
+    Row(
+        modifier = Modifier
+            .fillMaxWidth()
+            .clip(RoundedCornerShape(16.dp))
+            .background(colors.card)
+            .padding(14.dp),
+        verticalAlignment = Alignment.CenterVertically
+    ) {
+        Text(text = name, fontSize = 15.sp, fontWeight = FontWeight.SemiBold)
+        Spacer(Modifier.weight(1f))
+        Text(
+            text = if (pts >= 0) pts.toString() + " من 25" else "لسه",
+            fontSize = 13.sp,
+            color = colors.muted
+        )
+        Spacer(Modifier.width(8.dp))
+        Text(
+            text = when {
+                pts < 0 -> "لسه"
+                pts >= 15 -> "تمام"
+                else -> "محتاج شغل"
+            },
+            fontSize = 12.sp,
+            fontWeight = FontWeight.SemiBold,
+            color = when {
+                pts < 0 -> colors.muted
+                pts >= 15 -> colors.good
+                else -> colors.die
+            }
+        )
     }
 }

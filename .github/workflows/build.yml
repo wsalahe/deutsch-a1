@@ -158,6 +158,9 @@ jobs:
             bash ci/answer-section.sh
             sleep 2
             bash ci/shot.sh 20-exam-result
+            python3 ci/tap.py tap "شوف الامتحان كامل" || true
+            sleep 2
+            bash ci/shot.sh 21-exam-full
             adb shell am force-stop com.wsalahe.deutscha1
             adb shell am start -n com.wsalahe.deutscha1/.MainActivity
             sleep 8
@@ -171,6 +174,15 @@ jobs:
             python3 ci/tap.py tap "مهمة" || true
             sleep 2
             bash ci/shot.sh 18-exam-form
+            python3 ci/tap.py tap-edit || true
+            sleep 1
+            adb shell input text "Sara Hassan" || true
+            sleep 1
+            adb shell input keyevent 111 || true
+            sleep 1
+            python3 ci/tap.py tap "صحح" || true
+            sleep 2
+            bash ci/shot.sh 18b-writing-score
             adb shell am force-stop com.wsalahe.deutscha1
             adb shell am start -n com.wsalahe.deutscha1/.MainActivity
             sleep 8

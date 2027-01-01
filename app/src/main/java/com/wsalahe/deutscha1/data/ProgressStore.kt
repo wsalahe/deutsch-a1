@@ -26,11 +26,28 @@ class ProgressStore(context: Context) {
         private set
     var examBest by mutableStateOf(prefs.getInt("exam_best", 0))
         private set
+    var examSections by mutableStateOf(loadSectionScores())
+        private set
+    var examSpeaking by mutableStateOf(prefs.getInt("exam_speaking", -1))
+        private set
     var planStart by mutableStateOf(prefs.getLong("plan_start", 0L))
         private set
 
     private fun stringSet(key: String): Set<String> =
         prefs.getStringSet(key, emptySet())?.toSet() ?: emptySet()
+
+    private fun loadSectionScores(): Map<Int, Int> {
+        val out = HashMap<Int, Int>()
+        for (row in stringSet("exam_sections")) {
+            val p = row.split("#")
+            if (p.size == 2) {
+                val i = p[0].toIntOrNull() ?: -1
+                val v = p[1].toIntOrNull() ?: -1
+                if (i >= 0 && v >= 0) out[i] = v
+            }
+        }
+        return out
+    }
 
     private fun loadSrs(): Map<String, SrsState> {
         val out = HashMap<String, SrsState>()
@@ -116,6 +133,29 @@ class ProgressStore(context: Context) {
     fun isNew(id: String): Boolean = !srs.containsKey(id)
 
     fun dueCount(): Int = dueIds().size
+
+    fun recordSection(index: Int, points: Int) {
+        val best = examSections[index] ?: -1
+        if (points > best) {
+            examSections = examSections + (index to points)
+            prefs.edit().putStringSet("exam_sections",
+                examSections.map { it.key.toString() + "#" + it.value }.toSet()).apply()
+        }
+        recordExam(examTotal())
+    }
+
+    fun setSpeakingSelf(points: Int) {
+        examSpeaking = points
+        prefs.edit().putInt("exam_speaking", points).apply()
+        recordExam(examTotal())
+    }
+
+    fun examTotal(): Int {
+        var sum = 0
+        for (i in 0..2) sum += examSections[i] ?: 0
+        if (examSpeaking >= 0) sum += examSpeaking
+        return sum
+    }
 
     fun recordExam(score: Int) {
         if (score > examBest) {
